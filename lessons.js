@@ -1435,6 +1435,90 @@ const LESSONS = [
       mc("Du hast Halsschmerzen. Du ___ nicht rauchen.", ["musst", "darfst", "sollst"], 1, "في حالة المرض والمنع الطبي، نستخدم dürfen nicht (لا يُسمح لك).")
     ]
   },
+     /* ============ Lektion 9: Meine Wohnung (Teil A) ============ */
+  {
+    id: "A1.2-09A", level: "A1.2", title: "Lektion 9: Meine Wohnung (Teil A)", titleAr: "الدرس التاسع: شقتي (الجزء أ)", topic: "Wohnen", emoji: "🏠",
+    description: "في هذا الجزء نتعلم مفردات الشقة، الأثاث، الغرف، وكيفية وصف الشقة باستخدام الصفات.",
+    text: "Meine Wohnung ist sehr hell und zentral. Sie hat ein Wohnzimmer, ein Schlafzimmer, eine Küche und ein Bad. Im Wohnzimmer steht ein großes Sofa und ein Fernseher. Die Küche ist klein, aber gemütlich. Der Balkon ist super!",
+    textAr: "شقتي مشرقة جداً ومركزية. تحتوي على غرفة معيشة، غرفة نوم، مطبخ وحمام. في غرفة المعيشة توجد أريكة كبيرة وتلفاز. المطبخ صغير، لكنه مريح. الشرفة رائعة!",
+    words: [
+      // الغرف
+      w("die Wohnung", "الشقة", "Wohnen"),
+      w("das Wohnzimmer", "غرفة المعيشة", "Zimmer"),
+      w("das Schlafzimmer", "غرفة النوم", "Zimmer"),
+      w("die Küche", "المطبخ", "Zimmer"),
+      w("das Bad", "الحمام", "Zimmer"),
+      w("der Flur", "الممر / الصالة", "Zimmer"),
+      w("der Balkon", "الشرفة", "Zimmer"),
+      // الأثاث
+      w("der Tisch", "الطاولة", "Möbel"),
+      w("der Stuhl", "الكرسي", "Möbel"),
+      w("das Sofa", "الأريكة", "Möbel"),
+      w("das Bett", "السرير", "Möbel"),
+      w("der Schrank", "الخزانة", "Möbel"),
+      w("das Regal", "الرف", "Möbel"),
+      w("der Kühlschrank", "الثلاجة", "Möbel"),
+      w("der Herd", "الموقد", "Möbel"),
+      w("der Fernseher", "التلفاز", "Möbel"),
+      // الصفات (Adjectives)
+      w("hell", "مشرق", "Adjektiv"),
+      w("dunkel", "مظلم", "Adjektiv"),
+      w("ruhig", "هادئ", "Adjektiv"),
+      w("laut", "صاخب", "Adjektiv"),
+      w("zentral", "مركزي", "Adjektiv"),
+      w("gemütlich", "مريح / دافئ (جوي)", "Adjektiv"),
+      w("teuer", "غالي", "Adjektiv"),
+      w("günstig / billig", "رخيص", "Adjektiv"),
+      // الأفعال
+      v("wohnen", "يسكن", ["ich wohne", "du wohnst", "er/sie/es wohnt", "wir wohnen", "ihr wohnt", "sie/Sie wohnen"], "wohnte", "hat gewohnt", "Wohnen", "regelmäßig"),
+      v("gefallen", "يعجب (Das gefällt mir)", ["ich gefalle", "du gefällst", "er/sie/es gefällt", "wir gefallen", "ihr gefallt", "sie/Sie gefallen"], "gefiel", "hat gefallen", "Wohnen", "unregelmäßig")
+    ],
+    grammar: {
+      title: "sein + Adjektiv (Beschreibung)",
+      titleAr: "وصف الشقة باستخدام (sein + صفة)",
+      explanation: "لوصف الشقة أو الغرف، نستخدم الفعل (sein) مع الصفة.\n\n- Die Wohnung **ist** sehr **hell**. (الشقة مشرقة جداً).\n- Die Küche **ist nicht** groß. (المطبخ ليس كبيراً).\n- Der Balkon **ist zu** klein. (الشرفة صغيرة جداً - للتعبير عن عدم الرضا).\n\n**💡 كلمات مفيدة للتقييم:**\n- Das ist **super/toll**! (هذا رائع!)\n- Das ist **nicht so schön**. (هذا ليس جميلاً جداً)."
+    },
+    exercises: [
+      mc("Meine Wohnung ist sehr ___. Ich mag die Sonne am Morgen.", ["dunkel", "laut", "hell"], 2, "ذكرنا أننا نحب الشمس في الصباح، إذاً الشقة مشرقة (hell)."),
+      mc("Das Zimmer ist zu klein und die Miete ist 1000 Euro. Das ist zu ___.", ["günstig", "teuer", "ruhig"], 1, "سعر الإيجار 1000 يورو يعتبر غالياً (teuer)."),
+      mc("Wo schläfst du? - Im ___.", ["Badezimmer", "Schlafzimmer", "Wohnzimmer"], 1, "نحن ننام في غرفة النوم (Schlafzimmer)."),
+      mc("Ich trinke Kaffee, aber der Kühlschrank ist leer. Ich muss in die ___ gehen.", ["Bad", "Küche", "Flur"], 1, "الثلاجة موجودة في المطبخ (Küche).")
+    ]
+  },
+
+  /* ============ Lektion 9: Meine Wohnung (Teil B) ============ */
+  {
+    id: "A1.2-09B", level: "A1.2", title: "Lektion 9: Meine Wohnung (Teil B)", titleAr: "الدرس التاسع: شقتي (الجزء ب)", topic: "Umzug", emoji: "📦",
+    description: "في هذا الجزء نتعلم حروف الجر المكانية المتغيرة (Wechselpräpositionen)، كيفية البحث عن شقة، وتوجيه الدعوات.",
+    text: "Carla und Alex suchen eine Wohnung. Sie brauchen 3 Zimmer mit Balkon und einer Küche. Sie finden eine schöne Wohnung. Jetzt ziehen sie ein. Wohin stellen wir den Tisch? Wir stellen den Tisch ins Wohnzimmer. Wo steht der Tisch? Er steht im Wohnzimmer.",
+    textAr: "كارلا وأليكس يبحثان عن شقة. يحتاجان 3 غرف مع شرفة ومطبخ. وجدا شقة جميلة. الآن ينتقلان للسكن. إلى أين نضع الطاولة؟ نضع الطاولة في غرفة المعيشة (حركة). أين تقف الطاولة؟ إنها تقف في غرفة المعيشة (سكون).",
+    words: [
+      // أنواع السكن
+      w("das Hochhaus", "ناطحة سحاب / مبنى عالي", "Wohnform"),
+      w("das Reihenhaus", "منزل متلاصق (صف)", "Wohnform"),
+      w("die Altbauwohnung", "شقة في مبنى قديم", "Wohnform"),
+      w("die Miete", "الإيجار", "Wohnungssuche"),
+      w("die Einladung", "الدعوة", "Party"),
+      w("die Party", "الحفلة", "Party"),
+      // الأفعال
+      v("suchen", "يبحث عن", ["ich suche", "du suchst", "er/sie/es sucht", "wir suchen", "ihr sucht", "sie/Sie suchen"], "suchte", "hat gesucht", "Wohnungssuche", "regelmäßig"),
+      v("stellen", "يضع (شيء واقف)", ["ich stelle", "du stellst", "er/sie/es stellt", "wir stellen", "ihr stellt", "sie/Sie stellen"], "stellte", "hat gestellt", "Umzug", "regelmäßig"),
+      v("legen", "يضع (شيء مستلقي)", ["ich lege", "du legst", "er/sie/es legt", "wir legen", "ihr legt", "sie/Sie legen"], "legte", "hat gelegt", "Umzug", "regelmäßig"),
+      v("hängen", "يعلق", ["ich hänge", "du hängst", "er/sie/es hängt", "wir hängen", "ihr hängt", "sie/Sie hängen"], "hängte", "hat gehängt", "Umzug", "regelmäßig"),
+      v("einladen", "يدعو", ["ich lade ein", "du lädst ein", "er/sie/es lädt ein", "wir laden ein", "ihr ladet ein", "sie/Sie laden ein"], "lud ein", "hat eingeladen", "Party", "trennbar")
+    ],
+    grammar: {
+      title: "Wechselpräpositionen (Wohin? vs. Wo?)",
+      titleAr: "حروف الجر المتغيرة (إلى أين؟ ضد أين؟)",
+      explanation: "هذه هي القاعدة الذهبية في هذا الدرس. حروف الجر (in, an, auf, über, unter, vor, hinter, neben, zwischen) تتغير حالتها حسب السؤال:\n\n1️⃣ **إلى أين؟ (Wohin?) - حركة (Akkusativ):**\n   - الأفعال: stellen (يضع)، legen (يضع)، hängen (يعلق).\n   - نستخدم **Akkusativ**: Ich stelle den Tisch **in das** (ins) Wohnzimmer. (أضع الطاولة إلى داخل غرفة المعيشة).\n\n2️⃣ **أين؟ (Wo?) - سكون (Dativ):**\n   - الأفعال: stehen (يقف)، liegen (يستلقي)، hängen (معلق).\n   - نستخدم **Dativ**: Der Tisch steht **in dem** (im) Wohnzimmer. (الطاولة تقف داخل غرفة المعيشة).\n\n**💡 اختصارات مهمة:**\n- in + dem = **im**\n- in + das = **ins**\n- an + dem = **am**\n- an + das = **ans**"
+    },
+    exercises: [
+      mc("Wohin stellst du den Stuhl? - Ich stelle ihn ___ Küche.", ["in die", "in der", "im"], 0, "السؤال بـ (Wohin? إلى أين)، والفعل (stellen) يدل على حركة. الكلمة Küche مؤنث (die)، لذلك نستخدم in die (Akkusativ)."),
+      mc("Wo ist das Bild? - Es hängt ___ Wand.", ["an die", "an der", "in der"], 1, "السؤال بـ (Wo? أين)، والفعل (hängt) يدل على سكون. Wand مؤنث (die)، لذلك an + der (Dativ)."),
+      mc("Ich habe eine neue Wohnung. Ich möchte eine Party machen und Freunde ___.", ["einladen", "suchen", "legen"], 0, "الفعل einladen يعني (يدعو)، وهو مناسب لسياق الحفلة."),
+      mc("Wo schlafen Sie? - Ich schlafe ___ Schlafzimmer.", ["ins", "im", "in die"], 1, "السؤال بـ (Wo? أين) يدل على سكون، لذلك نستخدم Dativ. Schlafzimmer محايد (das)، لذلك in + dem = im.")
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
