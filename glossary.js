@@ -430,7 +430,7 @@ const GLOSSARY_DATA = [
   { type: "Nomen", article: "der", word: "Musik", plural: "-", translation: "الموسيقى", lesson: "2/2a" },
   { type: "Verb", word: "müssen", conj: "er muss", past: "hat gemusst", translation: "يجب عليه", lesson: "5/11a" },
   { type: "Nomen", article: "die", word: "Mutter", plural: "-", translation: "الأم", lesson: "5/7a" },
-  { type: "Nomen", article: "die", word: "Mütze", plural: "-n", translation: "القبعة الصوفية", lesson: "11/2a" }
+  { type: "Nomen", article: "die", word: "Mütze", plural: "-n", translation: "القبعة الصوفية", lesson: "11/2a" },
       // ================= حرف N =================
   { type: "Nomen", article: "die", word: "Nadel", plural: "-n", translation: "الإبرة", lesson: "8/12a" },
   { type: "Nomen", article: "der", word: "Name", plural: "-n", translation: "الاسم", lesson: "1/2a" },
