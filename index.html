@@ -710,7 +710,12 @@ function switchTab(name) {
   if (target) target.classList.remove("hidden");
   document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.tab === name));
   document.querySelectorAll(".sidebar-item").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
-
+  // ... داخل دالة switchTab(name) ...
+  document.querySelectorAll(".sidebar-item").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
+  
+  // أضف هذا السطر الجديد:
+  document.querySelectorAll(".bottom-nav-item[data-target]").forEach(b => b.classList.toggle("active", b.dataset.target === name));
+  // ...
   const filters = document.getElementById("verbFilters");
   const search = document.getElementById("searchWrap");
   if (filters) filters.style.display = (name === "verbs") ? "flex" : "none";
@@ -1206,5 +1211,20 @@ document.addEventListener("DOMContentLoaded", function() {
     });
   }
 </script>
+  <!-- شريط التنقل السفلي للموبايل -->
+<nav class="bottom-nav">
+    <button class="bottom-nav-item active" data-target="home" onclick="switchTab('home')">
+        <span class="icon">🏠</span> الرئيسية
+    </button>
+    <button class="bottom-nav-item" data-target="lessons" onclick="switchTab('lessons')">
+        <span class="icon">🎓</span> الدروس
+    </button>
+    <a href="glossary.html" class="bottom-nav-item" style="text-decoration: none;">
+        <span class="icon">📖</span> القاموس
+    </a>
+    <button class="bottom-nav-item" data-target="progress" onclick="switchTab('progress')">
+        <span class="icon">📊</span> التقدم
+    </button>
+</nav>
 </body>
 </html>
