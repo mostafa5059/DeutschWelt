@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DeutschWelt</title>
-<link rel="icon" type="image/jpeg" href="https://i.postimg.cc/ydZLD0k3/Whats-App-Image-2026-12-05-at-10-45-43-PM.jpg">
+<link rel="icon" type="image/jpeg" href="images/logo.jpg">
 <!-- ميزة التطبيق PWA -->
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1e3a8a">
@@ -42,8 +42,8 @@
     <button id="translationToggleBtn" class="lang-btn" onclick="toggleTranslation()">إخفاء الترجمة 👁️‍🗨️</button>
   </div>
   
-    <div style="display: flex; justify-content: center; align-items: center; width: 100%; padding: 15px 0;">
-      <img src="https://i.postimg.cc/ydZLD0k3/Whats-App-Image-2026-12-05-at-10-45-43-PM.jpg" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%; object-fit: contain;">
+  <div style="display: flex; justify-content: center; align-items: center; width: 100%; padding: 15px 0;">
+    <img src="images/logo.jpg" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%; object-fit: contain;">
   </div>
 </header>
 
@@ -52,55 +52,21 @@
   <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
 
   <div class="app-layout">
+    <!-- القائمة الجانبية نظيفة وتحتوي على الرئيسية فقط -->
     <aside class="sidebar" id="sidebar">
-            <div class="sidebar-group">
+      <div class="sidebar-group">
         <div class="sidebar-group-title">🏠 القائمة</div>
         <button class="sidebar-item active" data-tab="home"><span class="emoji">🏠</span> الرئيسية</button>
-        <button class="sidebar-item" data-tab="lessons"><span class="emoji">🎓</span> الدروس</button>
-            <a href="glossary.html" class="sidebar-item" style="text-decoration: none; display: flex; align-items: center; width: 100%; box-sizing: border-box;">
-        <span class="emoji">📖</span> القاموس الشامل
-    </a>
-        <button class="sidebar-item" data-tab="basics"><span class="emoji">📚</span> الأساسيات</button>
-        <button class="sidebar-item" data-tab="rules"><span class="emoji">📖</span> القواعد</button>
-        <button class="sidebar-item" data-tab="grammar-a1"><span class="emoji">📖</span> قواعد A1 (شاملة)</button>
-        <button class="sidebar-item" data-tab="grammar-a2"><span class="emoji">📘</span> قواعد A2 (شاملة)</button>
-        <button class="sidebar-item" data-tab="pronunciation"><span class="emoji">🗣️</span> النطق</button>
-      </div>
-      <div class="sidebar-group">
-        <div class="sidebar-group-title">🏋️ تمرين</div>
-        <button class="sidebar-item" data-tab="exercises"><span class="emoji">📝</span> التمارين</button>
-        <button class="sidebar-item" data-tab="writing"><span class="emoji">✍️</span> الكتابة</button>
-        <button class="sidebar-item" data-tab="listening"><span class="emoji">🎧</span> الاستماع</button>
-        <button class="sidebar-item" data-tab="dialogues"><span class="emoji">💬</span> المحادثات</button>
-        <button class="sidebar-item" data-tab="reading"><span class="emoji">📖</span> القراءة</button>
-        <button class="sidebar-item" data-tab="speaking"><span class="emoji">🗣️</span> التحدث</button>
-      </div>
-      <div class="sidebar-group">
-        <div class="sidebar-group-title">🧠 مفردات</div>
-        <button class="sidebar-item active" data-tab="verbs"><span class="emoji">🔤</span> الأفعال</button>
-        <button class="sidebar-item" data-tab="nouns"><span class="emoji">📦</span> الأسماء</button>
-        <button class="sidebar-item" data-tab="adjectives"><span class="emoji">🎨</span> الصفات</button>
-      </div>
-      <div class="sidebar-group">
-        <div class="sidebar-group-title">📖 مراجعة</div>
-        <button class="sidebar-item" data-tab="review"><span class="emoji">🎯</span> المراجعة</button>
-        <button class="sidebar-item" data-tab="favorites"><span class="emoji">❤️</span> المفضلة</button>
-        <button class="sidebar-item" data-tab="resources"><span class="emoji">📚</span> المصادر</button>
-      </div>
-      <div class="sidebar-group">
-        <div class="sidebar-group-title">📊 تقدّم</div>
-        <button class="sidebar-item" data-tab="progress"><span class="emoji">📊</span> التقدم</button>
-        <button class="sidebar-item" data-tab="flashcards"><span class="emoji">🧠</span> الاختبار</button>
       </div>
     </aside>
 
     <main class="content-area">
 
-      <div class="controls" id="searchWrap">
+      <div class="controls" id="searchWrap" style="display: none;">
         <input type="text" id="search" placeholder="🔍 ابحث بالعربي أو الألماني...">
       </div>
 
-      <div class="filter-btns" id="verbFilters">
+      <div class="filter-btns" id="verbFilters" style="display: none;">
         <button class="filter-btn active" data-filter="all">الكل</button>
         <button class="filter-btn" data-filter="regular">منتظمة</button>
         <button class="filter-btn" data-filter="unregelmäßig">غير منتظمة</button>
@@ -113,8 +79,8 @@
       <div class="filter-btns" id="topicFilters" style="display:none;background:#f0fdf4;padding:12px;border-radius:12px;border:1px solid #bbf7d0;">
         <span style="font-size:13px;color:#065f46;font-weight:700;align-self:center;margin-left:8px;">📂 الموضوع:</span>
       </div>
-      <!-- صفحة الرئيسية (لوحة التحكم) -->
-              <!-- صفحة الرئيسية (لوحة التحكم الشاملة) -->
+
+      <!-- صفحة الرئيسية (لوحة التحكم الشاملة) -->
       <div id="tab-home">
         <!-- البانر الترحيبي -->
         <div style="text-align: center; padding: 40px 20px; background: linear-gradient(135deg, #4f46e5, #1e3a8a); border-radius: 20px; color: white; margin-bottom: 30px; box-shadow: 0 10px 25px rgba(79, 70, 229, 0.3);">
@@ -231,9 +197,10 @@
             <h4 style="font-size: 16px; color: #1e3a8a;">المصادر</h4>
           </div>
         </div>
-
       </div>                         
-      <div id="tab-verbs"><div class="list-grid" id="verbList"></div></div>
+      
+      <!-- الأقسام المخفية (تعمل في الخلفية عبر الجافاسكريبت) -->
+      <div id="tab-verbs" class="hidden"><div class="list-grid" id="verbList"></div></div>
       <div id="tab-nouns" class="hidden"><div class="list-grid" id="nounList"></div></div>
       <div id="tab-adjectives" class="hidden"><div class="list-grid" id="adjList"></div></div>
       <div id="tab-favorites" class="hidden"><div class="list-grid" id="favList"></div></div>
@@ -284,8 +251,8 @@
 
       <div id="tab-exercises" class="hidden">
         <div style="text-align:center; margin-bottom: 20px;">
-    <button class="btn-next" onclick="startFinalExam()" style="background:#d97706; margin:0 auto;">🔥 بدء الامتحان الشامل (Lektion 9-15)</button>
-</div>
+          <button class="btn-next" onclick="startFinalExam()" style="background:#d97706; margin:0 auto;">🔥 بدء الامتحان الشامل (Lektion 9-15)</button>
+        </div>
         <div style="max-width:700px;margin:0 auto;">
           <div style="background:#fff;padding:40px 30px;border-radius:16px;text-align:center;">
             <p id="exerciseProgress" style="color:#64748b;font-weight:600;margin-bottom:20px;">السؤال 1 من 5</p>
@@ -305,15 +272,18 @@
       <div id="tab-progress" class="hidden"><div id="progressContent"></div></div>
       <div id="tab-review" class="hidden"><div id="reviewContent"></div></div>
       <div id="tab-reading" class="hidden"><div id="readingContent"></div></div>
-     <div id="tab-lessons" class="hidden">
+      
+      <div id="tab-lessons" class="hidden">
         <div id="lessonSubTabs"></div>
         <div id="lessonsContent"></div>
         <div id="singleLessonContent" class="hidden"></div>
       </div>
+      
       <div id="tab-pronunciation" class="hidden"><div id="pronunciationContent"></div></div>
       <div id="tab-rules" class="hidden"><div class="rules-container" id="rulesContent"></div></div>
       <div id="tab-grammar-a1" class="hidden"><div id="grammarA1Content"></div></div>
       <div id="tab-grammar-a2" class="hidden"><div id="grammarA2Content"></div></div>
+      
       <div id="tab-resources" class="hidden">
         <div style="max-width:850px;margin:0 auto;">
           <h2 style="color:#1e3a8a;text-align:center;margin-bottom:25px;font-size:24px;">📚 مصادر رسمية موثوقة لتعلم الألمانية</h2>
@@ -326,6 +296,22 @@
 </div>
 
 <div class="modal" id="modal"><div class="modal-content" id="modalContent"></div></div>
+
+<!-- شريط التنقل السفلي للموبايل -->
+<nav class="bottom-nav">
+    <button class="bottom-nav-item active" data-target="home" onclick="switchTab('home')">
+        <span class="icon">🏠</span> الرئيسية
+    </button>
+    <button class="bottom-nav-item" data-target="lessons" onclick="switchTab('lessons')">
+        <span class="icon">🎓</span> الدروس
+    </button>
+    <a href="glossary.html" class="bottom-nav-item" style="text-decoration: none;">
+        <span class="icon">📖</span> القاموس
+    </a>
+    <button class="bottom-nav-item" data-target="progress" onclick="switchTab('progress')">
+        <span class="icon">📊</span> التقدم
+    </button>
+</nav>
 
 <script src="verbs.js"></script>
 <script src="rules.js"></script>
@@ -344,6 +330,7 @@
 <script src="lessons.js"></script>
 <script src="pronunciation.js"></script>
 <script src="grammar_a2.js"></script>
+
 <script>
 /* ==================== الحالة ==================== */
 let contentLanguage = localStorage.getItem('content_language') || 'de';
@@ -625,7 +612,6 @@ function openWordDetails(wordString) {
   const raw = String(wordString).trim();
   if (!raw) return;
 
-  // أدوات مساعدة للمطابقة الذكية
   const lower = raw.toLowerCase();
   const stripArticle = (s) => s.replace(/^(der|die|das|ein|eine|einen|einem|einer)\s+/i, '').trim();
   const stripParens  = (s) => s.replace(/\s*\([^)]*\)\s*/g, '').trim();
@@ -633,50 +619,42 @@ function openWordDetails(wordString) {
   const cleanNoPar   = stripParens(lower);
   const cleanFull    = stripParens(stripArticle(lower));
 
-  // دالة بحث متعددة الاستراتيجيات
   const findByWord = (arr) => {
     if (!Array.isArray(arr) || !arr.length) return -1;
 
-    // 1) تطابق تام
     let idx = arr.findIndex(it =>
       (it.de || '').toLowerCase().trim() === lower ||
       (it.en || '').toLowerCase().trim() === lower
     );
     if (idx !== -1) return idx;
 
-    // 2) بدون أداة تعريف
     idx = arr.findIndex(it =>
       stripArticle((it.de || '').toLowerCase().trim()) === cleanNoArt ||
       (it.en || '').toLowerCase().trim() === cleanNoArt
     );
     if (idx !== -1) return idx;
 
-    // 3) بدون أقواس (مثل "aufstehen (ist)")
     idx = arr.findIndex(it =>
       stripParens((it.de || '').toLowerCase().trim()) === cleanNoPar ||
       (it.en || '').toLowerCase().trim() === cleanNoPar
     );
     if (idx !== -1) return idx;
 
-    // 4) بدون الأداة والأقواس معاً
     idx = arr.findIndex(it =>
       stripParens(stripArticle((it.de || '').toLowerCase().trim())) === cleanFull ||
       stripParens((it.en || '').toLowerCase().trim()) === cleanFull
     );
     if (idx !== -1) return idx;
 
-    // 5) مطابقة الجذر (للأفعال المصرّفة: "geht" → "gehen")
     idx = arr.findIndex(it => {
       const base = stripParens(stripArticle((it.de || '').toLowerCase().trim()));
       if (base.length < 4) return false;
       const stem = base.replace(/(en|ern|eln)$/i, '');
       if (stem.length < 2) return false;
-      // إذا كانت الكلمة تبدأ بجذر الفعل
       return cleanFull.startsWith(stem) && cleanFull.length <= base.length + 4;
     });
     if (idx !== -1) return idx;
 
-    // 6) مطابقة جزئية (احتياط)
     idx = arr.findIndex(it => {
       const de = (it.de || '').toLowerCase().trim();
       return cleanFull.length >= 4 && (de.includes(cleanFull) || cleanFull.includes(de));
@@ -684,29 +662,24 @@ function openWordDetails(wordString) {
     return idx;
   };
 
-  // البحث في الأفعال
   let sourceData = (contentLanguage === 'en' && typeof VERBS_EN !== 'undefined' && Array.isArray(VERBS_EN))
     ? VERBS_EN
     : (typeof VERBS !== 'undefined' && Array.isArray(VERBS) ? VERBS : []);
   let idx = findByWord(sourceData);
   if (idx !== -1) { openVerb(idx); return; }
 
-  // البحث في الأسماء
   sourceData = (contentLanguage === 'en' && typeof NOUNS_EN !== 'undefined' && Array.isArray(NOUNS_EN))
     ? NOUNS_EN
     : (typeof NOUNS !== 'undefined' && Array.isArray(NOUNS) ? NOUNS : []);
   idx = findByWord(sourceData);
   if (idx !== -1) { openNoun(idx); return; }
 
-  // البحث في الصفات
   sourceData = (contentLanguage === 'en' && typeof ADJECTIVES_EN !== 'undefined' && Array.isArray(ADJECTIVES_EN))
     ? ADJECTIVES_EN
     : (typeof ADJECTIVES !== 'undefined' && Array.isArray(ADJECTIVES) ? ADJECTIVES : []);
   idx = findByWord(sourceData);
   if (idx !== -1) { openAdjective(idx); return; }
 
-  // ===== احتياطي: لم توجد الكلمة =====
-  // إن كانت تبدو كفعل (تنتهي بـ -en / -ern / -eln) نولّد تصريفاً تقديرياً
   const looksLikeVerb = /(en|ern|eln)$/i.test(cleanFull) && cleanFull.length > 3;
   let fallback = `<button class="close-btn" onclick="closeModal()">✕</button>
     <div style="text-align:center;padding:10px 0 20px;">
@@ -782,7 +755,6 @@ function renderFavorites() {
 
 /* ==================== التبويبات ==================== */
 function switchTab(name) {
-  // إغلاق القائمة الجانبية فوراً عند تغيير أي تبويب
   const sidebar = document.getElementById('sidebar');
   const overlay = document.getElementById('sidebarOverlay');
   if (sidebar) sidebar.classList.remove('open');
@@ -797,12 +769,8 @@ function switchTab(name) {
   if (target) target.classList.remove("hidden");
   document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.tab === name));
   document.querySelectorAll(".sidebar-item").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
-  // ... داخل دالة switchTab(name) ...
-  document.querySelectorAll(".sidebar-item").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
-  
-  // أضف هذا السطر الجديد:
   document.querySelectorAll(".bottom-nav-item[data-target]").forEach(b => b.classList.toggle("active", b.dataset.target === name));
-  // ...
+  
   const filters = document.getElementById("verbFilters");
   const search = document.getElementById("searchWrap");
   if (filters) filters.style.display = (name === "verbs") ? "flex" : "none";
@@ -847,7 +815,6 @@ function initGrammarA2Tab() {
 
     let html = '<div class="grammar-a1-grid">';
     GRAMMAR_A2.forEach((rule, index) => {
-        // 1. بناء التمارين إذا كانت موجودة
         let exercisesHTML = '';
               if (rule.exercises && rule.exercises.length > 0) {
             exercisesHTML = `
@@ -868,7 +835,6 @@ function initGrammarA2Tab() {
             `;
         }
 
-        // 2. بناء البطاقة
         html += `
             <div class="grammar-card cat-${rule.category === 'الأفعال' ? 'grammar' : 'basics'}">
                 <div class="grammar-card-header" onclick="this.parentElement.classList.toggle('open')">
@@ -892,35 +858,27 @@ function initGrammarA2Tab() {
     container.innerHTML = html;
 }
 
-// دالة التحقق من الإجابة (تستخدم ex.answer)
-// دالة التحقق من الإجابة (تستخدم ex.answer)
 function checkGrammarExercise(btn, selected, correct) {
-    // 1. إيجاد الحاوية الرئيسية للسؤال
     const parent = btn.closest('.exercise-block');
     if (!parent) return;
     
-    // 2. إيجاد شرح السؤال وجميع الأزرار
     const explanation = parent.querySelector('.exercise-explanation');
     const buttons = parent.querySelectorAll('.exercise-options button');
     
-    // 3. تعطيل جميع الأزرار بعد الاختيار
     buttons.forEach(b => {
         b.disabled = true;
-        b.classList.add('disabled'); // اختياري لتأثير بصري
+        b.classList.add('disabled');
     });
 
-    // 4. تلوين الإجابات باستخدام الكلاسات (CSS)
     if (selected === correct) {
         btn.classList.add('correct');
     } else {
         btn.classList.add('wrong');
-        // تلوين الإجابة الصحيحة بالأخضر تلقائياً
         if (buttons[correct]) {
             buttons[correct].classList.add('correct');
         }
     }
     
-    // 5. إظهار الشرح
     if (explanation) {
         explanation.style.display = 'block';
     }
@@ -1039,10 +997,6 @@ document.getElementById("search").addEventListener("input", e => {
   renderCurrent();
 });
 
-/* ============================================================
-   ✅ إضافات جديدة: Sidebar + Language Dropdown
-   ============================================================ */
-
 function toggleSidebar() {
   const sb = document.getElementById('sidebar');
   const ov = document.getElementById('sidebarOverlay');
@@ -1116,9 +1070,9 @@ document.addEventListener('click', (e) => {
   const tBtn = document.getElementById('translationToggleBtn');
   if (tBtn) tBtn.textContent = translationVisible ? 'إخفاء الترجمة 👁️‍🗨️' : 'إظهار الترجمة 👁️';
   applyDarkMode();
-   switchTab('home');
+  switchTab('home');
   try { if (typeof applyLanguage === 'function') applyLanguage(); } catch(e) {}
-   applyTranslationVisibility();
+  applyTranslationVisibility();
 })();
 </script>
 
@@ -1175,14 +1129,12 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 </script>
 
-<!-- ✅ السكربت المُعدل لفرز الكلمات وربطها بالمواضيع بذكاء -->
 <script>
   document.addEventListener("DOMContentLoaded", function() {
     setTimeout(() => {
       try {
         if (typeof LESSONS !== 'undefined' && Array.isArray(LESSONS)) {
           
-          // تأمين المصفوفات في حال لم تكن معرّفة
           if (typeof VERBS === 'undefined') window.VERBS = [];
           if (typeof NOUNS === 'undefined') window.NOUNS = [];
           if (typeof ADJECTIVES === 'undefined') window.ADJECTIVES = [];
@@ -1190,26 +1142,23 @@ document.addEventListener("DOMContentLoaded", function() {
           LESSONS.forEach(lesson => {
             if (lesson.newWords && Array.isArray(lesson.newWords)) {
               lesson.newWords.forEach(word => {
-                if (!word || !word.de) return; // تخطي أي كلمة فارغة
+                if (!word || !word.de) return;
                 
                 const topicName = word.topic || "مفردات الدروس";
                 const cleanDe = word.de.toLowerCase().trim();
 
-                // 1. فرز الأفعال
                 if (word.type || (word.präsens && word.präsens.length > 0)) {
                   if (!VERBS.find(v => v.de.toLowerCase().trim() === cleanDe)) {
                     word.topic = topicName;
                     VERBS.push(word);
                   }
                 } 
-                // 2. فرز الأسماء (يبدأ بـ der, die, das)
                 else if (cleanDe.startsWith("der ") || cleanDe.startsWith("die ") || cleanDe.startsWith("das ")) {
                   if (!NOUNS.find(n => n.de.toLowerCase().trim() === cleanDe)) {
                     word.topic = topicName;
                     NOUNS.push(word);
                   }
                 } 
-                // 3. فرز الصفات (الباقي)
                 else {
                   if (!ADJECTIVES.find(a => a.de.toLowerCase().trim() === cleanDe)) {
                     word.topic = topicName;
@@ -1225,7 +1174,6 @@ document.addEventListener("DOMContentLoaded", function() {
         console.error("حدث خطأ في ملف lessons.js:", e);
       }
 
-      // تحديث الشاشة
       if (typeof currentTab !== 'undefined' && ['verbs', 'nouns', 'adjectives'].includes(currentTab)) {
          if (typeof buildTopicFilters === 'function') buildTopicFilters(currentTab);
          if (typeof renderCurrent === 'function') renderCurrent();
@@ -1235,45 +1183,37 @@ document.addEventListener("DOMContentLoaded", function() {
 </script>
 <script>
   document.addEventListener('DOMContentLoaded', function() {
-    // 1. فتح الدرس مباشرة إذا كان في الرابط
     if (window.location.hash.startsWith('#lesson-')) {
         const lessonId = window.location.hash.replace('#lesson-', '');
         setTimeout(() => {
             if (typeof openLesson === 'function') openLesson(lessonId);
         }, 1000); 
     } else if (window.location.hash) {
-        // فتح التبويب مباشرة إذا كان في الرابط (مثلاً #nouns)
         const tabName = window.location.hash.replace('#', '');
         setTimeout(() => {
             if (typeof switchTab === 'function') switchTab(tabName);
         }, 500);
     }
 
-    // 2. دعم زر الرجوع للخلف في المتصفح (لكل الموقع)
     window.addEventListener('popstate', function(event) {
       const singleLesson = document.getElementById('singleLessonContent');
       
-      // إذا كنا في درس ونضغط رجوع، نغلق الدرس ونعود للقائمة
       if (singleLesson && !singleLesson.classList.contains('hidden')) {
         if (typeof closeSingleLesson === 'function') closeSingleLesson();
       } 
-      // إذا كنا في تبويب ونضغط رجوع، نعود للتبويب السابق
       else if (event.state && event.state.tab) {
         if (typeof switchTab === 'function') switchTab(event.state.tab);
       } else {
-        // العودة للتبويب الافتراضي (الأفعال) إذا لم تكن هناك حالة
-        if (typeof switchTab === 'function') switchTab('verbs');
+        if (typeof switchTab === 'function') switchTab('home');
       }
     });
 
-    // 3. إغلاق القائمة الجانبية عند النقر على أي تبويب في الهاتف
     document.querySelectorAll('.sidebar-item[data-tab]').forEach(btn => {
       btn.addEventListener('click', () => {
         if (btn.classList.contains('disabled')) return;
         const tab = btn.dataset.tab;
         if (typeof switchTab === 'function') switchTab(tab);
         
-        // إغلاق القائمة فوراً
         const sidebar = document.getElementById('sidebar');
         const overlay = document.getElementById('sidebarOverlay');
         if (sidebar) sidebar.classList.remove('open');
@@ -1281,7 +1221,6 @@ document.addEventListener("DOMContentLoaded", function() {
       });
     });
 
-    // إغلاق القائمة عند النقر على الطبقة الشفافة
     document.getElementById('sidebarOverlay').addEventListener('click', () => {
         document.getElementById('sidebar').classList.remove('open');
         document.getElementById('sidebarOverlay').classList.remove('active');
@@ -1298,20 +1237,5 @@ document.addEventListener("DOMContentLoaded", function() {
     });
   }
 </script>
-  <!-- شريط التنقل السفلي للموبايل -->
-<nav class="bottom-nav">
-    <button class="bottom-nav-item active" data-target="home" onclick="switchTab('home')">
-        <span class="icon">🏠</span> الرئيسية
-    </button>
-    <button class="bottom-nav-item" data-target="lessons" onclick="switchTab('lessons')">
-        <span class="icon">🎓</span> الدروس
-    </button>
-    <a href="glossary.html" class="bottom-nav-item" style="text-decoration: none;">
-        <span class="icon">📖</span> القاموس
-    </a>
-    <button class="bottom-nav-item" data-target="progress" onclick="switchTab('progress')">
-        <span class="icon">📊</span> التقدم
-    </button>
-</nav>
 </body>
 </html>
