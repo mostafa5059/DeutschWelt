@@ -1,0 +1,489 @@
+/* ============================================================
+   1. بطاقات القواعد (grammar cards)
+   ============================================================ */
+.grammar-a1-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+  margin-top: 10px;
+}
+.grammar-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: all .25s ease;
+  border-right: 5px solid var(--primary);
+}
+.grammar-card:hover {
+  box-shadow: 0 6px 18px rgba(79, 70, 229, .12);
+  transform: translateY(-2px);
+}
+.grammar-card.cat-basics        { border-right-color: #3b82f6; }
+.grammar-card.cat-grammar       { border-right-color: #8b5cf6; }
+.grammar-card.cat-communication { border-right-color: #10b981; }
+.grammar-card.cat-life          { border-right-color: #f59e0b; }
+.grammar-card.cat-time          { border-right-color: #ec4899; }
+
+.grammar-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  cursor: pointer;
+  user-select: none;
+  background: #f8fafc;
+  transition: background .2s ease;
+}
+.grammar-card-header:hover { background: #eef2ff; }
+
+.grammar-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.grammar-icon { font-size: 22px; flex-shrink: 0; }
+.grammar-titles { flex: 1; min-width: 0; }
+.grammar-title-de {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--primary-dark);
+  direction: ltr;
+  text-align: right;
+  margin-bottom: 2px;
+}
+.grammar-title-ar {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.grammar-level {
+  display: inline-block;
+  background: #dbeafe;
+  color: #1e40af;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+.grammar-arrow {
+  font-size: 12px;
+  color: var(--primary);
+  transition: transform .25s ease;
+  flex-shrink: 0;
+}
+.grammar-card.open .grammar-arrow { transform: rotate(180deg); }
+.grammar-card.open .grammar-content { display: block; }
+
+/* ============================================================
+   2. محتوى بطاقة القواعد
+   ============================================================ */
+.grammar-content {
+  display: none;
+  padding: 18px 20px;
+  background: var(--card-bg);
+  border-top: 1px solid var(--border-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Cairo', 'Amiri';
+  line-height: 1.9;
+  color: #334155;
+  overflow-x: auto;
+  width: 100%;
+  padding-bottom: 10px;
+}
+.grammar-content h4 {
+  color: var(--primary-dark);
+  font-size: 16px;
+  font-weight: 800;
+  margin: 16px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--border-color);
+}
+.grammar-content h4:first-child { margin-top: 0; }
+.grammar-content p { margin-bottom: 12px; color: var(--text-main); }
+.grammar-content ul { padding-right: 22px; margin-bottom: 14px; }
+.grammar-content ul ul { padding-right: 20px; margin-top: 6px; margin-bottom: 6px; }
+.grammar-content ul li {
+  margin-bottom: 8px;
+  padding-right: 15px;
+  position: relative;
+  color: var(--text-main);
+  line-height: 1.8;
+}
+.grammar-content ul li::before {
+  content: '•';
+  color: #3b82f6;
+  font-weight: bold;
+  position: absolute;
+  right: 0;
+}
+.grammar-content code {
+  background: #eff6ff;
+  color: var(--primary-dark);
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 13px;
+  direction: ltr;
+  display: inline-block;
+}
+.grammar-content strong,
+.grammar-content b {
+  color: #1e40af;
+  background: #eff6ff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+/* إخفاء محتوى القواعد داخل البطاقات (يُفتح عبر JS/Modal) */
+.grammar-card .grammar-content,
+.rule-section .rule-content { display: none !important; }
+
+/* ============================================================
+   3. جداول محتوى القواعد
+   ============================================================ */
+.grammar-content table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 20px 0;
+  direction: ltr;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .05);
+}
+.grammar-content th,
+.grammar-content td {
+  padding: 12px 10px;
+  text-align: center;
+  border-bottom: 1px solid #f1f5f9;
+  white-space: nowrap;
+}
+.grammar-content th {
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 14px 10px;
+  font-weight: 700;
+  border-bottom: 2px solid #bae6fd;
+}
+.grammar-content td {
+  background: #ffffff;
+  font-weight: 500;
+}
+.grammar-content tr:last-child td { border-bottom: none; }
+.grammar-content tr:hover td { background: #f8fafc; }
+.grammar-content td:first-child,
+.grammar-content th:first-child {
+  background: #f8fafc;
+  font-weight: bold;
+  color: #334155;
+  position: sticky;
+  left: 0;
+  z-index: 2;
+}
+.grammar-content tr:nth-child(even) td { background-color: #fcfcfc; }
+.grammar-content td[dir="rtl"],
+.grammar-content th[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+  font-weight: 600;
+}
+
+/* ============================================================
+   4. محتوى مودال القواعد (#grammarModalContent)
+   ============================================================ */
+#grammarModalContent {
+  font-size: 17px;
+  line-height: 2;
+  color: #1e293b;
+}
+#grammarModalContent h4,
+#grammarModalContent strong {
+  display: inline-block;
+  background: #eff6ff;
+  color: #1e40af;
+  padding: 4px 12px;
+  border-radius: 8px;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  font-weight: 800;
+  border-right: 4px solid #3b82f6;
+}
+#grammarModalContent p,
+#grammarModalContent ul li {
+  background: #f8fafc;
+  padding: 12px 18px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #f1f5f9;
+  transition: all 0.2s ease;
+}
+#grammarModalContent ul li:hover {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+}
+#grammarModalContent b,
+#grammarModalContent i {
+  color: #0f172a;
+  font-weight: bold;
+  direction: ltr;
+  display: inline-block;
+  padding: 0 4px;
+}
+#grammarModalContent table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 25px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, .05);
+  border: 1px solid #e2e8f0;
+}
+#grammarModalContent th {
+  background: #1e3a8a;
+  color: #ffffff;
+  padding: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+#grammarModalContent td {
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+  background: #ffffff;
+}
+#grammarModalContent td:first-child,
+#grammarModalContent th:first-child {
+  background: #f1f5f9;
+  font-weight: bold;
+  color: #0f172a;
+}
+#grammarModalContent tr:nth-child(even) td:not(:first-child) {
+  background: #f8fafc;
+}
+
+/* ============================================================
+   5. تمارين القواعد التفاعلية
+   ============================================================ */
+.grammar-exercises {
+  margin-top: 25px;
+  border-top: 2px dashed var(--border-color);
+  padding-top: 20px;
+}
+.grammar-exercises h4 {
+  font-size: 18px;
+  color: var(--primary);
+  margin-bottom: 15px;
+  font-weight: 800;
+}
+.exercise-block {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .02);
+  transition: transform .2s ease;
+}
+.exercise-block:hover { border-color: var(--primary-light); }
+.exercise-question {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: var(--text-main);
+}
+.exercise-options {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.exercise-options button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 2px solid var(--border-color);
+  background: var(--bg-color);
+  color: var(--text-main);
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 15px;
+  transition: all .2s ease;
+}
+.exercise-options button:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: #eef2ff;
+  color: var(--primary-dark);
+}
+.exercise-options button:disabled {
+  cursor: not-allowed;
+  opacity: .9;
+}
+.exercise-options button.correct {
+  background: #dcfce7 !important;
+  border-color: #10b981 !important;
+  color: #065f46 !important;
+}
+.exercise-options button.wrong {
+  background: #fee2e2 !important;
+  border-color: #ef4444 !important;
+  color: #991b1b !important;
+}
+.exercise-explanation {
+  display: none;
+  margin-top: 15px;
+  padding: 12px 15px;
+  background: #fffbeb;
+  border-right: 4px solid #f59e0b;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #92400e;
+  line-height: 1.6;
+}
+
+/* ============================================================
+   6. الوضع الليلي - بطاقات ومحتوى القواعد
+   ============================================================ */
+body.dark-mode .grammar-card-header { background: #0f172a; }
+body.dark-mode .grammar-card-header:hover { background: #1e293b; }
+body.dark-mode .grammar-title-de { color: #a5b4fc; }
+body.dark-mode .grammar-level { background: #1e3a8a; color: #93c5fd; }
+body.dark-mode .grammar-content h4 { color: #a5b4fc; border-bottom-color: #334155; }
+body.dark-mode .grammar-content code { background: #0f172a; color: #a5b4fc; }
+body.dark-mode .grammar-content strong { color: #a5b4fc; }
+body.dark-mode .grammar-content th { background: #0f172a; color: #a5b4fc; }
+body.dark-mode .grammar-content tr:nth-child(even) td { background: #0f172a; }
+body.dark-mode .grammar-tip { background: #78350f; color: #fcd34d; }
+body.dark-mode .grammar-letters { background: #0f172a; color: #a5b4fc; }
+
+body.dark-mode .exercise-block { background: #1e293b; border-color: #334155; }
+body.dark-mode .exercise-options button { background: #0f172a; border-color: #334155; color: #f1f5f9; }
+body.dark-mode .exercise-options button:hover:not(:disabled) { background: #1e293b; border-color: #6366f1; }
+body.dark-mode .exercise-options button.correct { background: #064e3b !important; border-color: #10b981 !important; color: #6ee7b7 !important; }
+body.dark-mode .exercise-options button.wrong { background: #7f1d1d !important; border-color: #ef4444 !important; color: #fca5a5 !important; }
+body.dark-mode .exercise-explanation { background: #78350f; color: #fcd34d; border-right-color: #f59e0b; }
+
+/* ============================================================
+   7. 🎨 محرك الألوان الذكي الشامل (نهاري + ليلي)
+   ============================================================ */
+:root {
+  --table-bg: #ffffff;
+  --table-text: #1e293b;
+  --table-border: #e2e8f0;
+  --table-th-bg: #1e3a8a;
+  --table-th-text: #ffffff;
+  --table-first-col-bg: #f1f5f9;
+  --table-even-bg: #f8fafc;
+  --code-bg: #eff6ff;
+  --code-text: #1e40af;
+  --box-bg: #f8fafc;
+  --box-border: #f1f5f9;
+}
+body.dark-mode {
+  --table-bg: #0f172a;
+  --table-text: #f1f5f9;
+  --table-border: #334155;
+  --table-th-bg: #1e3a8a;
+  --table-th-text: #ffffff;
+  --table-first-col-bg: #1e293b;
+  --table-even-bg: #1e293b;
+  --code-bg: #334155;
+  --code-text: #93c5fd;
+  --box-bg: #0f172a;
+  --box-border: #334155;
+}
+
+table,
+.grammar-content table,
+#grammarModalContent table {
+  background: var(--table-bg) !important;
+  border-color: var(--table-border) !important;
+  color: var(--table-text) !important;
+}
+th,
+.grammar-content th,
+#grammarModalContent th {
+  background: var(--table-th-bg) !important;
+  color: var(--table-th-text) !important;
+  border-color: var(--table-border) !important;
+}
+td,
+.grammar-content td,
+#grammarModalContent td {
+  background: var(--table-bg) !important;
+  color: var(--table-text) !important;
+  border-color: var(--table-border) !important;
+}
+td:first-child,
+.grammar-content td:first-child,
+#grammarModalContent td:first-child,
+th:first-child,
+.grammar-content th:first-child,
+#grammarModalContent th:first-child {
+  background: var(--table-first-col-bg) !important;
+  color: var(--table-text) !important;
+}
+tr:nth-child(even) td:not(:first-child),
+.grammar-content tr:nth-child(even) td:not(:first-child),
+#grammarModalContent tr:nth-child(even) td:not(:first-child) {
+  background: var(--table-even-bg) !important;
+  color: var(--table-text) !important;
+}
+.grammar-content code,
+#grammarModalContent code,
+.rule-content code {
+  background: var(--code-bg) !important;
+  color: var(--code-text) !important;
+}
+#grammarModalContent p,
+#grammarModalContent ul li,
+.grammar-content p,
+.grammar-content ul li {
+  background: var(--box-bg) !important;
+  border-color: var(--box-border) !important;
+  color: var(--table-text) !important;
+}
+body.dark-mode .grammar-content,
+body.dark-mode .rule-content,
+body.dark-mode #grammarModalContent {
+  color: var(--table-text) !important;
+}
+body.dark-mode #grammarModalContent h4,
+body.dark-mode #grammarModalContent strong,
+body.dark-mode .grammar-content h4,
+body.dark-mode .grammar-content strong,
+body.dark-mode .rule-content strong {
+  background: #1e3a8a !important;
+  color: #93c5fd !important;
+}
+
+/* ============================================================
+   8. استجابة الجوال
+   ============================================================ */
+@media (max-width: 600px) {
+  .grammar-a1-grid { grid-template-columns: 1fr; gap: 12px; }
+  .grammar-card-header { padding: 12px 14px; gap: 8px; }
+  .grammar-num { width: 24px; height: 24px; font-size: 12px; }
+  .grammar-icon { font-size: 18px; }
+  .grammar-title-de { font-size: 14px; }
+  .grammar-title-ar { font-size: 12px; }
+  .grammar-content { padding: 14px 16px; font-size: 14px; }
+  .grammar-content table { font-size: 12px; }
+  .grammar-content th,
+  .grammar-content td { padding: 6px 8px; }
+}
