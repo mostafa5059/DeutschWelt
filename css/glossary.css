@@ -1,9 +1,15 @@
 /* ============ تصميم صفحة القاموس ============ */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
 .glossary-wrapper {
     max-width: 1200px;
-    margin: 40px auto;
+    margin: 20px auto 40px;
     padding: 20px;
-    font-family: 'Cairo', 'Tajawal', sans-serif;
 }
 
 .glossary-header {
@@ -41,6 +47,7 @@
     font-size: 1.1rem;
     font-family: inherit;
     transition: border-color 0.3s;
+    box-sizing: border-box;
 }
 
 #search-input:focus {
@@ -76,11 +83,12 @@
     color: white;
 }
 
-/* شبكة الكلمات (Grid) */
+/* شبكة الكلمات */
 .glossary-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 20px;
+    align-items: start; /* لمنع تمدد البطاقات المجاورة عند التوسيع */
 }
 
 /* بطاقة الكلمة */
@@ -90,18 +98,26 @@
     padding: 20px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.05);
     border: 1px solid #f0f0f0;
-    transition: transform 0.2s, box-shadow 0.2s;
+    transition: all 0.3s ease;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    cursor: pointer; /* مؤشر اليد */
 }
 
 .glossary-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(0,0,0,0.1);
 }
 
-/* رأس البطاقة (الكلمة) */
+/* عند توسيع البطاقة */
+.glossary-card.expanded {
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(52, 152, 219, 0.2);
+    border-color: #3498db;
+    z-index: 10;
+}
+
+/* رأس البطاقة */
 .card-header {
     display: flex;
     justify-content: space-between;
@@ -126,21 +142,18 @@
 .article.die { color: #e74c3c; } /* أحمر */
 .article.das { color: #27ae60; } /* أخضر */
 
-/* تفاصيل الكلمة (الجمع، التصريف، الماضي) */
-.word-details {
-    font-size: 0.9rem;
-    color: #555;
-    line-height: 1.6;
+/* زر الصوت */
+.audio-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 0;
+    margin-left: 5px;
+    transition: transform 0.2s;
 }
-
-.word-details span {
-    display: block;
-    margin-bottom: 3px;
-}
-
-.word-details .label {
-    font-weight: bold;
-    color: #7f8c8d;
+.audio-btn:hover {
+    transform: scale(1.2);
 }
 
 /* الترجمة العربية */
@@ -148,9 +161,73 @@
     font-size: 1.1rem;
     font-weight: bold;
     color: #16a085;
-    margin-top: 10px;
     text-align: left;
     direction: rtl;
+}
+
+/* التفاصيل المخفية (تظهر عند الضغط) */
+.expanded-details {
+    display: none;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px dashed #e0e0e0;
+    animation: slideDown 0.3s ease-in-out;
+}
+
+.glossary-card.expanded .expanded-details {
+    display: block;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.expanded-details span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #555;
+}
+.expanded-details .label {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* تصميم جدول التصريفات */
+.conj-title {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #3498db;
+    margin-bottom: 8px;
+    margin-top: 10px;
+}
+
+.conj-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px 12px;
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 10px;
+}
+
+.conj-row .pron {
+    font-weight: bold;
+    color: #64748b;
+    font-size: 0.9rem;
+    display: block;
+}
+
+.conj-row .form {
+    font-weight: bold;
+    color: #0f172a;
+    font-size: 0.95rem;
+    display: block;
+    direction: ltr;
+    text-align: left;
 }
 
 /* رقم الدرس */
@@ -162,7 +239,6 @@
     border-radius: 5px;
     font-size: 0.8rem;
     margin-top: 10px;
-    align-self: flex-start;
 }
 
 .no-results {
@@ -170,130 +246,4 @@
     font-size: 1.2rem;
     color: #e74c3c;
     padding: 50px;
-    // دالة إظهار تفاصيل الكلمة في النافذة المنبثقة
-function showWordDetails(item) {
-    const modal = document.getElementById('word-modal');
-    const content = document.getElementById('modal-body-content');
-    
-    // تحديد لون الأداة
-    let articleColor = "#2c3e50";
-    if (item.article === "der") articleColor = "#2980b9";
-    if (item.article === "die") articleColor = "#e74c3c";
-    if (item.article === "das") articleColor = "#27ae60";
-
-    let html = `<h2 style="text-align:center; font-size: 2rem; margin-bottom: 10px;">
-        ${item.article ? `<span style="color:${articleColor}">${item.article}</span> ` : ''}
-        ${item.word}
-    </h2>`;
-    
-    html += `<p style="text-align:center; font-size:1.3rem; color:#16a085; font-weight:bold; margin-bottom: 25px;">${item.translation}</p>`;
-    
-    html += `<div style="background:#f8f9fa; padding: 20px; border-radius: 10px;">`;
-    
-    if (item.plural) html += `<p style="margin-bottom:10px;"><strong>الجمع (Plural):</strong> <span style="color:#e67e22; font-weight:bold;">${item.plural}</span></p>`;
-    if (item.conj) html += `<p style="margin-bottom:10px;"><strong>التصريف (هو/هي):</strong> <span style="color:#8e44ad; font-weight:bold;">${item.conj}</span></p>`;
-    if (item.past) html += `<p style="margin-bottom:10px;"><strong>الماضي (Perfekt):</strong> <span style="color:#2980b9; font-weight:bold;">${item.past}</span></p>`;
-    
-    html += `<p><strong>الدرس:</strong> ${item.lesson || '-'}</p>`;
-    html += `</div>`;
-    
-    content.innerHTML = html;
-    modal.style.display = 'flex';
-}
-
-// دالة إغلاق النافذة
-function closeWordModal() {
-    document.getElementById('word-modal').style.display = 'none';
-}
-
-// إغلاق النافذة عند الضغط في أي مكان خارجها
-window.addEventListener('click', function(event) {
-    const modal = document.getElementById('word-modal');
-    if (event.target === modal) {
-        closeWordModal();
-    }
-});
-}
-/* --- تأثير التبويب الفرعي للكلمة --- */
-.glossary-card {
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
-
-.glossary-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
-}
-
-/* تصميم القسم المخفي */
-.expanded-details {
-    display: none;
-    margin-top: 15px;
-    padding-top: 15px;
-    border-top: 1px dashed #e0e0e0;
-}
-
-/* عند إضافة كلاس expanded للبطاقة، يظهر القسم المخفي */
-.glossary-card.expanded {
-    transform: scale(1.02);
-    box-shadow: 0 10px 25px rgba(52, 152, 219, 0.2); /* لون أزرق خفيف */
-    border-color: #3498db;
-    z-index: 10;
-}
-
-.glossary-card.expanded .expanded-details {
-    display: block;
-    animation: slideDown 0.3s ease-in-out;
-}
-
-@keyframes slideDown {
-    from { opacity: 0; transform: translateY(-10px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
-/* تنسيق النصوص داخل التفاصيل */
-.expanded-details span {
-    display: block;
-    margin-bottom: 8px;
-    font-size: 0.95rem;
-    color: #555;
-}
-.expanded-details .label {
-    font-weight: bold;
-    color: #2c3e50;
-}
-/* --- تصميم جدول التصريفات --- */
-.conj-title {
-    font-size: 0.9rem;
-    font-weight: bold;
-    color: #3498db;
-    margin-bottom: 8px;
-    margin-top: 10px;
-}
-
-.conj-grid {
-    display: grid;
-    grid-template-columns: auto 1fr; /* عمود للضمير وعمود للفعل */
-    gap: 6px 12px;
-    background: #f8f9fa;
-    padding: 12px;
-    border-radius: 8px;
-    border: 1px solid #e2e8f0;
-    margin-bottom: 10px;
-}
-
-.conj-row .pron {
-    font-weight: bold;
-    color: #64748b; /* لون رمادي للضمير */
-    font-size: 0.9rem;
-    display: block;
-}
-
-.conj-row .form {
-    font-weight: bold;
-    color: #0f172a; /* لون داكن للفعل */
-    font-size: 0.95rem;
-    display: block;
-    direction: ltr;
-    text-align: left;
 }
