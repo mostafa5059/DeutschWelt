@@ -69,53 +69,76 @@ const LESSONS = [
     titleAr: "الدرس الأول (الجزء أ): التحيات والتعريف بالنفس",
     topic: "الأساسيات",
     emoji: "👋",
-    description: "في هذا الجزء نتعلم التحيات الأساسية (Hallo, Tschüs)، كيف نقدم أنفسنا (الاسم، البلد)، ونتعلم تصريف الأفعال مع الضمائر الشخصية.",
+    description: "في هذا الجزء نتعلم التحيات الأساسية، كيف نقدم أنفسنا ونسأل عن الآخرين، ونتعلم تصريف الأفعال الأساسية مع الضمائر الشخصية.",
     image: "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80",
     text: "Nina: Hallo! Ich bin Nina. Und du?\nNiklas: Hallo Nina! Ich heiße Niklas. Wie geht's?\nNina: Danke, gut. Und dir?\nNiklas: Auch gut, danke.\n\nFrau Weber: Guten Tag! Mein Name ist Nina Weber.\nHerr Hansen: Guten Tag, Frau Weber! Ich heiße Oliver Hansen.",
     textAr: "نينا: مرحباً! أنا نينا. وأنت؟\nنيكلاس: مرحباً نينا! اسمي نيكلاس. كيف الحال؟\nنينا: شكراً، بخير. وأنت؟\nنيكلاس: بخير أيضاً، شكراً.\n\nالسيدة فيبر: طاب يومك! اسمي نينا فيبر.\nالسيد هانسن: طاب يومك سيدة فيبر! اسمي أوليفر هانسن.",
-    words: ["Hallo", "Guten Tag", "Tschüs", "heißen", "kommen", "wohnen"],
+    words: ["Hallo", "Guten Tag", "Tschüs", "heißen", "kommen", "wohnen", "sein"],
     newWords: [
+      // --- 15 كلمة (تحيات وتواصل) ---
       w("Hallo", "مرحباً", "تحية"),
-      w("Guten Tag", "طاب يومك", "تحية رسمية"),
+      w("Guten Tag", "طاب يومك (رسمي)", "تحية"),
       w("Guten Morgen", "صباح الخير", "تحية"),
-      w("Tschüs", "مع السلامة", "وداع"),
-      w("Auf Wiedersehen", "إلى اللقاء", "وداع رسمي"),
+      w("Guten Abend", "مساء الخير", "تحية"),
       w("Gute Nacht", "تصبح على خير", "وداع"),
+      w("Tschüs", "مع السلامة (غير رسمي)", "وداع"),
+      w("Auf Wiedersehen", "إلى اللقاء (رسمي)", "وداع"),
+      w("Wie geht's?", "كيف الحال؟ (غير رسمي)", "تحية"),
+      w("Wie geht es Ihnen?", "كيف حالك؟ (رسمي)", "تحية"),
+      w("Danke", "شكراً", "تحية"),
+      w("der Name", "الاسم", "حياة"),
+      w("die Adresse", "العنوان", "حياة"),
+      w("die Telefonnummer", "رقم الهاتف", "تواصل"),
+      w("die E-Mail-Adresse", "البريد الإلكتروني", "تواصل"),
+      w("der Buchstabe", "الحرف الأبجدي", "لغة"),
+      
+      // --- 5 أفعال أساسية ---
       v("heißen", "يُسمى", ["heiße","heißt","heißt","heißen","heißt","heißen"], "hieß", "hat geheißen", "لغة", "unregelmäßig"),
       v("kommen", "يأتي", ["komme","kommst","kommt","kommen","kommt","kommen"], "kam", "ist gekommen", "حركة", "unregelmäßig"),
       v("wohnen", "يسكن", ["wohne","wohnst","wohnt","wohnen","wohnt","wohnen"], "wohnte", "hat gewohnt", "سكن"),
-      v("sein", "يكون", ["bin","bist","ist","sind","seid","sind"], "war", "ist gewesen", "أساسيات", "unregelmäßig")
+      v("sein", "يكون", ["bin","bist","ist","sind","seid","sind"], "war", "ist gewesen", "أساسيات", "unregelmäßig"),
+      v("buchstabieren", "يتهجى", ["buchstabiere","buchstabierst","buchstabiert","buchstabieren","buchstabiert","buchstabieren"], "buchstabierte", "hat buchstabiert", "لغة")
     ],
-    grammarTitle: "W-Fragen, Aussagesatz und Verben (الأسئلة والأفعال)",
-    grammar: `
-      <h4>💡 1. W-Frage und Aussagesatz (السؤال والجملة الخبرية):</h4>
-      <p>في كلتا الحالتين، <b>الفعل المُصرّف يأتي دائماً في المركز الثاني</b>.</p>
-      <table>
-        <tr><th>W-Wort</th><th>Verb (Pos. 2)</th><th>Subjekt</th></tr>
-        <tr><td>Wie</td><td>heißt</td><td>du?</td></tr>
-        <tr><td>Woher</td><td>kommst</td><td>du?</td></tr>
-      </table>
-      <table>
-        <tr><th>Subjekt (Pos. 1)</th><th>Verb (Pos. 2)</th><th>Rest</th></tr>
-        <tr><td>Ich</td><td>heiße</td><td>Nina.</td></tr>
-        <tr><td>Ich</td><td>komme</td><td>aus Deutschland.</td></tr>
-      </table>
+    grammar: {
+      title: "Verben, Personalpronomen und W-Fragen",
+      titleAr: "تصريف الأفعال، الضمائر الشخصية، والأسئلة",
+      explanation: `
+        <h4>💡 1. تصريف الأفعال في المضارع (Präsens):</h4>
+        <p>في اللغة الألمانية، الفعل يتغير شكله (نهايته) حسب الضمير. هناك أفعال منتظمة (تأخذ نهايات ثابتة) وأفعال شاذة (تتغير فيها حركة الجذر).</p>
+        <table>
+          <tr><th>الضمير (Pronomen)</th><th>sein (يكون) - شاذ</th><th>heißen (يُسمى) - منتظم</th><th>kommen (يأتي) - منتظم</th></tr>
+          <tr><td>ich (أنا)</td><td>bin</td><td>heiße</td><td>komme</td></tr>
+          <tr><td>du (أنت)</td><td>bist</td><td>heißt</td><td>kommst</td></tr>
+          <tr><td>er/sie/es (هو/هي/هو)</td><td>ist</td><td>heißt</td><td>kommt</td></tr>
+          <tr><td>wir (نحن)</td><td>sind</td><td>heißen</td><td>kommen</td></tr>
+          <tr><td>ihr (أنتم)</td><td>seid</td><td>heißt</td><td>kommt</td></tr>
+          <tr><td>sie/Sie (هم/حضرتك)</td><td>sind</td><td>heißen</td><td>kommen</td></tr>
+        </table>
+        <div class="rule-hint">💡 <b>ملاحظة:</b> الضمير <code>sie</code> (هم/هن) والضمير الرسمي <code>Sie</code> (حضرتك) يأخذان نفس تصريف الفعل دائماً.</div>
 
-      <h4>💡 2. Verben und Personalpronomen (تصريف الأفعال):</h4>
-      <table>
-        <tr><th>Pronomen</th><th>sein (يكون)</th><th>heißen (يُسمى)</th><th>kommen (يأتي)</th><th>wohnen (يسكن)</th></tr>
-        <tr><td>ich</td><td>bin</td><td>heiße</td><td>komme</td><td>wohne</td></tr>
-        <tr><td>du</td><td>bist</td><td>heißt</td><td>kommst</td><td>wohnst</td></tr>
-        <tr><td>er/sie/es</td><td>ist</td><td>heißt</td><td>kommt</td><td>wohnt</td></tr>
-        <tr><td>wir</td><td>sind</td><td>heißen</td><td>kommen</td><td>wohnen</td></tr>
-        <tr><td>ihr</td><td>seid</td><td>heißt</td><td>kommt</td><td>wohnt</td></tr>
-        <tr><td>sie/Sie</td><td>sind</td><td>heißen</td><td>kommen</td><td>wohnen</td></tr>
-      </table>
-    `,
+        <h4>💡 2. الجملة الخبرية (Aussagesatz):</h4>
+        <p>القاعدة الذهبية في الألمانية: <b>الفعل المُصرّف يأتي دائماً في المركز الثاني (Position 2)</b>.</p>
+        <ul>
+          <li><b>Ich</b> (1) <b>heiße</b> (2) Nina.</li>
+          <li><b>Ich</b> (1) <b>komme</b> (2) aus Deutschland.</li>
+        </ul>
+
+        <h4>💡 3. السؤال بأداة استفهام (W-Frage):</h4>
+        <p>أدوات الاستفهام تبدأ بـ W (مثل: Wer, Wie, Woher, Wo). في هذه الحالة، الفعل يظل في المركز الثاني.</p>
+        <table>
+          <tr><th>W-Wort (1)</th><th>Verb (2)</th><th>Subjekt (3)</th><th>الترجمة</th></tr>
+          <tr><td>Wie</td><td>heißt</td><td>du?</td><td>ما اسمك؟</td></tr>
+          <tr><td>Woher</td><td>kommst</td><td>du?</td><td>من أين أنت؟</td></tr>
+          <tr><td>Wo</td><td>wohnst</td><td>du?</td><td>أين تسكن؟</td></tr>
+        </table>
+      `
+    },
     exercises: [
       mc("Hallo, ich _____ Nina.", ["bin", "bist", "ist"], 0, "مع الضمير 'ich' نستخدم 'bin' من تصريف فعل sein."),
       mc("Woher _______ du?", ["kommst", "kommt", "kommen"], 0, "مع الضمير 'du' نضيف حرف st للفعل، فتصبح kommst."),
-      mc("___ heißen Sie? (السؤال الرسمي)", ["Wie", "Wo", "Woher"], 0, "للسؤال عن الاسم نستخدم 'Wie'.")
+      mc("___ heißen Sie? (السؤال الرسمي)", ["Wie", "Wo", "Woher"], 0, "للسؤال عن الاسم نستخدم 'Wie'."),
+      mc("Mein Name ___ Oliver Hansen.", ["ist", "bin", "bist"], 0, "كلمة Name مفرد، والفعل sein معه (هو) يصبح ist."),
+      mc("Wir ____ in Frankfurt.", ["wohnen", "wohnt", "wohnst"], 0, "مع الضمير wir (نحن)، الفعل المنتظم يأخذ النهاية en -> wohnen.")
     ]
   },
 
@@ -124,62 +147,87 @@ const LESSONS = [
     id: "NW1-L1-B",
     level: "A1.1",
     title: "Lektion 1 (Teil B): Woher kommen Sie?",
-    titleAr: "الدرس الأول (الجزء ب): البلدان، الأرقام، والرسمي/غير الرسمي",
+    titleAr: "الدرس الأول (الجزء ب): البلدان، الأشياء، والرسمي/غير الرسمي",
     topic: "الأساسيات",
-    emoji: "🔢",
-    description: "في هذا الجزء نتعلم الفرق بين du (غير رسمي) و Sie (رسمي)، نتحدث عن البلدان واللغات، ونتعلم الأرقام من 1 إلى 20 والحروف الأبجدية.",
+    emoji: "🌍",
+    description: "في هذا الجزء نتعلم الفرق بين du و Sie، البلدان واللغات، ونستخرج مفردات من صور الكتاب (الأشياء اليومية).",
     image: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
     text: "Selina: Woher kommen Sie, Frau Lang?\nFrau Lang: Ich komme aus Deutschland. Und wo wohnen Sie?\nSelina: Ich wohne in Frankfurt.\nFrau Lang: Welche Sprachen sprechen Sie?\nSelina: Ich spreche Spanisch, Englisch und Deutsch.",
     textAr: "سيلينا: من أين أنتِ يا سيدة لانغ؟\nالسيدة لانغ: أنا من ألمانيا. وأين تسكنين؟\nسيلينا: أنا أسكن في فرانكفورت.\nالسيدة لانغ: ما اللغات التي تتحدثينها؟\nسيلينا: أتحدث الإسبانية والإنجليزية والألمانية.",
-    words: ["Kindergarten", "Handtuch", "Flasche", "Koffer", "Nudeln", "sprechen"],
+    words: ["Kindergarten", "Handtuch", "Flasche", "Koffer", "Nudeln", "sprechen", "Deutschland"],
     newWords: [
-      w("der Kindergarten", "روضة الأطفال", "حياة"),
-      w("das Handtuch", "المنشفة", "منزل"),
-      w("die Flasche", "الزجاجة", "طعام"),
-      w("der Koffer", "حقيبة السفر", "سفر"),
-      w("das Würstchen", "النقانق الصغيرة", "طعام"),
+      // --- 10 بلدان ولغات ---
+      w("Deutschland", "ألمانيا", "بلدان"),
+      w("Österreich", "النمسا", "بلدان"),
+      w("die Schweiz", "سويسرا", "بلدان"),
+      w("die Türkei", "تركيا", "بلدان"),
+      w("die USA", "الولايات المتحدة", "بلدان"),
+      w("Deutsch", "اللغة الألمانية", "لغات"),
+      w("Englisch", "اللغة الإنجليزية", "لغات"),
+      w("Spanisch", "اللغة الإسبانية", "لغات"),
+      w("Arabisch", "اللغة العربية", "لغات"),
+      w("Französisch", "اللغة الفرنسية", "لغات"),
+      
+      // --- 10 أشياء من صور الكتاب (Seite 8 & 9) ---
+      w("das Handtuch", "المنشفة", "أشياء"),
+      w("die Flasche", "الزجاجة", "أشياء"),
+      w("der Koffer", "حقيبة السفر", "أشياء"),
+      w("der Kindergarten", "روضة الأطفال", "أماكن"),
       w("das Butterbrot", "ساندويتش الزبدة", "طعام"),
-      w("der Kranke", "المريض", "صحة"),
-      w("die Autobahn", "الطريق السريع", "سفر"),
+      w("das Würstchen", "النقانق الصغيرة", "طعام"),
+      w("der Kranke", "المريض", "أشخاص"),
+      w("die Autobahn", "الطريق السريع", "أماكن"),
       w("die Nudeln", "المعكرونة", "طعام"),
+      w("der Kaffee", "القهوة", "طعام"),
+
+      // --- أفعال ---
       v("sprechen", "يتحدث", ["spreche","sprichst","spricht","sprechen","sprecht","sprechen"], "sprach", "hat gesprochen", "لغة", "unregelmäßig")
     ],
-    grammarTitle: "du und Sie + Zahlen und Alphabet",
-    grammar: `
-      <h4>💡 1. du (غير رسمي) vs. Sie (رسمي):</h4>
-      <div class="info-block">
-        <div class="info-item">
-          <strong>du (informell)</strong>
-          للأصدقاء، العائلة، والأطفال.
-          <br><br>
-          <code>Wie heißt du?</code><br>
-          <code>Woher kommst du?</code>
+    grammar: {
+      title: "du und Sie + Länder und Sprachen",
+      titleAr: "الضمائر الرسمية وغير الرسمية + حروف الجر مع البلدان",
+      explanation: `
+        <h4>💡 1. du (غير رسمي) vs. Sie (رسمي):</h4>
+        <p>اختيار الضمير يعتمد على العلاقة بين المتحدثين:</p>
+        <div class="info-block">
+          <div class="info-item">
+            <strong>du (informell)</strong>
+            للأصدقاء، العائلة، الأطفال، والزملاء المقربين.
+            <br><br>
+            <code>Wie heißt du?</code> (ما اسمك؟)
+            <br>
+            <code>Woher kommst du?</code> (من أين أنت؟)
+            <br>
+            <code>Wo wohnst du?</code> (أين تسكن؟)
+          </div>
+          <div class="info-item">
+            <strong>Sie (formell)</strong>
+            للغرباء، العمل، كبار السن، أو في المواقف الرسمية (تُكتب دائماً بحرف S كبير).
+            <br><br>
+            <code>Wie heißen Sie?</code> (ما اسمك؟)
+            <br>
+            <code>Woher kommen Sie?</code> (من أين أنت؟)
+            <br>
+            <code>Wo wohnen Sie?</code> (أين تسكن؟)
+          </div>
         </div>
-        <div class="info-item">
-          <strong>Sie (formell)</strong>
-          للغرباء، العمل، والمواقف الرسمية.
-          <br><br>
-          <code>Wie heißen Sie?</code><br>
-          <code>Woher kommen Sie?</code>
-        </div>
-      </div>
+        <div class="rule-hint">💡 <b>انتبه:</b> عند استخدام <code>Sie</code>، نستخدم تصريف الفعل الخاص بالجمع <code>sie</code> (مثل: kommen, wohnen, heißen بدون إضافة حروف).</div>
 
-      <h4>💡 2. Länder und Sprachen (البلدان واللغات):</h4>
-      <p>نستخدم <code>aus</code> (من) مع البلدان:</p>
-      <ul>
-        <li>Ich komme aus <b>Deutschland</b>. (ألمانيا - بدون أداة)</li>
-        <li>Ich komme aus <b>der</b> Schweiz. (سويسرا - مؤنث)</li>
-        <li>Ich komme aus <b>der</b> Türkei. (تركيا - مؤنث)</li>
-      </ul>
-
-      <h4>💡 3. Zahlen 1-20 (الأرقام):</h4>
-      <p>eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf, dreizehn, vierzehn, fünfzehn, sechzehn, siebzehn, achtzehn, neunzehn, zwanzig.</p>
-    `,
+        <h4>💡 2. حرف الجر aus (من) مع البلدان:</h4>
+        <p>للسؤال عن الأصل (Woher? من أين؟)، نجيب باستخدام <code>aus</code> (من).</p>
+        <ul>
+          <li>مع معظم البلدان والمدن، لا نستخدم أداة: <br> <code>Ich komme aus Deutschland / aus Berlin.</code></li>
+          <li>بعض البلدان مؤنث (die) وتأخذ حالة Dativ مع aus (تصبح der): <br> <code>Ich komme aus <b>der</b> Schweiz / aus <b>der</b> Türkei.</code></li>
+          <li>بعض البلدان جمع (die) وتأخذ حالة Dativ (تصبح den): <br> <code>Ich komme aus <b>den</b> USA.</code></li>
+        </ul>
+      `
+    },
     exercises: [
       mc("Das ist Frau Lang. ___ kommt aus Deutschland.", ["Sie", "Er", "Es"], 0, "Frau Lang مؤنث، والضمير الرسمي لها هو 'Sie'."),
       mc("Herr Hansen, woher kommen ___?", ["Sie", "du", "ihr"], 0, "في الخطاب الرسمي مع Herr Hansen نستخدم 'Sie'."),
       mc("Ich komme aus ___ Schweiz.", ["der", "die", "das"], 0, "كلمة Schweiz مؤنث (die)، ومع حرف الجر aus تأخذ Dativ لتصبح 'der'."),
-      mc("Wie sagt man '10' auf Deutsch?", ["zehn", "zwei", "zwölf"], 0, "الرقم 10 بالألمانية هو zehn.")
+      mc("Woher kommst du? - Ich komme ___ Italien.", ["aus", "in", "von"], 0, "للسؤال عن الأصل نستخدم حرف الجر aus (من)."),
+      mc("Welche Sprache spricht man in Deutschland? - Man spricht ___.", ["Deutsch", "Englisch", "Spanisch"], 0, "اللغة التي يتحدث بها في ألمانيا هي الألمانية (Deutsch).")
     ]
   },
   /* ============ Lektion 1 ============ */
