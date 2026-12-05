@@ -16,8 +16,11 @@ const TRANSLATIONS = {
     filter_separable: "منفصلة", filter_reflexive: "انعكاسية",
     filter_dativ: "📌 Dativ", filter_sein: "✈️ sein",
     search_placeholder: "🔍 ابحث بالعربي أو الألماني...",
-    header_title: "🇩🇪 الأفعال والمفردات الألمانية A1 - A2.2",
-    header_subtitle: "منصة شاملة للمذاكرة والتحضير للامتحانات",
+    
+    // ✅ التعديلات هنا
+    header_title: "🇩🇪 DeutschWelt | الأفعال والمفردات الألمانية A1 - A2.2",
+    header_subtitle: "منصة DeutschWelt الشاملة للمذاكرة والتحضير للامتحانات",
+    
     check: "✔️ تحقق", next: "التالي ➡️", prev: "← السابق", skip: "⏭️ تخطي",
     show_answer: "👁️ إظهار الإجابة", listen: "🔊 استمع", restart: "🔄 إعادة من البداية",
     back_to_list: "← العودة للقائمة",
@@ -45,8 +48,11 @@ const TRANSLATIONS = {
     filter_separable: "Trennbar", filter_reflexive: "Reflexiv",
     filter_dativ: "📌 Dativ", filter_sein: "✈️ sein",
     search_placeholder: "🔍 Suche auf Arabisch oder Deutsch...",
-    header_title: "🇩🇪 Deutsche Verben und Vokabeln A1 - A2.2",
-    header_subtitle: "Umfassende Plattform zum Lernen und Üben",
+    
+    // ✅ التعديلات هنا
+    header_title: "🇩🇪 DeutschWelt | Deutsche Verben und Vokabeln A1 - A2.2",
+    header_subtitle: "Umfassende DeutschWelt Plattform zum Lernen und Üben",
+    
     check: "✔️ Prüfen", next: "Weiter ➡️", prev: "← Zurück", skip: "⏭️ Überspringen",
     show_answer: "👁️ Antwort zeigen", listen: "🔊 Anhören", restart: "🔄 Von vorne",
     back_to_list: "← Zurück zur Liste",
@@ -152,5 +158,3 @@ function applyLanguage() {
   const searchInput = document.getElementById('search');
   if (searchInput) searchInput.placeholder = t('search_placeholder');
 }
-
-// (تمت إزالة آخر سطر لأنه كان معطلاً: originalRenderVerbs)
