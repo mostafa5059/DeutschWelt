@@ -1,5 +1,5 @@
 {
-  "name": "DeutschWelt | تعلم اللغة الألمانية",
+  "name": "DeutschWelt App",
   "short_name": "DeutschWelt",
   "start_url": "./index.html",
   "display": "standalone",
@@ -7,13 +7,13 @@
   "theme_color": "#1e3a8a",
   "icons": [
     {
-      "src": "https://i.postimg.cc/ydZLD0k3/Whats-App-Image-2026-12-05-at-10-45-43-PM.jpg",
+      "src": "images/logo.jpg",
       "sizes": "192x192",
       "type": "image/jpeg",
       "purpose": "any maskable"
     },
     {
-      "src": "https://i.postimg.cc/ydZLD0k3/Whats-App-Image-2026-12-05-at-10-45-43-PM.jpg",
+      "src": "images/logo.jpg",
       "sizes": "512x512",
       "type": "image/jpeg",
       "purpose": "any maskable"
