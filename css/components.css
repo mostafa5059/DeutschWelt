@@ -1,0 +1,348 @@
+/* ============================================================
+   المكونات المشتركة: Modal, Badges, Conjugation, Flashcards...
+   ============================================================ */
+
+/* ---------- Modal ---------- */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, .6);
+  z-index: 100;
+  padding: 20px;
+  overflow-y: auto;
+}
+.modal.active { display: flex; align-items: center; justify-content: center; }
+
+.modal-content {
+  background: var(--card-bg);
+  border-radius: var(--radius-xl);
+  max-width: 680px;
+  width: 100%;
+  padding: 35px;
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+.modal-content h2 {
+  color: var(--primary-dark);
+  margin-bottom: 10px;
+  display: inline-block;
+  font-size: 32px;
+  font-weight: 800;
+}
+.close-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ---------- Badges ---------- */
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 6px 6px 15px 0;
+}
+.badge.trennbar      { background: #dbeafe; color: #1e40af; }
+.badge.reflexiv      { background: #fce7f3; color: #9d174d; }
+.badge.unregelmäßig  { background: #fef3c7; color: #92400e; }
+.badge.regular       { background: #dcfce7; color: #166534; }
+
+/* ---------- Rule Hint ---------- */
+.rule-hint {
+  background: #fffbeb;
+  border-right: 4px solid #f59e0b;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #92400e;
+  margin-bottom: 20px;
+}
+
+/* ---------- Section Title ---------- */
+.section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 25px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--border-color);
+}
+
+/* ---------- Conjugation Grid ---------- */
+.conj-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.conj-item {
+  background: #fff;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--border-color);
+  font-weight: 600;
+}
+.conj-item .pron {
+  color: var(--primary-dark);
+  font-weight: 700;
+  min-width: 80px;
+  direction: rtl;
+}
+.conj-item span:not(.pron) {
+  direction: ltr;
+  text-align: left;
+  font-weight: 700;
+}
+
+/* ---------- Meta ---------- */
+.meta {
+  background: #eff6ff;
+  padding: 16px;
+  border-radius: 12px;
+  margin-top: 10px;
+  font-size: 15px;
+  border: 1px solid #bfdbfe;
+  font-weight: 600;
+}
+
+/* ---------- Info Block ---------- */
+.info-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 12px;
+}
+.info-item {
+  background: #f0fdf4;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 15px;
+  border-right: 5px solid var(--accent);
+  font-weight: 600;
+}
+.info-item strong {
+  color: #065f46;
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+/* ---------- Rules Container (تبويب القواعد) ---------- */
+.rules-container {
+  background: var(--card-bg);
+  padding: 40px;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+}
+.rule-section {
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+}
+.rule-section:last-child { border-bottom: none; }
+.rule-section h3 {
+  color: var(--primary-dark);
+  margin-bottom: 15px;
+  font-size: 22px;
+  border-right: 6px solid var(--primary);
+  padding: 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fafc;
+  border-radius: 14px;
+  font-weight: 800;
+}
+.rule-section h3::after {
+  content: '▼';
+  font-size: 16px;
+  color: var(--primary);
+  transition: var(--transition);
+}
+.rule-section.open h3::after { transform: rotate(180deg); }
+
+.rule-content {
+  display: none;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  margin-top: 20px;
+}
+.rule-section.open .rule-content { display: block; }
+.rule-content p {
+  font-size: 17px;
+  color: var(--text-main);
+  margin-bottom: 18px;
+  line-height: 2;
+}
+.rule-content ul { padding-right: 25px; margin-bottom: 25px; }
+.rule-content li {
+  font-size: 16px;
+  color: var(--text-main);
+  margin-bottom: 14px;
+  line-height: 1.9;
+}
+.rule-content code {
+  background: #eff6ff;
+  color: var(--primary-dark);
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* ---------- Example Box ---------- */
+.example-box {
+  background: #f0fdf4;
+  border-right: 5px solid var(--accent);
+  padding: 25px 30px;
+  margin: 25px 0;
+  border-radius: 12px;
+  font-size: 16px;
+  line-height: 2.1;
+}
+.example-box strong { color: #047857; font-weight: 800; }
+
+/* ---------- General Table ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 25px 0;
+  font-size: 15px;
+  border: 1px solid var(--border-color);
+}
+th, td {
+  border: 1px solid var(--border-color);
+  padding: 14px;
+  text-align: center;
+}
+th {
+  background: #eff6ff;
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+/* ---------- Flashcards ---------- */
+.flashcard-container { max-width: 550px; margin: 40px auto; }
+.flashcard {
+  background: var(--card-bg);
+  border-radius: var(--radius-xl);
+  padding: 60px 30px;
+  cursor: pointer;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border: 2px solid var(--border-color);
+  transition: var(--transition);
+}
+.flashcard:hover { border-color: var(--primary-light); }
+.flashcard-front {
+  color: var(--primary-dark);
+  font-size: 36px;
+  font-weight: 700;
+}
+.flashcard-back {
+  color: var(--accent);
+  font-size: 36px;
+  font-weight: 700;
+  display: none;
+}
+.flashcard-hint {
+  color: #94a3b8;
+  font-size: 16px;
+  margin-top: 25px;
+  font-weight: 600;
+}
+
+/* ---------- Button Next ---------- */
+.btn-next {
+  display: block;
+  margin: 35px auto;
+  padding: 16px 45px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+  transition: var(--transition);
+}
+.btn-next:hover { background: var(--primary-dark); }
+
+/* ---------- Placeholder Tab ---------- */
+.placeholder-tab {
+  background: #fff;
+  padding: 50px 30px;
+  border-radius: var(--radius-xl);
+  text-align: center;
+  border: 2px dashed var(--border-color);
+}
+.placeholder-tab h3 {
+  color: var(--primary-dark);
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+.placeholder-tab p { color: var(--text-muted); font-size: 16px; }
+
+/* ============================================================
+   الوضع الليلي
+   ============================================================ */
+body.dark-mode .modal-content { background: #1e293b; color: #f1f5f9; }
+body.dark-mode .modal-content h2 { color: #a5b4fc; }
+body.dark-mode .section-title { color: #a5b4fc; border-bottom-color: #334155; }
+body.dark-mode .conj-item { background: #0f172a; border-color: #334155; color: #f1f5f9; }
+body.dark-mode .conj-item .pron { color: #a5b4fc; }
+body.dark-mode .example-box { background: #064e3b; border-right-color: #10b981; color: #f1f5f9; }
+body.dark-mode .example-box strong { color: #6ee7b7; }
+body.dark-mode .info-item { background: #064e3b; color: #f1f5f9; }
+body.dark-mode .info-item strong { color: #6ee7b7; }
+
+body.dark-mode table { border-color: #334155; }
+body.dark-mode th { background: #1e293b; color: #a5b4fc; }
+body.dark-mode td { border-color: #334155; color: #f1f5f9; }
+
+body.dark-mode .rules-container { background: #1e293b; border-color: #334155; }
+body.dark-mode .rule-section h3 { background: #0f172a; color: #a5b4fc; }
+body.dark-mode .rule-content { background: #0f172a; border-color: #334155; color: #f1f5f9; }
+body.dark-mode .rule-content p,
+body.dark-mode .rule-content li { color: #f1f5f9; }
+body.dark-mode .rule-content code { background: #1e293b; color: #a5b4fc; }
+
+body.dark-mode .flashcard { background: #1e293b; border-color: #334155; }
+body.dark-mode .flashcard-front { color: #a5b4fc; }
+
+body.dark-mode .badge.regular      { background: #064e3b; color: #6ee7b7; }
+body.dark-mode .badge.unregelmäßig { background: #78350f; color: #fcd34d; }
+body.dark-mode .badge.trennbar     { background: #1e3a8a; color: #93c5fd; }
+body.dark-mode .badge.reflexiv     { background: #831843; color: #f9a8d4; }
+
+body.dark-mode .rule-hint { background: #78350f; color: #fcd34d; }
+body.dark-mode .placeholder-tab { background: #1e293b; border-color: #334155; }
+
+/* ============================================================
+   استجابة الجوال
+   ============================================================ */
+@media (max-width: 768px) {
+  .conj-grid { grid-template-columns: 1fr; }
+  .modal-content { padding: 20px 15px; border-radius: 16px; }
+  .modal-content h2 { font-size: 24px; }
+  .info-block { grid-template-columns: 1fr; }
+}
