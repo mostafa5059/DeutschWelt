@@ -214,3 +214,51 @@ window.addEventListener('click', function(event) {
     }
 });
 }
+/* --- تأثير التبويب الفرعي للكلمة --- */
+.glossary-card {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.glossary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+/* تصميم القسم المخفي */
+.expanded-details {
+    display: none;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px dashed #e0e0e0;
+}
+
+/* عند إضافة كلاس expanded للبطاقة، يظهر القسم المخفي */
+.glossary-card.expanded {
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(52, 152, 219, 0.2); /* لون أزرق خفيف */
+    border-color: #3498db;
+    z-index: 10;
+}
+
+.glossary-card.expanded .expanded-details {
+    display: block;
+    animation: slideDown 0.3s ease-in-out;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* تنسيق النصوص داخل التفاصيل */
+.expanded-details span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #555;
+}
+.expanded-details .label {
+    font-weight: bold;
+    color: #2c3e50;
+}
