@@ -121,12 +121,13 @@ function applyLanguage() {
   document.documentElement.lang = currentLanguage;
   document.documentElement.dir = currentLanguage === 'ar' ? 'rtl' : 'ltr';
 
-  // العنوان والوصف
+   // تم إيقاف هذه الأسطر لأننا نستخدم صورة (لوجو) في الهيدر بدلاً من النص
+  /*
   const headerTitle = document.querySelector('header h1');
   const headerSubtitle = document.querySelector('header p');
-  if (headerTitle) headerTitle.innerHTML = t('header_title');  // غيرنا textContent إلى innerHTML
-  if (headerSubtitle) headerSubtitle.innerHTML = t('header_subtitle'); // غيرنا textContent إلى innerHTML
-
+  if (headerTitle) headerTitle.innerHTML = t('header_title');
+  if (headerSubtitle) headerSubtitle.innerHTML = t('header_subtitle');
+  */
   // زر تبديل اللغة
   const langBtn = document.getElementById('langSwitchBtn');
   if (langBtn) langBtn.textContent = t('switch_lang');
