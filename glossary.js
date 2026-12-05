@@ -876,16 +876,12 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // العرض الأولي
+      // العرض الأولي
     renderGlossary(); 
-});
-    // العرض الأولي (السطر 880)
-    renderGlossary(); 
-
-}); // <--- هذا هو السطر 881 (نهاية حدث DOMContentLoaded)
+}); // <--- إغلاق حدث DOMContentLoaded
 
 // ==========================================
-// الدوال الجديدة (توضع هنا، بعد السطر 881)
+// الدوال العامة (توضع هنا، خارج أي قوس آخر)
 // ==========================================
 
 // دالة النطق الصوتي
@@ -900,6 +896,51 @@ function speakWord(text) {
         alert('متصفحك لا يدعم النطق الصوتي.');
     }
 }
+
+// دالة إظهار النافذة المنبثقة
+function showWordDetails(item) {
+    const modal = document.getElementById('word-modal');
+    const content = document.getElementById('modal-body-content');
+    if(!modal || !content) return;
+
+    let articleColor = "#2c3e50";
+    if (item.article === "der") articleColor = "#2980b9";
+    if (item.article === "die") articleColor = "#e74c3c";
+    if (item.article === "das") articleColor = "#27ae60";
+
+    let html = `<h2 style="text-align:center; font-size: 2rem; margin-bottom: 10px;">
+        ${item.article ? `<span style="color:${articleColor}">${item.article}</span> ` : ''}
+        ${item.word} 
+        <button class="audio-btn" style="font-size:24px; vertical-align:middle; margin-right:10px;" onclick="speakWord('${item.article ? item.article + ' ' : ''}${item.word}')">🔊</button>
+    </h2>`;
+    
+    html += `<p style="text-align:center; font-size:1.3rem; color:#16a085; font-weight:bold; margin-bottom: 25px;">${item.translation}</p>`;
+    
+    html += `<div style="background:#f8f9fa; padding: 20px; border-radius: 10px; direction: rtl;">`;
+    
+    if (item.plural) html += `<p style="margin-bottom:10px;"><strong>الجمع (Plural):</strong> <span style="color:#e67e22; font-weight:bold;">${item.plural}</span></p>`;
+    if (item.conj) html += `<p style="margin-bottom:10px;"><strong>التصريف:</strong> <span style="color:#8e44ad; font-weight:bold;">${item.conj}</span></p>`;
+    if (item.past) html += `<p style="margin-bottom:10px;"><strong>الماضي:</strong> <span style="color:#2980b9; font-weight:bold;">${item.past}</span></p>`;
+    
+    html += `<p><strong>الدرس:</strong> ${item.lesson || '-'}</p>`;
+    html += `</div>`;
+    
+    content.innerHTML = html;
+    modal.style.display = 'flex';
+}
+
+// دالة إغلاق النافذة
+function closeWordModal() {
+    document.getElementById('word-modal').style.display = 'none';
+}
+
+// إغلاق النافذة عند الضغط في الخارج
+window.addEventListener('click', function(event) {
+    const modal = document.getElementById('word-modal');
+    if (event.target === modal) {
+        closeWordModal();
+    }
+});
 
 // دالة إظهار النافذة المنبثقة
 function showWordDetails(item) {
