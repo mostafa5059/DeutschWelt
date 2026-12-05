@@ -1519,6 +1519,324 @@ const LESSONS = [
       mc("Wo schlafen Sie? - Ich schlafe ___ Schlafzimmer.", ["ins", "im", "in die"], 1, "السؤال بـ (Wo? أين) يدل على سكون، لذلك نستخدم Dativ. Schlafzimmer محايد (das)، لذلك in + dem = im.")
     ]
   },
+     /* ============ Plattform 3: Wiederholung (Lektion 7-9) ============ */
+  {
+    id: "A1.2-P3", level: "A1.2", title: "Plattform 3: Wiederholung", titleAr: "منصة المراجعة 3: مراجعة الدروس 7-9", topic: "Wiederholung", emoji: "🔄",
+    description: "مراجعة شاملة ومكثفة لما تعلمناه في الدروس السابقة (السكن، الصحة، وروتين العمل).",
+    text: "Ich wohne in einer kleinen Wohnung im Zentrum. Leider bin ich oft krank. Der Arzt sagt: 'Sie müssen mehr Sport machen und täglich zu Fuß gehen. Sie dürfen nicht so viel sitzen.' Wenn ich nach Hause komme, stelle ich meine Tasche in den Flur und lege mich ins Bett. Ich muss mich ausruhen.",
+    textAr: "أنا أسكن في شقة صغيرة في المركز. لسوء الحظ، أنا مريض غالباً. يقول الطبيب: 'يجب عليك ممارسة المزيد من الرياضة والمشي يومياً. لا يُسمح لك بالجلوس كثيراً.' عندما أعود إلى المنزل، أضع حقيبتي في الممر وأستلقي في السرير. يجب أن أرتاح.",
+    words: [
+      // مفردات من الدروس الثلاثة
+      w("die Treppe", "السلالم / الدرج", "Wohnen"),
+      w("der Flur", "الممر", "Wohnen"),
+      w("täglich", "يومياً", "Alltag"),
+      w("manchmal", "أحياناً", "Alltag"),
+      w("nie", "أبداً", "Alltag"),
+      w("zu Fuß gehen", "يمشي على قدميه", "Fitness"),
+      w("das Medikament", "الدواء", "Gesundheit"),
+      w("die Wunde", "الجرح", "Gesundheit"),
+      w("der Husten", "الكحة", "Gesundheit"),
+      v("ruhen / sich ausruhen", "يرتاح", ["ich ruhe mich aus", "du ruhst dich aus", "er/sie/es ruht sich aus", "wir ruhen uns aus", "ihr ruht euch aus", "sie/Sie ruhen sich aus"], "ruhte sich aus", "hat sich ausgeruht", "Gesundheit", "regelmäßig"),
+      v("trainieren", "يتدرب", ["ich trainiere", "du trainierst", "er/sie/es trainiert", "wir trainieren", "ihr trainiert", "sie/Sie trainieren"], "trainierte", "hat trainiert", "Fitness", "regelmäßig"),
+      v("empfehlen", "ينصح / يوصي", ["ich empfehle", "du empfiehlst", "er/sie/es empfiehlt", "wir empfehlen", "ihr empfehlt", "sie/Sie empfehlen"], "empfahl", "hat empfohlen", "Arzt", "unregelmäßig"),
+      v("mitbringen", "يجلب معه", ["ich bringe mit", "du bringst mit", "er/sie/es bringt mit", "wir bringen mit", "ihr bringt mit", "sie/Sie bringen mit"], "brachte mit", "hat mitgebracht", "Party", "trennbar")
+    ],
+    grammar: {
+      title: "Wiederholung: Imperativ, Wechselpräpositionen & Modalverben",
+      titleAr: "مراجعة: صيغة الأمر، حروف الجر المتغيرة، والأفعال المساعدة",
+      explanation: "1️⃣ **Imperativ (الأمر):** لإعطاء تعليمات.\n- (du): **Stell** den Fernseher ins Schlafzimmer! (ضع التلفاز...).\n- (Sie): **Gehen Sie** täglich zu Fuß! (اذهب يومياً...).\n\n2️⃣ **Wechselpräpositionen (حروف الجر المتغيرة):**\n- **Wohin? (حركة) -> Akkusativ:** Ich stelle den Stuhl **in das (ins)** Wohnzimmer. / Ich gehe **in den** Flur.\n- **Wo? (سكون) -> Dativ:** Der Stuhl steht **in dem (im)** Wohnzimmer. / Ich bin **in dem (im)** Bett.\n\n3️⃣ **Modalverben (الأفعال المساعدة):**\n- **müssen (يجب):** Ich **muss** mich ausruhen.\n- **dürfen (يُسمح):** Du **darfst** nicht rauchen (ممنوع).\n- **sollen (ينبغي/نصيحة):** Der Arzt sagt, ich **soll** viel Tee trinken."
+    },
+    exercises: [
+      mc("Der Arzt sagt, ich ___ viel Wasser trinken (نصيحة).", ["muss", "darf", "soll"], 2, "النصيحة من طرف آخر (الطبيب) نستخدم معها الفعل sollen."),
+      mc("Wohin legst du das Buch? - Ich lege es ___ Regal.", ["auf das", "auf dem", "in dem"], 0, "السؤال بـ Wohin (حركة)، الفعل legen، نستخدم حالة النصب Akkusativ. Regal محايد (das)، لذلك auf das."),
+      mc("Wo ist der Teppich? - Er liegt ___ Boden.", ["auf den", "auf dem", "in den"], 1, "السؤال بـ Wo (سكون)، الفعل liegen، نستخدم حالة الجر Dativ. Boden مذكر (der)، لذلك auf dem."),
+      mc("Tina ist krank. Sie ___ heute nicht zur Schule gehen.", ["muss", "darf", "soll"], 1, "المنع (nicht dürfen) يعني لا يُسمح لها بالذهاب بسبب المرض."),
+      mc("___ (sein) bitte leise! Das Kind schläft.", ["Bist", "Sei", "Seid"], 1, "صيغة الأمر للفعل sein مع (du) هي (Sei)."),
+      mc("Ich gehe jeden Tag 30 Minuten ___.", ["Fahrrad fahren", "zu Fuß", "die Treppe"], 1, "عبارة (zu Fuß gehen) تعني المشي على القدمين، وهي الأنسب لسياق المشي 30 دقيقة.")
+    ]
+  },
+     /* ============ Lektion 10: Studium und Beruf (Teil A) ============ */
+  {
+    id: "A1.2-10A", level: "A1.2", title: "Lektion 10: Studium und Beruf (Teil A)", titleAr: "الدرس العاشر: الدراسة والمهنة (الجزء أ)", topic: "Beruf", emoji: "👨‍💻",
+    description: "في هذا الجزء نتعلم مفردات الوظائف، روتين اليوم، والزمن الماضي (Perfekt) مع الفعل المساعد haben.",
+    text: "Was ist wichtig im Beruf? Die Arbeit muss interessant sein und Spaß machen. Daniel ist Student. Gestern hat er sechs Stunden gelernt. Er hat eine Präsentation geplant und dann eine Pizza geholt. Der Professor hat immer nur geredet.",
+    textAr: "ما هو المهم في المهنة؟ يجب أن يكون العمل ممتعاً ومثيراً للاهتمام. دانيال طالب. أمس درس لمدة ست ساعات. لقد خطط لدرس تقديمي ثم جلب بيتزا. الأستاذ كان يتحدث فقط طوال الوقت.",
+    words: [
+      // المهن (Jobs)
+      w("der Architekt", "المهندس المعماري", "Beruf"),
+      w("der Kellner", "النادل", "Beruf"),
+      w("der Informatiker", "عالم الكمبيوتر / مبرمج", "Beruf"),
+      w("der Student", "الطالب الجامعي", "Studium"),
+      w("die Studentin", "الطالبة الجامعية", "Studium"),
+      w("der Künstler", "الفنان", "Beruf"),
+      w("der Reiseführer", "المرشد السياحي", "Beruf"),
+      // مفردات العمل
+      w("die Arbeit", "العمل", "Beruf"),
+      w("der Beruf", "المهنة", "Beruf"),
+      w("die Karriere", "المسار المهني", "Beruf"),
+      w("das Geld", "المال", "Beruf"),
+      w("das Team", "الفريق", "Beruf"),
+      w("anstrengend", "متعب / مرهق", "Adjektiv"),
+      w("interessant", "مثير للاهتمام", "Adjektiv"),
+      // الأفعال
+      v("recherchieren", "يبحث (يجمع معلومات)", ["ich recherchiere", "du recherchierst", "er/sie/es recherchiert", "wir recherchieren", "ihr recherchiert", "sie/Sie recherchieren"], "recherchierte", "hat recherchiert", "Studium", "regelmäßig"),
+      v("planen", "يخطط", ["ich plane", "du planst", "er/sie/es plant", "wir planen", "ihr plant", "sie/Sie planen"], "plante", "hat geplant", "Studium", "regelmäßig"),
+      v("verdienen", "يكسب (مالاً)", ["ich verdiene", "du verdienst", "er/sie/es verdient", "wir verdienen", "ihr verdient", "sie/Sie verdienen"], "verdiente", "hat verdient", "Beruf", "regelmäßig")
+    ],
+    grammar: {
+      title: "Perfekt mit haben (Regelmäßige & Unregelmäßige Verben)",
+      titleAr: "الزمن الماضي (Perfekt) مع الفعل المساعد haben",
+      explanation: "للحديث عن الماضي، نستخدم تركيباً من جزأين (Satzklammer):\n[الفعل المساعد haben] + [Partizip II - التصريف الثالث للفعل] في نهاية الجملة.\n\n1️⃣ **الأفعال المنتظمة (Regelmäßig):** (ge...t)\n- machen -> ge**macht** (Ich habe das ge**macht**).\n- lernen -> ge**lernt**.\n- arbeiten -> ge**arbeitet** (لأن الجذر ينتهي بـ t).\n\n2️⃣ **الأفعال المنتهية بـ -ieren:** (بدون ge)\n- studieren -> stud**iert**.\n- telefonieren -> telefon**iert**.\n\n3️⃣ **الأفعال الشاذة (Unregelmäßig):** (ge...en)\n- lesen -> ge**lesen**\n- sprechen -> ge**sprochen**\n- finden -> ge**funden**\n\n**💡 قاعدة هامة:** 90% من الأفعال تستخدم (haben) في الزمن الماضي. تصريف haben هو: (ich habe, du hast, er/sie/es hat...)."
+    },
+    exercises: [
+      mc("Ich ___ gestern sechs Stunden ___.", ["habe ... gelernt", "bin ... gelernt", "habe ... gelernen"], 0, "الفعل lernen منتظم، والزمن الماضي يحتاج إلى haben: Ich habe gelernt."),
+      mc("Er ___ an der Uni ___.", ["hat ... studiert", "ist ... studiert", "hat ... gestudiert"], 0, "الأفعال المنتهية بـ -ieren لا تأخذ ge- في التصريف الثالث: studiert."),
+      mc("Wir ___ einen Film ___.", ["haben ... gesehen", "sind ... gesehen", "haben ... geseht"], 0, "الفعل sehen شاذ، وتصريفه الثالث هو gesehen، ويأخذ haben."),
+      mc("Was ist wichtig im Beruf? - Ich möchte viel Geld ___.", ["verdienen", "machen", "arbeiten"], 0, "للتعبير عن كسب المال نستخدم الفعل verdienen.")
+    ]
+  },
+
+  /* ============ Lektion 10: Studium und Beruf (Teil B) ============ */
+  {
+    id: "A1.2-10B", level: "A1.2", title: "Lektion 10: Studium und Beruf (Teil B)", titleAr: "الدرس العاشر: الدراسة والمهنة (الجزء ب)", topic: "Bewerbung", emoji: "📞",
+    description: "في هذا الجزء نتعلم مفردات البحث عن عمل والمكالمات الهاتفية، والزمن الماضي مع الفعل المساعد sein.",
+    text: "Claudia hat früher in einem Büro gearbeitet. Sie hat eine Stellenanzeige gelesen und eine Bewerbung geschrieben. Sie ist zu einem Bewerbungsgespräch gegangen. Sie hat die Stelle bekommen. Früher ist sie zwei Stunden zur Arbeit gefahren, jetzt braucht sie nur 15 Minuten.",
+    textAr: "كلوديا عملت سابقاً في مكتب. قرأت إعلان وظيفة وكتبت طلب توظيف. ذهبت إلى مقابلة عمل. حصلت على الوظيفة. سابقاً كانت تقود سيارتها للعمل لمدة ساعتين، الآن تحتاج فقط 15 دقيقة.",
+    words: [
+      w("die Stellenanzeige", "إعلان وظيفة", "Bewerbung"),
+      w("die Bewerbung", "طلب التوظيف (السيرة الذاتية)", "Bewerbung"),
+      w("das Bewerbungsgespräch", "مقابلة العمل", "Bewerbung"),
+      w("die Firma", "الشركة", "Beruf"),
+      w("die Sekretärin", "السكرتيرة", "Beruf"),
+      w("der Anruf", "المكالمة الهاتفية", "Telefon"),
+      w("die Durchwahl", "الرقم الداخلي (التحويلة)", "Telefon"),
+      w("der Händler", "التاجر", "Beruf"),
+      w("der Markt", "السوق", "Alltag"),
+      v("sich bewerben", "يتقدم بطلب وظيفة", ["ich bewerbe mich", "du bewirbst dich", "er/sie/es bewirbt sich", "wir bewerben uns", "ihr bewerbt euch", "sie/Sie bewerben sich"], "bewarb sich", "hat sich beworben", "Bewerbung", "unregelmäßig"),
+      v("sich melden", "يتصل / يسجل حضوره", ["ich melde mich", "du meldest dich", "er/sie/es meldet sich", "wir melden uns", "ihr meldet euch", "sie/Sie melden sich"], "meldete sich", "hat sich gemeldet", "Telefon", "regelmäßig"),
+      v("nachfragen", "يستفسر / يسأل للمتابعة", ["ich frage nach", "du fragst nach", "er/sie/es fragt nach", "wir fragen nach", "ihr fragt nach", "sie/Sie fragen nach"], "fragte nach", "hat nachgefragt", "Telefon", "trennbar"),
+      v("verbinden", "يُحوّل (في الهاتف)", ["ich verbinde", "du verbindest", "er/sie/es verbindet", "wir verbinden", "ihr verbindet", "sie/Sie verbinden"], "verband", "hat verbunden", "Telefon", "unregelmäßig")
+    ],
+    grammar: {
+      title: "Perfekt mit sein (Verben der Bewegung)",
+      titleAr: "الزمن الماضي مع الفعل المساعد sein (أفعال الحركة والتغير)",
+      explanation: "هناك مجموعة من الأفعال لا تستخدم (haben) بل تستخدم (sein) في الزمن الماضي:\n\n1️⃣ **أفعال الحركة من مكان لآخر (A → B):**\n- fahren (يسوق/يذهب بمركبة) -> ist ge**fahren**\n- gehen (يمشي/يذهب) -> ist ge**gangen**\n- kommen (يأتي) -> ist ge**kommen**\n- fliegen (يطير) -> ist ge**flogen**\n\n2️⃣ **أفعال تغير الحالة:**\n- aufwachen (يستيقظ) -> ist auf**gewacht**\n- einschlafen (يغلبه النوم) -> ist ein**geschlafen**\n\n3️⃣ **أفعال استثنائية:**\n- bleiben (يبقى) -> ist ge**blieben** (لا يوجد حركة لكنها تأخذ sein).\n- passieren (يحدث) -> ist pass**iert**.\n\n**💡 قاعدة:** تصريف الفعل sein في الماضي: (ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind)."
+    },
+    exercises: [
+      mc("Claudia ___ gestern nach Berlin ___.", ["ist ... gefahren", "hat ... gefahren", "ist ... fahrt"], 0, "الفعل fahren يعبر عن حركة، لذا يأخذ sein: ist gefahren."),
+      mc("Ich ___ zu Hause ___.", ["bin ... geblieben", "habe ... geblieben", "bin ... gebliebt"], 0, "الفعل bleiben استثناء ويأخذ sein دائماً: bin geblieben."),
+      mc("___ Sie sich bitte später noch einmal ___.", ["Melden ... ", "Rufen ... an", "Sprechen ... "], 0, "عبارة (sich melden) تعني الاتصال أو تسجيل الحضور، وهي مناسبة للمكالمات."),
+      mc("Ich möchte mit Frau Müller sprechen. Können Sie mich bitte ___?", ["verbinden", "melden", "nachfragen"], 0, "لطلب التحويل في الهاتف نستخدم الفعل verbinden.")
+    ]
+  },
+     /* ============ Lektion 11: Die Jacke gefällt mir! (Teil A) ============ */
+  {
+    id: "A1.2-11A", level: "A1.2", title: "Lektion 11: Die Jacke gefällt mir! (Teil A)", titleAr: "الدرس الحادي عشر: الجاكيت يعجبني (الجزء أ)", topic: "Kleidung", emoji: "👕",
+    description: "في هذا الجزء نتعلم مفردات الملابس والألوان، وكيفية إبداء الإعجاب باستخدام أفعال الداتيف.",
+    text: "Ich brauche neue Kleidung! Ich gehe ins Kleidergeschäft. Wie gefällt dir diese Jacke? Sie gefällt mir sehr gut. Aber der Rock ist zu kurz und das Hemd steht mir nicht. Welche Größe haben Sie? Ich glaube, ich brauche L.",
+    textAr: "أحتاج ملابس جديدة! سأذهب إلى متجر الملابس. كيف تعجبك هذه الجاكيت؟ إنها تعجبني جداً. لكن التنورة قصيرة جداً والقميص لا يناسبني (لا يليق بي). ما هو مقاسك؟ أعتقد أنني أحتاج مقاس L.",
+    words: [
+      // الملابس (Kleidung)
+      w("die Jacke", "الجاكيت / السترة", "Kleidung"),
+      w("das Hemd", "القميص (رجالي)", "Kleidung"),
+      w("die Hose", "البنطال / السروال", "Kleidung"),
+      w("das T-Shirt", "التي شيرت", "Kleidung"),
+      w("der Pullover", "الكنزة الصوفية", "Kleidung"),
+      w("das Kleid", "الفستان", "Kleidung"),
+      w("der Rock", "التنورة", "Kleidung"),
+      w("die Schuhe", "الحذاء", "Kleidung"),
+      w("der Mantel", "المعطف", "Kleidung"),
+      w("der Schal", "الوشاح", "Kleidung"),
+      w("die Mütze", "القبعة الصوفية", "Kleidung"),
+      // التسوق والألوان
+      w("die Größe", "المقاس", "Einkaufen"),
+      w("die Farbe", "اللون", "Einkaufen"),
+      w("schwarz", "أسود", "Farbe"),
+      w("weiß", "أبيض", "Farbe"),
+      w("rot", "أحمر", "Farbe"),
+      w("blau", "أزرق", "Farbe"),
+      // الأفعال
+      v("anprobieren", "يقيس / يجرب (ملابس)", ["ich probiere an", "du probierst an", "er/sie/es probiert an", "wir probieren an", "ihr probiert an", "sie/Sie probieren an"], "probierte an", "hat anprobiert", "Kleidung", "trennbar"),
+      v("gefallen", "يعجب (يأخذ Dativ)", ["ich gefalle", "du gefällst", "er/sie/es gefällt", "wir gefallen", "ihr gefallt", "sie/Sie gefallen"], "gefiel", "hat gefallen", "Einkaufen", "unregelmäßig"),
+      v("passen", "يناسب (مقاس) (يأخذ Dativ)", ["ich passe", "du passt", "er/sie/es passt", "wir passen", "ihr passt", "sie/Sie passen"], "passte", "hat gepasst", "Einkaufen", "regelmäßig"),
+      v("stehen", "يليق (بصرياً) (يأخذ Dativ)", ["ich stehe", "du stehst", "er/sie/es steht", "wir stehen", "ihr steht", "sie/Sie stehen"], "stand", "hat gestanden", "Einkaufen", "unregelmäßig")
+    ],
+    grammar: {
+      title: "Verben mit Dativ & Interrogativartikel",
+      titleAr: "أفعال تأخذ حالة الجر (Dativ) وأدوات الاستفهام",
+      explanation: "1️⃣ **أفعال الداتيف (Verben mit Dativ):**\nهناك أفعال لا تأخذ مفعولاً به مباشراً (Akkusativ)، بل تأخذ (Dativ). أهمها في هذا الدرس:\n- **gefallen** (يعجب): Die Jacke gefällt **mir** (السترة تعجبني).\n- **passen** (يناسب المقاس): Die Hose passt **dir** (البنطال يناسبك).\n- **stehen** (يليق): Das Hemd steht **ihm** (القميص يليق به).\n- **helfen** (يساعد): Kann ich **Ihnen** helfen؟ (هل يمكنني مساعدتك؟).\n\n2️⃣ **ضمائر الداتيف (Personalpronomen im Dativ):**\n(ich=mir) (du=dir) (er=ihm) (sie=ihr) (es=ihm) (wir=uns) (ihr=euch) (sie=ihnen) (Sie=Ihnen).\n\n3️⃣ **أدوات الاستفهام (Welcher, Welches, Welche):**\nتُستخدم للسؤال عن شيء محدد (أي؟):\n- **Welcher** Mantel? (مذكر - Nominativ).\n- **Welches** Kleid? (محايد - Nominativ).\n- **Welche** Jacke? (مؤنث - Nominativ).\n- **Welchen** Rock meinst du? (مذكر - Akkusativ)."
+    },
+    exercises: [
+      mc("Wie gefällt ___ die neue Jacke? - Sie gefällt mir sehr gut!", ["dich", "dir", "Sie"], 1, "الفعل gefallen يأخذ حالة الداتيف. مع ضمير المخاطب (du) نستخدم (dir)."),
+      mc("Das Hemd ist zu klein. Es ___ mir nicht.", ["gefällt", "passt", "steht"], 1, "الفعل passen يعني (يناسب المقاس). القميص صغير إذاً لا يناسب المقاس."),
+      mc("___ Rock magst du? Den roten oder den blauen?", ["Welche", "Welcher", "Welchen"], 2, "السؤال عن مفعول به (Rock) مذكر في حالة النصب (Akkusativ)، نستخدم Welchen."),
+      mc("Kann ich ___ helfen, Frau Müller?", ["Ihnen", "Sie", "dir"], 0, "الفعل helfen يأخذ الداتيف. للتحدث باحترام (Sie) نستخدم Ihnen.")
+    ]
+  },
+
+  /* ============ Lektion 11: Die Jacke gefällt mir! (Teil B) ============ */
+  {
+    id: "A1.2-11B", level: "A1.2", title: "Lektion 11: Die Jacke gefällt mir! (Teil B)", titleAr: "الدرس الحادي عشر: الجاكيت يعجبني (الجزء ب)", topic: "Einkaufen", emoji: "🛍️",
+    description: "في هذا الجزء نتعلم مفردات التسوق، طوابق المول، والتصريف الثالث للأفعال مع البادئات (Partizip II mit Präfix).",
+    text: "Wir gehen ins Kaufhaus. Im Erdgeschoss gibt es Parfümerie und Schmuck. Im ersten Stock finden wir Damenmode und Schuhe. Andreas hat vorvorgestern ein T-Shirt bestellt. Der Hut ist heute angekommen. Aber er hat ihn zurückgeschickt, weil er ihm nicht gepasst hat.",
+    textAr: "نذهب إلى المول (متجر شامل). في الطابق الأرضي توجد العطور والمجوهرات. في الطابق الأول نجد ملابس نسائية وأحذية. أندرياس طلب تي شيرت قبل أول أمس. وصل القبعة اليوم. لكنه أعادها لأنه لم يناسبه المقاس.",
+    words: [
+      // التسوق
+      w("das Kaufhaus", "المتجر الشامل / المول", "Einkaufen"),
+      w("der Stock", "الطابق", "Einkaufen"),
+      w("das Erdgeschoss", "الطابق الأرضي", "Einkaufen"),
+      w("die Kasse", "الكاشير / صندوق الدفع", "Einkaufen"),
+      w("die Krawatte", "ربطة العنق", "Kleidung"),
+      w("der Schmuck", "المجوهرات", "Einkaufen"),
+      w("das Parfüm", "العطر", "Einkaufen"),
+      w("der Kugelschreiber", "قلم الحبر", "Büro"),
+      // الأفعال
+      v("einkaufen", "يتسوق", ["ich kaufe ein", "du kaufst ein", "er/sie/es kauft ein", "wir kaufen ein", "ihr kauft ein", "sie/Sie einkaufen"], "kaufte ein", "hat eingekauft", "Einkaufen", "trennbar"),
+      v("umtauschen", "يستبدل", ["ich tausche um", "du tauschst um", "er/sie/es tauscht um", "wir tauschen um", "ihr tauscht um", "sie/Sie tauschen um"], "tauschte um", "hat umgetauscht", "Einkaufen", "trennbar"),
+      v("anziehen", "يلبس / يرتدي", ["ich ziehe an", "du ziehst an", "er/sie/es zieht an", "wir ziehen an", "ihr zieht an", "sie/Sie ziehen an"], "zog an", "hat angezogen", "Kleidung", "trennbar"),
+      v("bezahlen", "يدفع", ["ich bezahle", "du bezahlst", "er/sie/es bezahlt", "wir bezahlen", "ihr bezahlt", "sie/Sie bezahlen"], "bezahlte", "hat bezahlt", "Einkaufen", "untrennbar"),
+      v("empfehlen", "ينصح / يوصي", ["ich empfehle", "du empfiehlst", "er/sie/es empfiehlt", "wir empfehlen", "ihr empfehlt", "sie/Sie empfehlen"], "empfahl", "hat empfohlen", "Einkaufen", "untrennbar"),
+      v("aussehen", "يبدو / يظهر", ["ich sehe aus", "du siehst aus", "er/sie/es sieht aus", "wir sehen aus", "ihr seht aus", "sie/Sie sehen aus"], "sah aus", "hat ausgesehen", "Alltag", "trennbar")
+    ],
+    grammar: {
+      title: "Partizip II: Verben mit Präfix (Trennbar vs. Untrennbar)",
+      titleAr: "التصريف الثالث للأفعال مع البادئات (المنفصلة وغير المنفصلة)",
+      explanation: "عند تحويل الأفعال التي تحتوي على بادئة (Prefix) إلى التصريف الثالث (Partizip II) للزمن الماضي (Perfekt)، نواجه حالتين:\n\n1️⃣ **البادئات المنفصلة (Trennbar):**\nالبادئات مثل: (an-, auf-, aus-, ein-, mit-, zu-).\nنضع (ge-) **بين** البادئة وأصل الفعل:\n- anziehen -> **an** + ge + zogen = **angezogen**\n- einkaufen -> **ein** + ge + kauft = **eingekauft**\n- umtauschen -> **um** + ge + tauscht = **umgetauscht**\n\n2️⃣ **البادئات غير المنفصلة (Untrennbar):**\nالبادئات مثل: (be-, emp-, ent-, er-, ge-, ver-, zer-).\n**لا نضيف** (ge-) إطلاقاً:\n- bezahlen -> **bezahlt** (وليس gebezahlt).\n- empfehlen -> **empfohlen**.\n- verkaufen -> **verkauft**.\n- verstehen -> **verstanden**.\n\n💡 **تذكر:** الأفعال التي تنتهي بـ (-ieren) لا تأخذ ge- أيضاً (مثل: studiert)."
+    },
+    exercises: [
+      mc("Ich habe gestern neue Schuhe ___.", ["gekauft", "eingekauft", "eingekauft"], 0, "الفعل einkaufen منفصل (ein-kaufen)، التصريف الثالث هو eingekauft. لكن هنا نستخدم kaufen العادي، فيكون gekauft."),
+      mc("Wo hast du das T-Shirt ___? - Im Internet.", ["bestellt", "gebestellt", "bestellte"], 0, "الفعل bestellen يبدأ ببادئة غير منفصلة (be-)، لذلك لا نضيف ge- في التصريف الثالث: bestellt."),
+      mc("Er hat den Mantel ___ , weil er zu klein war.", ["umgetauscht", "umgetauschen", "getauscht um"], 0, "الفعل umtauschen منفصل، نضع ge في المنتصف: um + ge + tauscht."),
+      mc("Wir müssen an der Kasse ___.", ["bezahlen", "verkaufen", "einkaufen"], 0, "عند الكاشير (Kasse) نقوم بالدفع (bezahlen).")
+    ]
+  },
+     /* ============ Lektion 12: Ab in den Urlaub! (Teil A) ============ */
+  {
+    id: "A1.2-12A", level: "A1.2", title: "Lektion 12: Ab in den Urlaub! (Teil A)", titleAr: "الدرس الثاني عشر: إلى العطلة (الجزء أ)", topic: "Urlaub", emoji: "✈️",
+    description: "في هذا الجزء نتعلم مفردات السفر وتجهيز الحقائب، وكيفية وصف الطقس.",
+    text: "Endlich Urlaub! Wir fahren an die Nordsee. Ich packe meinen Koffer. Ich brauche eine Sonnenbrille und Sonnencreme, denn es ist sonnig. Aber ich nehme auch eine Regenjacke mit, denn das Wetter ist oft windig und es regnet.",
+    textAr: "أخيراً عطلة! نحن ذاهبون إلى بحر الشمال. أحزم حقيبتي. أحتاج إلى نظارة شمسية وكريم واقٍ من الشمس، لأن الجو مشمس. لكنني آخذ أيضاً سترة واقية من المطر، لأن الطقس غالباً عاصف وتتساقط الأمطار.",
+    words: [
+      // السفر والتجهيز (Urlaub & Gepäck)
+      w("der Urlaub", "العطلة", "Urlaub"),
+      w("der Koffer", "الحقيبة (السفر)", "Urlaub"),
+      w("das Gepäck", "الأمتعة", "Urlaub"),
+      w("die Reise", "الرحلة", "Urlaub"),
+      w("der Reiseführer", "المرشد السياحي / كتاب الدليل", "Urlaub"),
+      w("das Ticket", "التذكرة", "Urlaub"),
+      w("der Strand", "الشاطئ", "Urlaub"),
+      w("das Meer", "البحر", "Urlaub"),
+      // الطقس (Wetter)
+      w("das Wetter", "الطقس", "Wetter"),
+      w("die Sonne", "الشمس", "Wetter"),
+      w("der Regen", "المطر", "Wetter"),
+      w("der Schnee", "الثلج", "Wetter"),
+      w("der Wind", "الرياح", "Wetter"),
+      w("die Wolke", "السحابة", "Wetter"),
+      w("die Sonnenbrille", "النظارة الشمسية", "Urlaub"),
+      w("der Regenschirm", "المظلة", "Urlaub"),
+      // الصفات
+      w("sonnig", "مشمس", "Wetter"),
+      w("windig", "عاصف", "Wetter"),
+      w("bewölkt", "غائم", "Wetter"),
+      // الأفعال
+      v("packen", "يحزم", ["ich packe", "du packst", "er/sie/es packt", "wir packen", "ihr packt", "sie/Sie packen"], "packte", "hat gepackt", "Urlaub", "regelmäßig"),
+      v("mitnehmen", "يأخذ معه", ["ich nehme mit", "du nimmst mit", "er/sie/es nimmt mit", "wir nehmen mit", "ihr nehmt mit", "sie/Sie nehmen mit"], "nahm mit", "hat mitgenommen", "Urlaub", "trennbar"),
+      v("regnen", "تمطر", ["es regnet"], "regnete", "hat geregnet", "Wetter", "regelmäßig"),
+      v("schneien", "تثلج", ["es schneit"], "schneite", "hat geschneit", "Wetter", "regelmäßig"),
+      v("scheinen", "تسطع / تشرق (الشمس)", ["ich scheine", "du scheinst", "er/sie/es scheint", "wir scheinen", "ihr scheint", "sie/Sie scheinen"], "schien", "hat geschienen", "Wetter", "unregelmäßig")
+    ],
+    grammar: {
+      title: "Das Wetter beschreiben & Pronomen 'man'",
+      titleAr: "وصف الطقس والضمير غير الشخصي (man)",
+      explanation: "1️⃣ **وصف الطقس (Wetter):**\nنستخدم أفعالاً غير شخصية (تأخذ الضمير es فقط):\n- **Es regnet.** (تمطر).\n- **Es schneit.** (تثلج).\n- **Die Sonne scheint.** (الشمس تشرق).\n- **Es ist sonnig / windig / bewölkt.** (الجو مشمس / عاصف / غائم).\n\n2️⃣ **الضمير (man):**\nيُستخدم للتعبير عن (المرء / الناس / الشخص بشكل عام). وهو يعامل دائماً مع الفعل كأنه (هو / هي) أي (er/sie/es)، أي نضيف له (t).\n- **Man kann** hier gut schwimmen. (يمكن للمرء السباحة هنا جيداً).\n- **Man muss** im Sommer viel trinken. (يجب على المرء شرب الكثير في الصيف).\n\n**💡 ملاحظة:** يتغير الفعل المساعد حسب المعنى (kann, muss, darf, soll, will)."
+    },
+    exercises: [
+      mc("Wie ist das Wetter? - Die Sonne ___ und es ist warm.", ["regnet", "scheint", "schneit"], 1, "عندما تكون الشمس مشرقة والجو دافئ، نقول Die Sonne scheint (الشمس تشرق)."),
+      mc("___ kann in Berlin viel machen. Es gibt viele Museen.", ["Er", "Man", "Sie"], 1, "للتعبير عن الأشياء المتاحة بشكل عام، نستخدم الضمير man."),
+      mc("Im Winter ist es kalt und es ___.", ["schneit", "scheint", "regnet"], 0, "في الشتاء يكون الجو بارداً وتتساقط الثلوج (es schneit)."),
+      mc("Ich fahre in den Urlaub und ___ meinen Koffer.", ["mache", "packe", "nehme"], 1, "الفعل packen يعني يحزم، وهو الفعل المناسب للحقيبة (Koffer).")
+    ]
+  },
+
+  /* ============ Lektion 12: Ab in den Urlaub! (Teil B) ============ */
+  {
+    id: "A1.2-12B", level: "A1.2", title: "Lektion 12: Ab in den Urlaub! (Teil B)", titleAr: "الدرس الثاني عشر: إلى العطلة (الجزء ب)", topic: "Reise", emoji: "✉️",
+    description: "في هذا الجزء نتعلم كتابة البطاقات البريدية، أداة الربط (denn)، وحروف الجر الزمنية مع الداتيف.",
+    text: "Liebe Tante Rosa, in Basel ist es sehr schön, denn man kann hier viel machen. Wir haben heute das Museum besucht. Morgen machen wir einen Spaziergang. Seit einer Woche sind wir hier. Nach dem Frühstück gehen wir immer in die Altstadt. Viele Grüße, Katharina.",
+    textAr: "عمتي روزا العزيزة، في بازل الجو جميل جداً، لأنه يمكن للمرء فعل الكثير هنا. قمنا اليوم بزيارة المتحف. غداً سنقوم بنزهة. نحن هنا منذ أسبوع. بعد الإفطار نذهب دائماً إلى البلدة القديمة. تحياتي، كاتارينا.",
+    words: [
+      // السفر والبطاقات
+      w("die Postkarte", "البطاقة البريدية", "Kommunikation"),
+      w("die Anrede", "التحية (بداية الرسالة)", "Kommunikation"),
+      w("der Gruß", "التحية (نهاية الرسالة)", "Kommunikation"),
+      w("die Altstadt", "البلدة القديمة", "Urlaub"),
+      w("die Stadtführung", "جولة في المدينة", "Urlaub"),
+      w("die Sehenswürdigkeit", "المعالم السياحية", "Urlaub"),
+      w("der Grund", "السبب", "Alltag"),
+      w("die Zeitangabe", "تحديد الوقت", "Grammatik"),
+      // الأفعال
+      v("besuchen", "يزور", ["ich besuche", "du besuchst", "er/sie/es besucht", "wir besuchen", "ihr besucht", "sie/Sie besuchen"], "besuchte", "hat besucht", "Urlaub", "regelmäßig"),
+      v("schreiben", "يكتب", ["ich schreibe", "du schreibst", "er/sie/es schreibt", "wir schreiben", "ihr schreibt", "sie/Sie schreiben"], "schrieb", "hat geschrieben", "Kommunikation", "unregelmäßig"),
+      v("schicken", "يرسل", ["ich schicke", "du schickst", "er/sie/es schickt", "wir schicken", "ihr schickt", "sie/Sie schicken"], "schickte", "hat geschickt", "Kommunikation", "regelmäßig"),
+      v("ankommen", "يصل", ["ich komme an", "du kommst an", "er/sie/es kommt an", "wir kommen an", "ihr kommt an", "sie/Sie kommen an"], "kam an", "ist angekommen", "Urlaub", "trennbar"),
+      v("abfahren", "يغادر / ينطلق", ["ich fahre ab", "du fährst ab", "er/sie/es fährt ab", "wir fahren ab", "ihr fahrt ab", "sie/Sie fahren ab"], "fuhr ab", "ist abgefahren", "Urlaub", "trennbar")
+    ],
+    grammar: {
+      title: "Sätze verbinden: denn & Zeitangaben mit Dativ",
+      titleAr: "ربط الجمل بـ (denn) وحروف الجر الزمنية مع الداتيف",
+      explanation: "1️⃣ **أداة الربط (denn - لأن):**\nتُستخدم لتبرير سبب حدوث شيء. **القاعدة الذهبية:** بعد (denn) يكون ترتيب الكلمات عادياً (الفاعل ثم الفعل)، لأنها لا تؤثر على ترتيب الجملة (Position 0).\n- Ich bleibe zu Hause, **denn** ich **bin** krank. (أبقى في المنزل لأنني مريض).\n- Die Stadt ist toll, **denn** man **kann** viel machen.\n\n2️⃣ **حروف الجر الزمنية مع الداتيف (Zeitangaben mit Dativ):**\n- **ab** (منذ / ابتداءً من): ab dem Moment (من هذه اللحظة).\n- **an** (في - للأيام): **am** Montag (يوم الاثنين).\n- **in** (في - للشهور): **im** August (في أغسطس).\n- **nach** (بعد): **nach dem** Urlaub (بعد العطلة).\n- **seit** (منذ - للماضي المستمر): **seit einer** Woche (منذ أسبوع).\n- **vor** (قبل): **vor der** Reise (قبل الرحلة).\n\n💡 **تذكر:** كل هذه الحروف تأخذ حالة الجر (Dativ). استخدمنا الاختصارات (am, im) لتسهيل النطق."
+    },
+    exercises: [
+      mc("Ich kann nicht kommen, ___ ich habe keine Zeit.", ["weil", "denn", "dass"], 1, "أداة الربط التي يبقى بعدها ترتيب الجملة عادياً (فاعل ثم فعل) هي denn (لأن)."),
+      mc("___ Montag fahre ich nach Berlin.", ["Am", "Im", "Um"], 0, "مع أيام الأسبوع نستخدم حرف الجر an، ويصبح Am (an + dem)."),
+      mc("___ einer Woche bin ich in Deutschland.", ["Vor", "Seit", "Nach"], 1, "للتعبير عن شيء بدأ في الماضي ومستمر حتى الآن (منذ أسبوع)، نستخدم seit."),
+      mc("___ dem Frühstück gehe ich zur Arbeit.", ["Seit", "Vor", "Nach"], 2, "للترتيب الزمني (بعد الإفطار)، نستخدم nach مع الداتيف.")
+    ]
+  },
+     /* ============ Plattform 4: Wiederholung (Lektion 10-12) ============ */
+  {
+    id: "A1.2-P4", level: "A1.2", title: "Plattform 4: Wiederholung", titleAr: "منصة المراجعة 4: مراجعة الدروس 10-12", topic: "Wiederholung", emoji: "🌍",
+    description: "مراجعة شاملة وممتعة للدروس الأخيرة، تتضمن اختبار معلومات عن دول D-A-CH (ألمانيا، النمسا، سويسرا) وملخص القواعد الأساسية.",
+    text: "Willkommen zur Plattform 4! Wir reisen durch Deutschland, Österreich und die Schweiz (D-A-CH). Die Hauptstadt von Deutschland ist Berlin. In Österreich isst man gern Germknödel. In der Schweiz spricht man vier Sprachen. Gestern habe ich eine E-Mail an meine Kollegen geschrieben. Ich muss am Montag ein Geschenk für den Chef kaufen.",
+    textAr: "مرحباً بك في منصة المراجعة 4! نسافر عبر ألمانيا والنمسا وسويسرا (D-A-CH). عاصمة ألمانيا هي برلين. في النمسا يحبون أكل الجيرمكنودل. في سويسرا يتحدثون أربع لغات. أمس كتبت بريداً إلكترونياً لزملائي. يجب أن أشتري هدية للمدير يوم الاثنين.",
+    words: [
+      // من اختبار المعلومات (D-A-CH)
+      w("die Hauptstadt", "العاصمة", "Landeskunde"),
+      w("das Nachbarland", "الدولة المجاورة", "Landeskunde"),
+      w("die Einwohner", "السكان", "Landeskunde"),
+      w("die Spezialität", "الطبق التقليدي / التخصص", "Essen"),
+      w("die Sprache", "اللغة", "Landeskunde"),
+      w("der Prater", "البراتر (مدينة ملاهي في فيينا)", "Sehenswürdigkeit"),
+      w("der Potsdamer Platz", "ساحة بوتسدام (في برلين)", "Sehenswürdigkeit"),
+      // من رسالة البريد الإلكتروني
+      w("das Geschenk", "الهدية", "Arbeit"),
+      w("die Kollegen", "الزملاء", "Arbeit"),
+      w("das Material", "المواد / المعلومات", "Arbeit"),
+      w("die Präsentation", "العرض التقديمي", "Arbeit"),
+      v("erledigen", "يقضي / ينجز (مهمة)", ["ich erledige", "du erledigst", "er/sie/es erledigt", "wir erledigen", "ihr erledigt", "sie/Sie erledigen"], "erledigte", "hat erledigt", "Arbeit", "regelmäßig"),
+      v("sammeln", "يجمع", ["ich sammle", "du sammelst", "er/sie/es sammelt", "wir sammeln", "ihr sammelt", "sie/Sie sammeln"], "sammelte", "hat gesammelt", "Arbeit", "regelmäßig"),
+      v("vorbereiten", "يحضّر", ["ich bereite vor", "du bereitest vor", "er/sie/es bereitet vor", "wir bereiten vor", "ihr bereitet vor", "sie/Sie bereiten vor"], "bereitete vor", "hat vorbereitet", "Arbeit", "trennbar")
+    ],
+    grammar: {
+      title: "Grammatikübersicht: Das Wichtigste für A1",
+      titleAr: "ملخص القواعد: الأهم في المستوى A1",
+      explanation: "1️⃣ **تركيب الجملة (Satzklammer):**\nفي الجملة الألمانية، الفعل conjugated يأخذ دائماً المركز الثاني (Position 2).\n- **مع الأفعال المساعدة (Modalverben):** الفعل المساعد في المركز الثاني، والفعل الأساسي (Infinitiv) في النهاية. (Ich **muss** heute **arbeiten**).\n- **في الزمن الماضي (Perfekt):** (haben/sein) في المركز الثاني، و (Partizip II) في النهاية. (Ich **habe** ein Buch **gelesen**).\n\n2️⃣ **حالات الإعراب (Artikelwörter):**\n- **Nominativ (الفاعل):** der / das / die / die\n- **Akkusativ (المفعول به):** den / das / die / die\n- **Dativ (المفعول غير المباشر):** dem / dem / der / den\n\n3️⃣ **أدوات الربط (Konnektoren):**\n- **und, oder, aber:** لا تغير ترتيب الجملة.\n- **denn:** لا تغير ترتيب الجملة (الفاعل ثم الفعل).\n\n4️⃣ **الضمائر (Pronomen):**\n- **man:** تعني (المرء/الناس). (Man **kann** hier gut essen).\n- **Dativ (mir, dir, ihm, ihr, uns, euch, ihnen):** تأتي مع أفعال مثل (gefallen, passen, stehen)."
+    },
+    exercises: [
+      // أسئلة معلومات عامة (D-A-CH)
+      mc("Was ist die Hauptstadt von Deutschland?", ["München", "Berlin", "Hamburg"], 1, "عاصمة ألمانيا هي برلين (Berlin)، وليس ميونخ أو هامبورغ."),
+      mc("Was ist die Hauptstadt von Österreich?", ["Wien", "Salzburg", "Innsbruck"], 0, "عاصمة النمسا هي فيينا (Wien)."),
+      mc("Was ist eine typische Spezialität in Österreich?", ["Currywurst", "Rösti", "Germknödel"], 2, "طبق Germknödel هو حلوى نمساوية تقليدية (أما Currywurst فألمانية، وRösti سويسرية)."),
+      mc("Was ist die Hauptstadt von der Schweiz?", ["Zürich", "Genf", "Bern"], 2, "عاصمة سويسرا هي برن (Bern) وليست زيوريخ أو جنيف."),
+      // أسئلة قواعد (Grammar)
+      mc("Ich habe gestern einen Film ___.", ["sehen", "gesehen", "geseht"], 1, "في الزمن الماضي (Perfekt)، نستخدم التصريف الثالث (Partizip II) في نهاية الجملة: gesehen."),
+      mc("___ kann in Berlin viele Museen besuchen.", ["Man", "Er", "Sie"], 0, "للتعبير عن شيء عام (يمكن للمرء/للناس)، نستخدم الضمير man."),
+      mc("Der Pullover gefällt ___.", ["mich", "mir", "ich"], 1, "الفعل gefallen يأخذ حالة الداتيف، لذلك نستخدم ضمير الداتيف (mir)."),
+      mc("Wir müssen die Präsentation ___ (vorbereiten).", ["vorbereiten", "bereiten vor", "vorbereitet"], 0, "مع الأفعال المساعدة (müssen)، يذهب الفعل الأساسي إلى نهاية الجملة بصيغة المصدر (Infinitiv).")
+    ]
+  },
+   
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
