@@ -57,13 +57,10 @@ const LESSON_LEVELS = [
   { id: "A2.2", label: "📚 Menschen A2.2", available: true },
   { id: "B1", label: "📚 B1", available: false }
 ];
-
-let currentLessonLevel = "A1.1"; // ليبدأ الموقع بمستوى A1.1
 let currentLessonLevel = "A1.1";
 let currentLessonId = null;
 
 const LESSONS = [
-     {
      /* ============ Netzwerk Lektion 1 - Teil A ============ */
   {
     id: "NW1-L1-A",
