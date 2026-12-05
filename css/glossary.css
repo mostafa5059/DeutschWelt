@@ -1,0 +1,173 @@
+/* ============ تصميم صفحة القاموس ============ */
+.glossary-wrapper {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+}
+
+.glossary-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.glossary-header h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.glossary-header p {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+}
+
+/* أدوات البحث */
+.glossary-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+#search-input {
+    width: 100%;
+    padding: 15px 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-family: inherit;
+    transition: border-color 0.3s;
+}
+
+#search-input:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    background: #ecf0f1;
+    color: #2c3e50;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.filter-btn:hover {
+    background: #d1d8e0;
+}
+
+.filter-btn.active {
+    background: #3498db;
+    color: white;
+}
+
+/* شبكة الكلمات (Grid) */
+.glossary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* بطاقة الكلمة */
+.glossary-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border: 1px solid #f0f0f0;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.glossary-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* رأس البطاقة (الكلمة) */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    border-bottom: 1px dashed #e0e0e0;
+    padding-bottom: 10px;
+}
+
+.german-word {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.article {
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.article.der { color: #2980b9; } /* أزرق */
+.article.die { color: #e74c3c; } /* أحمر */
+.article.das { color: #27ae60; } /* أخضر */
+
+/* تفاصيل الكلمة (الجمع، التصريف، الماضي) */
+.word-details {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.word-details span {
+    display: block;
+    margin-bottom: 3px;
+}
+
+.word-details .label {
+    font-weight: bold;
+    color: #7f8c8d;
+}
+
+/* الترجمة العربية */
+.arabic-translation {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #16a085;
+    margin-top: 10px;
+    text-align: left;
+    direction: rtl;
+}
+
+/* رقم الدرس */
+.lesson-badge {
+    display: inline-block;
+    background: #f39c12;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    margin-top: 10px;
+    align-self: flex-start;
+}
+
+.no-results {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #e74c3c;
+    padding: 50px;
+}
