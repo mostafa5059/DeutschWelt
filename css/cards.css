@@ -1,0 +1,334 @@
+/* ============================================================
+   بطاقات المفردات (كلمات، أفعال، أسماء، صفات)
+   ============================================================ */
+
+/* ----- البطاقة الأساسية ----- */
+.card {
+  background: var(--card-bg);
+  padding: 22px;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  border-right: 6px solid var(--primary);
+  position: relative;
+  border: 1px solid var(--border-color);
+  transition: var(--transition);
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(79, 70, 229, .15);
+}
+.card.noun { border-right-color: var(--accent); }
+.card.adj  { border-right-color: #f59e0b; }
+
+.card .de {
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--primary-dark);
+  margin-bottom: 6px;
+  direction: ltr;
+  text-align: left;
+  padding-right: 80px;
+  padding-left: 0;
+}
+.card .ar {
+  font-size: 15px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.card.noun .de { color: #047857; }
+.card.adj  .de { color: #b45309; }
+
+/* ----- أزرار الصوت والمفضلة داخل البطاقة ----- */
+.audio-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  left: auto;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  transition: var(--transition);
+}
+.audio-btn:hover { background: #e0e7ff; }
+
+.fav-btn {
+  position: absolute;
+  top: 16px;
+  right: 60px;
+  left: auto;
+  background: #fef3c7;
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d97706;
+  transition: var(--transition);
+}
+.fav-btn:hover { background: #fde68a; }
+
+/* ============================================================
+   بطاقات الدروس (lessons)
+   ============================================================ */
+.lessons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+.lesson-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid var(--border-color);
+  border-right: 6px solid var(--primary);
+  transition: var(--transition);
+}
+.lesson-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(79, 70, 229, .18);
+}
+.lesson-img-wrap {
+  width: 100%;
+  height: 160px;
+  background: #e0e7ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.lesson-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.lesson-body { padding: 16px 18px; }
+.lesson-level {
+  display: inline-block;
+  background: #dbeafe;
+  color: #1e40af;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+.lesson-title {
+  color: var(--primary-dark);
+  font-size: 18px;
+  font-weight: 800;
+  direction: ltr;
+  text-align: right;
+  margin-bottom: 4px;
+}
+.lesson-title-ar {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.lesson-topic {
+  display: inline-block;
+  background: #f0fdf4;
+  color: #065f46;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 10px;
+  margin-left: 6px;
+}
+.lesson-words-count {
+  display: inline-block;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+
+/* ============================================================
+   بطاقات المواضيع (topics)
+   ============================================================ */
+.topic-grid {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  gap: 15px !important;
+  justify-content: center !important;
+}
+.topic-card {
+  flex: 1 1 150px;
+  max-width: 220px;
+  margin: 0 !important;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: transform .2s ease, box-shadow .2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, .05);
+}
+.topic-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, .1);
+  border-color: var(--primary);
+}
+.topic-card .topic-icon { font-size: 36px; margin-bottom: 10px; }
+.topic-card .topic-name {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary-dark);
+  margin-bottom: 5px;
+}
+.topic-card .topic-count {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 600;
+  background: #f1f5f9;
+  padding: 4px 10px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+/* ============================================================
+   بطاقات المفردات (داخل الدروس)
+   ============================================================ */
+.vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+  margin: 15px 0;
+  width: 100%;
+}
+.vocab-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-right: 4px solid var(--primary);
+  border-radius: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  transition: transform .15s, box-shadow .15s;
+}
+.vocab-card:active { transform: scale(.97); }
+.vocab-card:hover { box-shadow: 0 4px 12px rgba(79, 70, 229, .15); }
+
+.vocab-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+.vocab-card-de {
+  font-weight: 800;
+  font-size: 15px;
+  color: var(--primary-dark);
+  direction: ltr;
+  word-break: break-word;
+}
+.vocab-card-ar { font-size: 13px; color: var(--text-muted); }
+.vocab-card-extra {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--border-color);
+}
+.vocab-card-type {
+  display: inline-block;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-top: 6px;
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+/* كلمات الدرس القابلة للنقر */
+.lesson-word {
+  cursor: pointer;
+  color: #4f46e5;
+  border-bottom: 2px dotted #818cf8;
+  padding: 0 1px;
+  border-radius: 3px;
+  transition: background .15s;
+}
+.lesson-word:hover { background: #eef2ff; color: #3730a3; }
+
+/* ============================================================
+   الوضع الليلي - البطاقات
+   ============================================================ */
+body.dark-mode .card { background: #1e293b; border-color: #334155; }
+body.dark-mode .card .de { color: #a5b4fc; }
+body.dark-mode .card.noun .de { color: #6ee7b7; }
+body.dark-mode .card.adj  .de { color: #fcd34d; }
+
+body.dark-mode .audio-btn { background: #334155; color: #a5b4fc; }
+body.dark-mode .fav-btn   { background: #78350f; color: #fcd34d; }
+
+body.dark-mode .lesson-card { background: #1e293b; border-color: #334155; }
+body.dark-mode .lesson-title { color: #a5b4fc; }
+body.dark-mode .lesson-img-wrap { background: #0f172a; }
+body.dark-mode .lesson-level { background: #1e3a8a; color: #93c5fd; }
+body.dark-mode .lesson-topic { background: #064e3b; color: #6ee7b7; }
+body.dark-mode .lesson-words-count { background: #78350f; color: #fcd34d; }
+
+body.dark-mode .topic-card {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+body.dark-mode .topic-card .topic-name { color: #a5b4fc !important; }
+body.dark-mode .topic-card .topic-count { background-color: #0f172a !important; color: #94a3b8 !important; }
+
+body.dark-mode .vocab-card-type { background: #1e3a8a; color: #93c5fd; }
+body.dark-mode .lesson-word { color: #a5b4fc; border-bottom-color: #6366f1; }
+body.dark-mode .lesson-word:hover { background: #312e81; }
+
+/* ============================================================
+   استجابة الجوال
+   ============================================================ */
+@media (max-width: 768px) {
+  .list-grid { grid-template-columns: 1fr; gap: 12px; }
+  .fav-btn { right: 60px; }
+
+  .vocab-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+  .vocab-card {
+    padding: 10px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+  }
+  .vocab-card-de { font-size: 14px !important; }
+  .vocab-card-ar { font-size: 12px !important; }
+  .vocab-card-extra { font-size: 10px !important; }
+}
+
+@media (max-width: 600px) {
+  .vocab-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .vocab-card { padding: 8px 10px; }
+}
+
+@media (max-width: 360px) {
+  .vocab-grid { grid-template-columns: 1fr !important; }
+}
