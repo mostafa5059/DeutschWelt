@@ -61,6 +61,59 @@ let currentLessonLevel = "A2.1";
 let currentLessonId = null;
 
 const LESSONS = [
+     {
+    id: "lektion-1",
+    title: "Guten Tag!",
+    titleAr: "الدرس الأول: التحيات والتعريف بالنفس",
+    level: "A1",
+    topic: "الأساسيات",
+    image: "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=600&q=80", // صورة تعبيرية
+    wordsCount: 12,
+    vocab: [
+      { de: "Hallo", ar: "مرحباً" },
+      { de: "Guten Tag", ar: "طاب يومك (تحية رسمية)" },
+      { de: "Guten Morgen", ar: "صباح الخير" },
+      { de: "Guten Abend", ar: "مساء الخير" },
+      { de: "Tschüs", ar: "مع السلامة (غير رسمي)" },
+      { de: "Auf Wiedersehen", ar: "إلى اللقاء (رسمي)" },
+      { de: "heißen", ar: "يُسمى / اسمه" },
+      { de: "kommen aus", ar: "يأتي من" },
+      { de: "wohnen in", ar: "يسكن في" },
+      { de: "sprechen", ar: "يتحدث" },
+      { de: "Wie geht's?", ar: "كيف الحال؟" },
+      { de: "der Kindergarten", ar: "روضة الأطفال" },
+      { de: "die Nudeln", ar: "المعكرونة" },
+      { de: "der Koffer", ar: "حقيبة السفر" }
+    ],
+    text: `
+      <h4>Dialog 1: informell (غير رسمي)</h4>
+      <p><strong>Nina:</strong> Hallo! Ich bin Nina. Und du? <br>
+      <strong>Niklas:</strong> Hallo Nina! Ich heiße Niklas. Wie geht's? <br>
+      <strong>Nina:</strong> Danke, gut. Und dir? <br>
+      <strong>Niklas:</strong> Auch gut, danke.</p>
+
+      <h4>Dialog 2: formell (رسمي)</h4>
+      <p><strong>Frau Weber:</strong> Guten Tag! Mein Name ist Nina Weber. <br>
+      <strong>Herr Hansen:</strong> Guten Tag, Frau Weber! Ich heiße Oliver Hansen. <br>
+      <strong>Frau Weber:</strong> Woher kommen Sie, Herr Hansen? <br>
+      <strong>Herr Hansen:</strong> Ich komme aus Deutschland. Und wo wohnen Sie? <br>
+      <strong>Frau Weber:</strong> Ich wohne in Frankfurt.</p>
+    `,
+    exercises: [
+      {
+        q: "أكمل: Hallo, ich _____ Nina.",
+        options: ["bin", "bist", "ist"],
+        answer: 0,
+        explanation: "مع الضمير 'ich' نستخدم الفعل 'bin' من تصريف فعل sein."
+      },
+      {
+        q: "Woher _______ du?",
+        options: ["kommst", "kommt", "kommen"],
+        answer: 0,
+        explanation: "مع الضمير 'du' نضيف حرف st للفعل، فتصبح kommst."
+      }
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
