@@ -170,4 +170,47 @@
     font-size: 1.2rem;
     color: #e74c3c;
     padding: 50px;
+    // دالة إظهار تفاصيل الكلمة في النافذة المنبثقة
+function showWordDetails(item) {
+    const modal = document.getElementById('word-modal');
+    const content = document.getElementById('modal-body-content');
+    
+    // تحديد لون الأداة
+    let articleColor = "#2c3e50";
+    if (item.article === "der") articleColor = "#2980b9";
+    if (item.article === "die") articleColor = "#e74c3c";
+    if (item.article === "das") articleColor = "#27ae60";
+
+    let html = `<h2 style="text-align:center; font-size: 2rem; margin-bottom: 10px;">
+        ${item.article ? `<span style="color:${articleColor}">${item.article}</span> ` : ''}
+        ${item.word}
+    </h2>`;
+    
+    html += `<p style="text-align:center; font-size:1.3rem; color:#16a085; font-weight:bold; margin-bottom: 25px;">${item.translation}</p>`;
+    
+    html += `<div style="background:#f8f9fa; padding: 20px; border-radius: 10px;">`;
+    
+    if (item.plural) html += `<p style="margin-bottom:10px;"><strong>الجمع (Plural):</strong> <span style="color:#e67e22; font-weight:bold;">${item.plural}</span></p>`;
+    if (item.conj) html += `<p style="margin-bottom:10px;"><strong>التصريف (هو/هي):</strong> <span style="color:#8e44ad; font-weight:bold;">${item.conj}</span></p>`;
+    if (item.past) html += `<p style="margin-bottom:10px;"><strong>الماضي (Perfekt):</strong> <span style="color:#2980b9; font-weight:bold;">${item.past}</span></p>`;
+    
+    html += `<p><strong>الدرس:</strong> ${item.lesson || '-'}</p>`;
+    html += `</div>`;
+    
+    content.innerHTML = html;
+    modal.style.display = 'flex';
+}
+
+// دالة إغلاق النافذة
+function closeWordModal() {
+    document.getElementById('word-modal').style.display = 'none';
+}
+
+// إغلاق النافذة عند الضغط في أي مكان خارجها
+window.addEventListener('click', function(event) {
+    const modal = document.getElementById('word-modal');
+    if (event.target === modal) {
+        closeWordModal();
+    }
+});
 }
