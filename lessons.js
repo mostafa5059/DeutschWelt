@@ -883,6 +883,188 @@ const LESSONS = [
       mc("Guten Appetit! - Danke, ___!", ["gleichfalls", "lecker", "satt"], 0, "الرد على 'بالهناء والشفاء' يكون Danke, gleichfalls (شكراً، ولك بالمثل).")
     ]
   },
+     /* ============ Netzwerk Lektion 5 - Teil A ============ */
+  {
+    id: "NW1-L5-A",
+    level: "A1.1",
+    title: "Lektion 5 (Teil A): Alltag und Uhrzeit",
+    titleAr: "الدرس الخامس (الجزء أ): الروتين اليومي والوقت",
+    topic: "حياة يومية",
+    emoji: "⏰",
+    description: "في هذا الجزء نتعلم كيف نتحدث عن يومنا (نستيقظ، نفطر، نعمل)، وكيف نسأل عن الوقت ونقرأ الساعة بالطريقة الرسمية وغير الرسمية.",
+    image: "https://images.unsplash.com/photo-1495364141860-b0d03eccd065?auto=format&fit=crop&w=800&q=80",
+    text: "Kaan: Am Morgen duscht Kaan. Dann frühstückt er und liest Nachrichten. Er fährt mit dem Fahrrad in die Uni. Am Sonntag schläft Kaan lange. Am Nachmittag trifft er Marie. Sie trinken zusammen einen Kaffee.",
+    textAr: "كان: في الصباح يستحم كان. ثم يفطر ويقرأ الأخبار. يذهب بالدراجة إلى الجامعة. يوم الأحد ينام كان طويلاً. في فترة الظهيرة يلتقي بماري. يشربان معاً قهوة.",
+    words: ["aufstehen", "duschen", "frühstücken", "die Uhr", "die Zeit", "der Morgen", "der Abend"],
+    newWords: [
+      // --- 12 فعل روتين يومي (Alltag) ---
+      v("aufstehen", "يستيقظ", ["stehe auf","stehst auf","steht auf","stehen auf","steht auf","stehen auf"], "stand auf", "ist aufgestanden", "حياة", "trennbar"),
+      v("duschen", "يستحم", ["dusche","duschst","duscht","duschen","duscht","duschen"], "duschte", "hat geduscht", "حياة"),
+      v("frühstücken", "يتناول الفطور", ["frühstücke","frühstückst","frühstückt","frühstücken","frühstückt","frühstücken"], "frühstückte", "hat gefrühstückt", "طعام"),
+      v("anfangen", "يبدأ", ["fange an","fängst an","fängt an","fangen an","fangt an","fangen an"], "fing an", "hat angefangen", "حياة", "trennbar"),
+      v("beginnen", "يبدأ", ["beginne","beginnst","beginnt","beginnen","beginnt","beginnen"], "begann", "hat begonnen", "حياة", "unregelmäßig"),
+      v("schlafen", "ينام", ["schlafe","schläfst","schläft","schlafen","schlaft","schlafen"], "schlief", "hat geschlafen", "حياة", "unregelmäßig"),
+      v("treffen", "يلتقي", ["treffe","triffst","trifft","treffen","trefft","treffen"], "traf", "hat getroffen", "حياة", "unregelmäßig"),
+      v("lesen", "يقرأ", ["lese","liest","liest","lesen","lest","lesen"], "las", "hat gelesen", "حياة", "unregelmäßig"),
+      v("fahren", "يقود / يذهب بمركبة", ["fahre","fährst","fährt","fahren","fahrt","fahren"], "fuhr", "ist gefahren", "حركة", "unregelmäßig"),
+      v("gehen", "يذهب (مشياً)", ["gehe","gehst","geht","gehen","geht","gehen"], "ging", "ist gegangen", "حركة", "unregelmäßig"),
+      
+      // --- 10 كلمات وقت (Zeit) ---
+      w("die Uhr", "الساعة (الجهاز)", "وقت"),
+      w("die Uhrzeit", "الوقت / التوقيت", "وقت"),
+      w("der Morgen", "الصباح", "وقت"),
+      w("der Vormittag", "قبل الظهر", "وقت"),
+      w("der Mittag", "الظهيرة", "وقت"),
+      w("der Nachmittag", "بعد الظهر", "وقت"),
+      w("der Abend", "المساء", "وقت"),
+      w("die Nacht", "الليل", "وقت"),
+      w("die Stunde", "الساعة (المدة)", "وقت"),
+      w("die Minute", "الدقيقة", "وقت"),
+
+      // --- 8 كلمات عائلة (Familie) ---
+      w("die Familie", "العائلة", "عائلة"),
+      w("die Eltern", "الوالدان", "عائلة"),
+      w("der Vater", "الأب", "عائلة"),
+      w("die Mutter", "الأم", "عائلة"),
+      w("der Sohn", "الابن", "عائلة"),
+      w("die Tochter", "الابنة", "عائلة"),
+      w("der Bruder", "الأخ", "عائلة"),
+      w("die Schwester", "الأخت", "عائلة")
+    ],
+    grammar: {
+      title: "Uhrzeit & Possessivartikel",
+      titleAr: "قراءة الساعة & ضمائر الملكية",
+      explanation: `
+        <h4>💡 1. قراءة الساعة (Die Uhrzeit):</h4>
+        <p>هناك طريقتان لقراءة الساعة في الألمانية:</p>
+        <ul>
+          <li><b>الطريقة الرسمية (offiziell):</b> تُستخدم في القطارات والمواعيد الرسمية (نظام 24 ساعة). نقرأ الساعات أولاً ثم الدقائق.</li>
+          <li><b>الطريقة غير الرسمية (inoffiziell):</b> تُستخدم في الحياة اليومية (نظام 12 ساعة).</li>
+        </ul>
+        <table>
+          <tr><th>الوقت</th><th>رسمي (Offiziell)</th><th>غير رسمي (Inoffiziell)</th></tr>
+          <tr><td>14:45</td><td>vierzehn Uhr fünfundvierzig</td><td>Viertel vor drei (ربع قبل الثالثة)</td></tr>
+          <tr><td>12:30</td><td>zwölf Uhr dreißig</td><td>halb eins (نصف الطريق للواحدة)</td></tr>
+          <tr><td>15:15</td><td>fünfzehn Uhr fünfzehn</td><td>Viertel nach drei (ربع بعد الثالثة)</td></tr>
+        </table>
+        <div class="rule-hint">💡 <b>انتبه:</b> كلمة <code>halb eins</code> تعني 12:30 (أي نصف ساعة قبل الواحدة)، وليست 1:30!</div>
+        <p>للسؤال عن الوقت: <code>Wie spät ist es?</code> أو <code>Wie viel Uhr ist es?</code></p>
+        <p>للإجابة باستخدام حرف الجر <code>um</code> (في/عند): <code>Ich komme um 15 Uhr.</code></p>
+
+        <h4>💡 2. ضمائر الملكية (Possessivartikel):</h4>
+        <p>تُستخدم للتعبير عن الملكية (مثل: كتابي، أبوك، سيارتها). وهي تتغير حسب الضمير وحسب حالة الجملة (Nominativ / Akkusativ).</p>
+        <table>
+          <tr><th>الضمير</th><th>ملكية (مذكر/محايد - Nom)</th><th>ملكية (مؤنث/جمع - Nom)</th><th>ملكية (مذكر - Akk)</th></tr>
+          <tr><td>ich (أنا)</td><td>mein Vater (أبي)</td><td>meine Mutter (أمي)</td><td>meinen Vater</td></tr>
+          <tr><td>du (أنت)</td><td>dein Vater</td><td>deine Mutter</td><td>deinen Vater</td></tr>
+          <tr><td>er/es (هو)</td><td>sein Vater</td><td>seine Mutter</td><td>seinen Vater</td></tr>
+          <tr><td>sie (هي)</td><td>ihr Vater</td><td>ihre Mutter</td><td>ihren Vater</td></tr>
+          <tr><td>wir (نحن)</td><td>unser Vater</td><td>unsere Mutter</td><td>unseren Vater</td></tr>
+        </table>
+        <div class="rule-hint">💡 <b>قاعدة:</b> تماماً مثل أدوات النكرة (ein/eine)، في حالة Akkusativ يتغير المذكر فقط (mein -> meinen).</div>
+      `
+    },
+    exercises: [
+      mc("Wie spät ist es? 14:45 Uhr (inoffiziell)", ["Viertel nach zwei", "Viertel vor drei", "Halb drei"], 1, "14:45 تعني ربع ساعة قبل الساعة الثالثة (Viertel vor drei)."),
+      mc("Wie spät ist es? 12:30 Uhr (inoffiziell)", ["Halb eins", "Halb zwei", "Ein Uhr dreißig"], 0, "12:30 تعني نصف ساعة قبل الواحدة (Halb eins)."),
+      mc("___ Vater heißt Hans. (أبي)", ["Meine", "Mein", "Meinen"], 1, "كلمة Vater مذكر (der)، لذا نستخدم mein."),
+      mc("Ich sehe ___ Mutter. (أمي - Akkusativ)", ["mein", "meine", "meinen"], 1, "كلمة Mutter مؤنث (die)، لا تتغير في حالة Akkusativ، تبقى meine."),
+      mc("Wann fängt der Kurs an? - ___ 9 Uhr.", ["In", "Um", "Am"], 1, "للإشارة إلى الساعة نستخدم حرف الجر um (um 9 Uhr).")
+    ]
+  },
+
+  /* ============ Netzwerk Lektion 5 - Teil B ============ */
+  {
+    id: "NW1-L5-B",
+    level: "A1.1",
+    title: "Lektion 5 (Teil B): Termine und Modalverben",
+    titleAr: "الدرس الخامس (الجزء ب): المواعيد والأفعال المساعدة",
+    topic: "مواعيد وعمل",
+    emoji: "📅",
+    description: "في هذا الجزء نتعلم كيف نحدد موعداً، نعتذر عن التأخير، ونتعلم أهم الأفعال المساعدة في اللغة الألمانية (يجب، يستطيع، يريد).",
+    image: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=80",
+    text: "Mara hat Stress. Sie muss am Wochenende arbeiten. Sie kann nicht ins Kino gehen. Sie will am Mittwoch zum Yoga gehen. Hannes muss Hausaufgaben machen. Er kann am Freitag nicht kommen. Es tut ihm leid, er ist zu spät.",
+    textAr: "مارا تعاني من التوتر. يجب عليها العمل في عطلة نهاية الأسبوع. لا تستطيع الذهاب إلى السينما. تريد الذهاب لليوغا يوم الأربعاء. هانيس يجب عليه أداء الواجبات المنزلية. لا يستطيع القدوم يوم الجمعة. يؤسفه ذلك، لقد تأخر.",
+    words: ["müssen", "können", "wollen", "der Termin", "die Verabredung", "die Verspätung", "sich entschuldigen"],
+    newWords: [
+      // --- أفعال مساعدة (Modalverben) ---
+      v("müssen", "يجب (إلزام)", ["muss","musst","muss","müssen","müsst","müssen"], "musste", "hat gemusst", "أفعال مساعدة", "unregelmäßig"),
+      v("können", "يستطيع (قدرة/إمكانية)", ["kann","kannst","kann","können","könnt","können"], "konnte", "hat gekonnt", "أفعال مساعدة", "unregelmäßig"),
+      v("wollen", "يريد (إرادة قوية)", ["will","willst","will","wollen","wollt","wollen"], "wollte", "hat gewollt", "أفعال مساعدة", "unregelmäßig"),
+      v("dürfen", "يُسمح له", ["darf","darfst","darf","dürfen","dürft","dürfen"], "durfte", "hat gedurft", "أفعال مساعدة", "unregelmäßig"),
+      
+      // --- أفعال أخرى ---
+      v("warten", "ينتظر", ["warte","wartest","wartet","warten","wartet","warten"], "wartete", "hat gewartet", "حياة"),
+      v("anrufen", "يتصل هاتفياً", ["rufe an","rufst an","ruft an","rufen an","ruft an","rufen an"], "rief an", "hat angerufen", "تواصل", "trennbar"),
+      v("sich entschuldigen", "يعتذر", ["entschuldige mich","entschuldigst dich","entschuldigt sich","entschuldigen uns","entschuldigt euch","entschuldigen sich"], "entschuldigte sich", "hat sich entschuldigt", "تواصل", "reflexiv"),
+      v("mitkommen", "يأتي مع (شخص)", ["komme mit","kommst mit","kommt mit","kommen mit","kommt mit","kommen mit"], "kam mit", "ist mitgekommen", "حركة", "trennbar"),
+
+      // --- 15 كلمة مواعيد وحياة يومية (Termine) ---
+      w("der Termin", "الموعد", "مواعيد"),
+      w("die Verabredung", "الاتفاق / الموعد (مع صديق)", "مواعيد"),
+      w("der Kalender", "التقويم", "مواعيد"),
+      w("die Zeit", "الوقت", "وقت"),
+      w("der Stress", "التوتر", "حياة"),
+      w("das Büro", "المكتب", "عمل"),
+      w("der Arzt", "الطبيب", "صحة"),
+      w("der Zahnarzt", "طبيب الأسنان", "صحة"),
+      w("die Hausaufgabe", "الواجب المنزلي", "دراسة"),
+      w("die Schule", "المدرسة", "دراسة"),
+      w("die Universität (Uni)", "الجامعة", "دراسة"),
+      w("die Musikschule", "مدرسة الموسيقى", "دراسة"),
+      w("das Konzert", "الحفل الموسيقي", "فنون"),
+      w("die Verspätung", "التأخير", "مواعيد"),
+      w("das Problem", "المشكلة", "حياة"),
+      
+      // --- تعبيرات ---
+      w("Es tut mir leid", "أنا آسف / يؤسفني ذلك", "تعبيرات"),
+      w("Kein Problem", "لا مشكلة", "تعبيرات"),
+      w("Pünktlich", "دقيق في المواعيد", "صفات"),
+      w("Spät", "متأخر", "صفات")
+    ],
+    grammar: {
+      title: "Modalverben (können, müssen, wollen)",
+      titleAr: "الأفعال المساعدة (يستطيع، يجب، يريد)",
+      explanation: `
+        <h4>💡 1. ما هي الأفعال المساعدة (Modalverben)؟</h4>
+        <p>هي أفعال تدعم الفعل الأساسي في الجملة وتعطي معنى إضافياً (القدرة، الإلزام، الرغبة). أشهرها: <code>können</code> (يستطيع)، <code>müssen</code> (يجب)، <code>wollen</code> (يريد)، <code>dürfen</code> (يُسمح له).</p>
+
+        <h4>💡 2. تصريف الأفعال المساعدة في المضارع:</h4>
+        <table>
+          <tr><th>الضمير</th><th>können (يستطيع)</th><th>müssen (يجب)</th><th>wollen (يريد)</th></tr>
+          <tr><td>ich</td><td>kann</td><td>muss</td><td>will</td></tr>
+          <tr><td>du</td><td>kannst</td><td>musst</td><td>willst</td></tr>
+          <tr><td>er/sie/es</td><td>kann</td><td>muss</td><td>will</td></tr>
+          <tr><td>wir</td><td>können</td><td>müssen</td><td>wollen</td></tr>
+          <tr><td>ihr</td><td>könnt</td><td>müsst</td><td>wollt</td></tr>
+          <tr><td>sie/Sie</td><td>können</td><td>müssen</td><td>wollen</td></tr>
+        </table>
+        <div class="rule-hint">💡 <b>انتبه:</b> الضمائر <code>ich</code> و <code>er/sie/es</code> ليس لها أي نهاية (kann, muss, will).</div>
+
+        <h4>💡 3. ترتيب الكلمات (Satzklammer):</h4>
+        <p>القاعدة الذهبية: الفعل المساعد (Modalverb) يأخذ المركز الثاني، بينما الفعل الأساسي (Main verb) يذهب إلى <b>نهاية الجملة</b> في صيغة المصدر (Infinitiv).</p>
+        <ul>
+          <li>Ich <b>kann</b> heute nicht ins Kino <b>gehen</b>. (لا أستطيع الذهاب للسينما اليوم).</li>
+          <li>Er <b>muss</b> am Wochenende <b>arbeiten</b>. (يجب عليه العمل في عطلة نهاية الأسبوع).</li>
+          <li>Wir <b>wollen</b> am Mittwoch zum Yoga <b>gehen</b>. (نريد الذهاب لليوغا يوم الأربعاء).</li>
+        </ul>
+
+        <h4>💡 4. الاعتذار عن التأخير (Sich entschuldigen):</h4>
+        <ul>
+          <li><b>Entschuldigung!</b> (عذراً!)</li>
+          <li><b>Es tut mir leid, ich bin zu spät.</b> (يؤسفني ذلك، أنا متأخر).</li>
+          <li>الرد: <b>Kein Problem / Macht nichts.</b> (لا مشكلة / لا يهم).</li>
+        </ul>
+      `
+    },
+    exercises: [
+      mc("Ich ___ heute nicht kommen. Ich habe keine Zeit. (استطاعة)", ["muss", "kann", "will"], 1, "للتعبير عن عدم القدرة نستخدم الفعل können. مع ich يصبح kann."),
+      mc("Du ___ morgen früh aufstehen. Der Zug fährt um 6 Uhr. (إلزام)", ["kannst", "willst", "musst"], 2, "للتعبير عن الإلزام نستخدم müssen. مع du يصبح musst."),
+      mc("Er ___ unbedingt ins Kino gehen. (إرادة قوية)", ["will", "muss", "kann"], 0, "للتعبير عن الرغبة القوية نستخدم wollen. مع er يصبح will."),
+      mc("Wo ist das Verb im Satz: 'Wir wollen heute schwimmen gehen.'?", ["في المركز الأول", "في المركز الثاني", "في نهاية الجملة"], 2, "الفعل الأساسي schwimmen يأتي في نهاية الجملة في صيغة المصدر."),
+      mc("Es tut mir ___, ich bin zu spät.", ["gut", "leid", "schlecht"], 1, "تعبير الاعتذار هو Es tut mir leid (يؤسفني ذلك).")
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
