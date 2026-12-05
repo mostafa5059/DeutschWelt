@@ -575,6 +575,127 @@ const LESSONS = [
       mc("Wann ist es warm? - Im ___.", ["Winter", "Sommer", "Herbst"], 1, "الجو يكون دافئاً في الصيف (Sommer).")
     ]
   },
+     /* ============ Plattform: Städte in D-A-CH ============ */
+  {
+    id: "NW1-PLAT-STADT",
+    level: "A1.1",
+    title: "Plattform: Städte in D-A-CH",
+    titleAr: "المنصة: مدن في ألمانيا والنمسا وسويسرا (فهم المقروء)",
+    topic: "ثقافة وجغرافيا",
+    emoji: "🏙️",
+    description: "في هذا القسم نقرأ نصوصاً حقيقية عن مدن مشهورة (زيورخ، فيينا، كولونيا...)، ونتعلم مفردات جديدة عن المدن والمعالم السياحية.",
+    image: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=80",
+    text: `
+      <b>Zürich (ca. 410.000 Einwohner)</b><br>
+      Die Stadt liegt direkt an einem See. Er ist 40 Kilometer lang. Eine Rundfahrt mit dem Schiff dauert 1,5 Stunden.<br><br>
+      
+      <b>Wien (ca. 1,9 Millionen Einwohner)</b><br>
+      Der Stephansdom ist eine Kirche im Stadt-Zentrum. Sie ist sehr schön und das Dach hat viele Farben.<br><br>
+      
+      <b>Köln (über 1 Million Einwohner)</b><br>
+      Eine Brücke mit Aussicht. Hier fahren jeden Tag 1.220 Züge über den Rhein. Und der Bahnhof ist direkt neben dem Dom.<br><br>
+      
+      <b>Genf (ca. 200.500 Einwohner)</b><br>
+      Hier sprechen alle Französisch. Der „Jet d'Eau“ – die Wasserfontäne im See – ist sehr bekannt. Sie ist 140 Meter hoch.
+    `,
+    textAr: "زيورخ (حوالي 410,000 نسمة): تقع المدينة مباشرة على بحيرة يبلغ طولها 40 كيلومتراً. تستغرق الرحلة بالقارب 1.5 ساعة.\n\nفيينا (حوالي 1.9 مليون نسمة): كاتدرائية ستيفان هي كنيسة في وسط المدينة. إنها جميلة جداً والسقف له ألوان كثيرة.\n\nكولونيا (أكثر من مليون نسمة): جسر مع إطلالة. هنا تمر 1220 قطاراً يومياً فوق نهر الراين. ومحطة القطار بجوار الكاتدرائية مباشرة.\n\nجنيف (حوالي 200,500 نسمة): هنا يتحدث الجميع الفرنسية. نافورة 'Jet d'Eau' في البحيرة مشهورة جداً. يبلغ ارتفاعها 140 متراً.",
+    words: ["die Stadt", "der See", "die Kirche", "die Brücke", "der Zug"],
+    newWords: [
+      w("die Stadt", "المدينة", "أماكن"),
+      w("der Einwohner", "الساكن / عدد السكان", "ثقافة"),
+      w("der See", "البحيرة", "طبيعة"),
+      w("die Rundfahrt", "الجولة / الرحلة الدائرية", "سفر"),
+      w("das Schiff", "السفينة / القارب", "سفر"),
+      w("die Kirche", "الكنيسة", "ثقافة"),
+      w("das Dach", "السقف", "منزل"),
+      w("die Farbe", "اللون", "صفات"),
+      w("die Brücke", "الجسر", "أماكن"),
+      w("die Aussicht", "الإطلالة / المنظر", "طبيعة"),
+      w("der Zug", "القطار", "مواصلات"),
+      w("der Bahnhof", "محطة القطار", "مواصلات"),
+      w("der Dom", "الكاتدرائية", "ثقافة"),
+      w("die Wasserfontäne", "نافورة المياه", "طبيعة"),
+      w("bekannt", "مشهور / معروف", "صفات"),
+      w("hoch", "مرتفع", "صفات"),
+      w("lang", "طويل", "صفات")
+    ],
+    grammar: {
+      title: "Textverständnis (فهم النصوص)",
+      titleAr: "كيف تقرأ نصاً وتستخرج المعلومات؟",
+      explanation: `
+        <h4>💡 نصائح لفهم النصوص الألمانية:</h4>
+        <ul>
+          <li>لا تحاول ترجمة كل كلمة. ابحث عن <b>الأسماء (Nomen)</b> و <b>الأفعال (Verben)</b> الأساسية.</li>
+          <li>الأرقام (مثل 410.000 Einwohner) تعني "عدد السكان".</li>
+          <li>الكلمات الدولية (مثل Museum, Theater, Festival) غالباً ما تكون بنفس المعنى في لغتك.</li>
+          <li>اقرأ السؤال أولاً، ثم ابحث عن الكلمة المفتاحية في النص.</li>
+        </ul>
+      `
+    },
+    exercises: [
+      mc("Wie viele Einwohner hat Wien?", ["ca. 410.000", "ca. 1,9 Millionen", "über 1 Million"], 1, "حسب النص، فيينا (Wien) لديها حوالي 1.9 مليون نسمة."),
+      mc("Wo spricht man Französisch?", ["In Zürich", "In Wien", "In Genf"], 2, "حسب النص، في جنيف (Genf) يتحدث الجميع الفرنسية."),
+      mc("Was ist der Stephansdom?", ["Ein Bahnhof", "Eine Kirche", "Ein Fluss"], 1, "حسب النص، Stephansdom هي كنيسة (Kirche) في فيينا."),
+      mc("Wie hoch ist die Wasserfontäne in Genf?", ["40 Meter", "140 Meter", "400 Meter"], 1, "النص يقول: Sie ist 140 Meter hoch.")
+    ]
+  },
+
+  /* ============ Plattform: Personen-Memo ============ */
+  {
+    id: "NW1-PLAT-PERS",
+    level: "A1.1",
+    title: "Plattform: Personen-Memo",
+    titleAr: "المنصة: مشاهير (المهن والهوايات)",
+    topic: "ثقافة وأشخاص",
+    emoji: "🤩",
+    description: "نقرأ نصوصاً قصيرة عن شخصيات مشهورة في ألمانيا والنمسا وسويسرا، ونتعلم كيف نصف شخصاً (مهنتهم، هواياتهم، وأين يعيشون).",
+    image: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=800&q=80",
+    text: `
+      <b>1. Christoph Waltz:</b> Er ist aus Österreich und in Hollywood populär. Er ist Theater- und Film-Schauspieler und lebt in Berlin, London und Los Angeles.<br><br>
+      <b>2. Anke Engelke:</b> Sie wohnt in Köln. Sie macht Comedy und ist sehr lustig. Sie singt auch und spielt in Filmen.<br><br>
+      <b>4. Roger Federer:</b> Er spielt Tennis und gewinnt viele Turniere. Er wohnt mit seiner Frau und seinen Kindern in Basel.
+    `,
+    textAr: "1. كريستوف فالتز: هو من النمسا ومشهور في هوليوود. هو ممثل مسرح وسينما ويعيش في برلين ولندن ولوس أنجلوس.\n2. أنكه إنجلكه: تعيش في كولونيا. تمارس الكوميديا وهي مضحكة جداً. تغني أيضاً وتمثل في الأفلام.\n4. روجر فيدرر: يلعب التنس ويفوز بالعديد من البطولات. يعيش مع زوجته وأطفاله في بازل.",
+    words: ["der Schauspieler", "die Comedy", "der Film", "der Tennis", "der Turner"],
+    newWords: [
+      w("der Schauspieler", "الممثل", "مهن"),
+      w("die Schauspielerin", "الممثلة", "مهن"),
+      w("der Sänger", "المغني", "مهن"),
+      w("der Sportler", "الرياضي", "مهن"),
+      w("populär", "شائع / مشهور", "صفات"),
+      w("lustig", "مضحك", "صفات"),
+      w("gewinnen", "يفوز", "رياضة"),
+      w("singen", "يغني", "فنون"),
+      w("spielen", "يلعب / يمثل", "فنون"),
+      w("leben", "يعيش", "حياة"),
+      w("wohnen", "يسكن", "حياة"),
+      w("das Kind", "الطفل", "عائلة"),
+      w("die Frau", "الزوجة / المرأة", "عائلة"),
+      w("der Mann", "الزوج / الرجل", "عائلة"),
+      v("gewinnen", "يفوز", ["gewinne","gewinnst","gewinnt","gewinnen","gewinnt","gewinnen"], "gewann", "hat gewonnen", "رياضة", "unregelmäßig"),
+      v("singen", "يغني", ["singe","singst","singt","singen","singt","singen"], "sang", "hat gesungen", "فنون", "unregelmäßig"),
+      v("leben", "يعيش", ["lebe","lebst","lebt","leben","lebt","leben"], "lebte", "hat gelebt", "حياة")
+    ],
+    grammar: {
+      title: "Über Personen sprechen (التحدث عن الأشخاص)",
+      titleAr: "كيف تصف شخصاً؟ (الضمائر er/sie)",
+      explanation: `
+        <h4>💡 التحدث عن شخص (هو / هي):</h4>
+        <p>عندما نتحدث عن شخص ذكر، نستخدم الضمير <code>er</code> (هو). وعندما نتحدث عن أنثى، نستخدم <code>sie</code> (هي).</p>
+        <ul>
+          <li><b>Christoph Waltz:</b> <code>Er</code> ist Schauspieler. <code>Er</code> lebt in Berlin.</li>
+          <li><b>Anke Engelke:</b> <code>Sie</code> wohnt in Köln. <code>Sie</code> macht Comedy.</li>
+        </ul>
+        <div class="rule-hint">💡 <b>انتبه:</b> إذا كان الاسم ينتهي بـ <code>-in</code> (مثل Schauspieler<b>in</b>)، فهذا يعني أنها مهنة أنثى، ونستخدم معها الضمير <code>sie</code>.</div>
+      `
+    },
+    exercises: [
+      mc("Christoph Waltz ist aus ___.", ["Deutschland", "Österreich", "Schweiz"], 1, "حسب النص، هو من النمسا (Österreich)."),
+      mc("Anke Engelke macht ___.", ["Musik", "Comedy", "Sport"], 1, "حسب النص، هي تمارس الكوميديا (Comedy) وهي مضحكة."),
+      mc("Roger Federer spielt ___.", ["Fußball", "Tennis", "Golf"], 1, "حسب النص، هو يلعب التنس (Tennis)."),
+      mc("Anke Engelke ist eine ___.", ["Schauspieler", "Schauspielerin", "Lehrer"], 1, "بما أنها أنثى، نضيف -in لتصبح Schauspielerin.")
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
