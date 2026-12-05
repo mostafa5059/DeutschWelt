@@ -230,6 +230,196 @@ const LESSONS = [
       mc("Welche Sprache spricht man in Deutschland? - Man spricht ___.", ["Deutsch", "Englisch", "Spanisch"], 0, "اللغة التي يتحدث بها في ألمانيا هي الألمانية (Deutsch).")
     ]
   },
+     /* ============ Netzwerk Lektion 2 - Teil A ============ */
+  {
+    id: "NW1-L2-A",
+    level: "A1.1",
+    title: "Lektion 2 (Teil A): Meine Hobbys",
+    titleAr: "الدرس الثاني (الجزء أ): الهوايات والمواعيد",
+    topic: "هوايات ووقت",
+    emoji: "🎨",
+    description: "في هذا الجزء نتعلم كيف نتحدث عن هواياتنا، أيام الأسبوع، وكيف نحدد موعداً مع صديق. كما نتعلم الأفعال التي تتغير حركة حروفها.",
+    image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80",
+    text: "Max spielt gern Computer. Anna schwimmt gern.\nMax: Was machst du gern?\nAnna: Ich mache gern Sport. Spielst du gern Fußball?\nMax: Nein. Ich spiele gern Tennis und ich jogge. Joggen ist super. Gehen wir zusammen?\nAnna: Ja, gern. Wann?\nMax: Am Mittwoch?\nAnna: Nein, das geht leider nicht. Und am Freitag?\nMax: Ja, am Freitag ist gut.",
+    textAr: "ماكس يحب لعب الكمبيوتر. آنا تحب السباحة.\nماكس: ماذا تحبين أن تفعلي؟\nآنا: أحب ممارسة الرياضة. هل تحب لعب كرة القدم؟\nماكس: لا. أحب لعب التنس وأمارس الركض. الركض رائع. هل نذهب معاً؟\nآنا: نعم، بكل سرور. متى؟\nماكس: يوم الأربعاء؟\nآنا: لا، هذا لا يناسبني للأسف. وماذا عن يوم الجمعة؟\nماكس: نعم، يوم الجمعة جيد.",
+    words: ["fotografieren", "singen", "kochen", "schwimmen", "reisen", "lesen", "tanzen", "joggen"],
+    newWords: [
+      // --- 12 هواية (Hobbys) ---
+      w("das Hobby", "الهواية", "هوايات"),
+      w("die Musik", "الموسيقى", "هوايات"),
+      w("das Kino", "السينما", "هوايات"),
+      w("der Film", "الفيلم", "هوايات"),
+      w("das Buch", "الكتاب", "هوايات"),
+      w("das Fahrrad", "الدراجة", "هوايات"),
+      w("der Sport", "الرياضة", "هوايات"),
+      w("der Fußball", "كرة القدم", "رياضة"),
+      w("der Tennis", "التنس", "رياضة"),
+      v("gehen", "يذهب", ["gehe","gehst","geht","gehen","geht","gehen"], "ging", "ist gegangen", "حركة", "unregelmäßig"),
+      v("machen", "يفعل / يصنع", ["mache","machst","macht","machen","macht","machen"], "machte", "hat gemacht", "حياة"),
+      v("spielen", "يلعب", ["spiele","spielst","spielt","spielen","spielt","spielen"], "spielte", "hat gespielt", "رياضة"),
+      
+      // --- 7 أيام الأسبوع (Wochentage) ---
+      w("der Tag", "اليوم", "وقت"),
+      w("der Montag", "الاثنين", "وقت"),
+      w("der Dienstag", "الثلاثاء", "وقت"),
+      w("der Mittwoch", "الأربعاء", "وقت"),
+      w("der Donnerstag", "الخميس", "وقت"),
+      w("der Freitag", "الجمعة", "وقت"),
+      w("der Samstag", "السبت", "وقت"),
+      w("der Sonntag", "الأحد", "وقت"),
+      
+      // --- 3 أفعال مهمة (شاذة في المضارع) ---
+      v("lesen", "يقرأ", ["lese","liest","liest","lesen","lest","lesen"], "las", "hat gelesen", "هوايات", "unregelmäßig"),
+      v("sprechen", "يتحدث", ["spreche","sprichst","spricht","sprechen","sprecht","sprechen"], "sprach", "hat gesprochen", "تواصل", "unregelmäßig"),
+      v("treffen (sich)", "يتقابل", ["treffe mich","triffst dich","trifft sich","treffen uns","trefft euch","treffen sich"], "traf", "hat getroffen", "تواصل", "unregelmäßig")
+    ],
+    grammar: {
+      title: "Verben mit Vokalwechsel + Ja/Nein-Fragen",
+      titleAr: "الأفعال الشاذة + الأسئلة بـ نعم/لا",
+      explanation: `
+        <h4>💡 1. الأفعال التي تتغير فيها حركة الحرف (Vokalwechsel):</h4>
+        <p>بعض الأفعال في اللغة الألمانية تتغير فيها حركة الحرف (a, e, au) <b>فقط</b> مع الضميرين <code>du</code> (أنت) و <code>er/sie/es</code> (هو/هي).</p>
+        <table>
+          <tr><th>الضمير</th><th>lesen (يقرأ) - يتحول e إلى ie</th><th>sprechen (يتحدث) - يتحول e إلى i</th><th>fahren (يسافر) - يتحول a إلى ä</th></tr>
+          <tr><td>ich</td><td>lese</td><td>spreche</td><td>fahre</td></tr>
+          <tr><td>du</td><td><b>liest</b></td><td><b>sprichst</b></td><td><b>fährst</b></td></tr>
+          <tr><td>er/sie/es</td><td><b>liest</b></td><td><b>spricht</b></td><td><b>fährt</b></td></tr>
+          <tr><td>wir</td><td>lesen</td><td>sprechen</td><td>fahren</td></tr>
+          <tr><td>ihr</td><td>lest</td><td>sprecht</td><td>fahrt</td></tr>
+          <tr><td>sie/Sie</td><td>lesen</td><td>sprechen</td><td>fahren</td></tr>
+        </table>
+        <div class="rule-hint">💡 <b>ملاحظة:</b> الضمائر wir (نحن) و sie/Sie (هم/حضرتك) تأخذ دائماً شكل المصدر (Infinitiv) بدون أي تغيير.</div>
+
+        <h4>💡 2. السؤال بـ نعم/لا (Ja/Nein-Frage):</h4>
+        <p>إذا أردنا طرح سؤال تكون الإجابة عليه بـ "نعم" أو "لا"، نضع <b>الفعل المُصرّف في المركز الأول</b>، ثم الفاعل، ثم باقي الجملة.</p>
+        <table>
+          <tr><th>Verb (1)</th><th>Subjekt (2)</th><th>Rest</th><th>الترجمة</th></tr>
+          <tr><td><b>Gehen</b></td><td>wir</td><td>ins Kino?</td><td>هل نذهب إلى السينما؟</td></tr>
+          <tr><td><b>Spielst</b></td><td>du</td><td>gern Fußball?</td><td>هل تحب لعب كرة القدم؟</td></tr>
+        </table>
+        <p>الإجابة تكون: <code>Ja</code> (نعم) أو <code>Nein</code> (لا).</p>
+
+        <h4>💡 3. حرف الجر am مع الأيام:</h4>
+        <p>للتحدث عن يوم محدد، نستخدم <code>am</code> (اختصار an + dem).</p>
+        <ul>
+          <li><code>Am Montag</code> (يوم الاثنين).</li>
+          <li><code>Am Freitag</code> (يوم الجمعة).</li>
+        </ul>
+      `
+    },
+    exercises: [
+      mc("___ du gern Bücher? (lesen)", ["Lese", "Liest", "Lesen"], 1, "الفعل lesen مع الضمير du يتغير إلى liest (e -> ie)."),
+      mc("Er ___ sehr gut Deutsch. (sprechen)", ["spreche", "sprichst", "spricht"], 2, "الفعل sprechen مع الضمير er يتغير إلى spricht (e -> i)."),
+      mc("___ wir ins Kino? (Ja/Nein-Frage)", ["Gehen", "Geht", "Gehe"], 0, "في السؤال، نضع الفعل أولاً. مع wir يكون الفعل Gehen."),
+      mc("Wir treffen uns ___ Dienstag.", ["in", "am", "an"], 1, "للتحدث عن يوم محدد نستخدم am (am Dienstag)."),
+      mc("Was machst du gern? - Ich ___ gern.", ["koche", "kochst", "kocht"], 0, "مع الضمير ich، الفعل المنتظم يأخذ النهاية e -> koche.")
+    ]
+  },
+
+  /* ============ Netzwerk Lektion 2 - Teil B ============ */
+  {
+    id: "NW1-L2-B",
+    level: "A1.1",
+    title: "Lektion 2 (Teil B): Mein Beruf",
+    titleAr: "الدرس الثاني (الجزء ب): المهن، أدوات التعريف، والجمع",
+    topic: "عمل وقواعد",
+    emoji: "💼",
+    description: "في هذا الجزء نتعلم أسماء المهن، كيف نسأل عن وقت العمل، ونتعلم قواعد هامة جداً (أدوات التعريف والجمع).",
+    image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80",
+    text: "A: Ich bin Taxifahrer und ich bin 22 Jahre alt. Ich arbeite pro Woche 24 Stunden.\nB: Ich bin Studentin und arbeite in zwei Restaurants. Ich arbeite pro Woche 46 Stunden, meistens am Abend.\nC: Ich bin Ärztin bei 'Taxi-Zentral'. Ich fahre 68.000 Kilometer pro Jahr.\nD: Ich bin Krankenpfleger und arbeite in einem Krankenhaus. Wir arbeiten auch nachts und am Wochenende.",
+    textAr: "أ: أنا سائق تاكسي وعمري 22 عاماً. أعمل 24 ساعة في الأسبوع.\nب: أنا طالبة وأعمل في مطعمين. أعمل 46 ساعة في الأسبوع، غالباً في المساء.\nج: أنا طبيبة في 'تاكسي-زينترال'. أقود 68,000 كيلومتر في السنة.\nد: أنا ممرض وأعمل في مستشفى. نحن نعمل أيضاً ليلاً وفي عطلة نهاية الأسبوع.",
+    words: ["der Beruf", "der Taxifahrer", "die Studentin", "die Ärztin", "der Kellner", "der Stift", "die Straße", "das Buch"],
+    newWords: [
+      // --- 10 مهن (Berufe) ---
+      w("der Beruf", "المهنة", "عمل"),
+      w("der Taxifahrer", "سائق التاكسي", "عمل"),
+      w("die Studentin", "الطالبة", "دراسة"),
+      w("der Student", "الطالب", "دراسة"),
+      w("die Ärztin", "الطبيبة", "عمل"),
+      w("der Arzt", "الطبيب", "عمل"),
+      w("der Kellner", "النادل", "عمل"),
+      w("die Kellnerin", "النادلة", "عمل"),
+      w("der Lehrer", "المعلم", "عمل"),
+      w("die Lehrerin", "المعلمة", "عمل"),
+      
+      // --- 10 أشياء (Gegenstände) ---
+      w("der Stift", "القلم", "أشياء"),
+      w("der Computer", "الكمبيوتر", "أشياء"),
+      w("das Auto", "السيارة", "أشياء"),
+      w("das Geld", "المال", "أشياء"),
+      w("die Straße", "الشارع", "أشياء"),
+      w("das Glas", "الكأس / الزجاج", "أشياء"),
+      w("der Schlüssel", "المفتاح", "أشياء"),
+      w("das Medikament", "الدواء", "صحة"),
+      w("die Rechnung", "الفاتورة", "عمل"),
+      w("die Tablette", "الحبة (الدواء)", "صحة"),
+      
+      // --- 5 أفعال ---
+      v("arbeiten", "يعمل", ["arbeite","arbeitest","arbeitet","arbeiten","arbeitet","arbeiten"], "arbeitete", "hat gearbeitet", "عمل"),
+      v("studieren", "يدرس (جامعة)", ["studiere","studierst","studiert","studieren","studiert","studieren"], "studierte", "hat studiert", "دراسة"),
+      v("haben", "يملك / لديه", ["habe","hast","hat","haben","habt","haben"], "hatte", "hat gehabt", "أساسيات", "unregelmäßig"),
+      v("fahren", "يسافر / يقود", ["fahre","fährst","fährt","fahren","fahrt","fahren"], "fuhr", "ist gefahren", "حركة", "unregelmäßig"),
+      v("bekommen", "يحصل على", ["bekomme","bekommst","bekommt","bekommen","bekommt","bekommen"], "bekam", "hat bekommen", "حياة", "unregelmäßig")
+    ],
+    grammar: {
+      title: "Bestimmter Artikel & Pluralformen",
+      titleAr: "أدوات التعريف (der, die, das) وقواعد الجمع",
+      explanation: `
+        <h4>💡 1. أدوات التعريف (Bestimmter Artikel):</h4>
+        <p>في اللغة الألمانية، كل اسم له جنس (مذكر، مؤنث، محايد). يجب حفظ الاسم مع أداته.</p>
+        <div class="info-block">
+          <div class="info-item">
+            <strong>der (مذكر - maskulin)</strong>
+            <code>der Stift</code> (القلم)<br>
+            <code>der Computer</code> (الكمبيوتر)
+          </div>
+          <div class="info-item">
+            <strong>das (محايد - neutrum)</strong>
+            <code>das Buch</code> (الكتاب)<br>
+            <code>das Auto</code> (السيارة)
+          </div>
+          <div class="info-item">
+            <strong>die (مؤنث - feminin)</strong>
+            <code>die Tablette</code> (الحبة)<br>
+            <code>die Straße</code> (الشارع)
+          </div>
+          <div class="info-item">
+            <strong>die (جمع - Plural)</strong>
+            <code>die Bücher</code> (الكتب)<br>
+            <code>die Autos</code> (السيارات)
+          </div>
+        </div>
+        <div class="rule-hint">💡 <b>قاعدة ذهبية:</b> أداة التعريف للجمع هي دائماً <code>die</code>، بغض النظر عن جنس الكلمة في المفرد.</div>
+
+        <h4>💡 2. نهايات الجمع (Pluralendungen):</h4>
+        <p>عند تحويل الاسم من المفرد إلى الجمع، تتغير نهايته. هناك 5 نهايات أساسية:</p>
+        <table>
+          <tr><th>النهاية</th><th>المفرد (Singular)</th><th>الجمع (Plural)</th></tr>
+          <tr><td><b>-e</b></td><td>der Stift</td><td>die Stift<b>e</b></td></tr>
+          <tr><td><b>-en</b> (أو -n)</td><td>die Stunde</td><td>die Stunde<b>n</b></td></tr>
+          <tr><td><b>-er</b> (أو -¨er)</td><td>das Buch</td><td>die Büch<b>er</b></td></tr>
+          <tr><td><b>-s</b></td><td>das Auto</td><td>die Auto<b>s</b></td></tr>
+          <tr><td><b>-</b> (بدون تغيير، قد نضيف Umlaut)</td><td>der Lehrer</td><td>die Lehrer</td></tr>
+        </table>
+        <p><b>ملاحظة:</b> الأسماء المؤنثة غالباً تأخذ النهاية <code>-en</code>، والأسماء المذكرة والمحايدة غالباً تأخذ <code>-e</code> أو <code>-er</code>.</p>
+
+        <h4>💡 3. الأرقام فوق 20 (Zahlen ab 20):</h4>
+        <p>في الألمانية، نبدأ بالرقم الصغير (الآحاد) ثم "und" ثم الرقم الكبير (العشرات).</p>
+        <ul>
+          <li>21 = <code>einundzwanzig</code> (واحد وعشرون)</li>
+          <li>32 = <code>zweiunddreißig</code> (اثنان وثلاثون)</li>
+          <li>45 = <code>fünfundvierzig</code> (خمسة وأربعون)</li>
+        </ul>
+      `
+    },
+    exercises: [
+      mc("Was ist der Artikel für 'Buch'?", ["der", "die", "das"], 2, "كلمة Buch محايدة (das Buch)."),
+      mc("Wie lautet der Plural von 'der Stift'?", ["die Stifte", "die Stiften", "die Stifts"], 0, "الكلمات المذكرة غالباً تأخذ النهاية -e في الجمع (die Stifte)."),
+      mc("Wie lautet der Plural von 'das Auto'?", ["die Autos", "die Auten", "die Autoe"], 0, "الكلمات التي تنتهي بحروف لاتينية أجنبية (مثل o) غالباً تأخذ -s في الجمع (die Autos)."),
+      mc("Wie sagt man '45' auf Deutsch?", ["fünfundvierzig", "vierzigundfünf", "fünfvierzig"], 0, "في الألمانية نبدأ بالآحاد: fünf (5) und (و) vierzig (40)."),
+      mc("Ich ___ bei einer Firma. (arbeiten)", ["arbeite", "arbeitest", "arbeitet"], 0, "مع الضمير ich نستخدم arbeite.")
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
