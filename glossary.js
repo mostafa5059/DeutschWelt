@@ -783,7 +783,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let currentFilter = "all";
     let currentSearch = "";
 
-    function renderGlossary() {
+       function renderGlossary() {
         if(!container) return;
         container.innerHTML = "";
         let count = 0;
@@ -803,14 +803,12 @@ document.addEventListener("DOMContentLoaded", () => {
             const card = document.createElement("div");
             card.className = "glossary-card";
 
-            // 1. إضافة زر الصوت بجانب الكلمة
+            // --- الرأس (الكلمة وزر الصوت) ---
             let headerHTML = `<div class="card-header"><div class="german-word">`;
             if (item.type === "Nomen" && item.article) {
                 headerHTML += `<span class="article ${item.article}">${item.article}</span> `;
             }
             headerHTML += `${item.word} `;
-            
-            // زر الصوت
             headerHTML += `<button class="audio-btn" onclick="event.stopPropagation(); speakWord('${item.article ? item.article + ' ' : ''}${item.word}')">🔊</button>`;
             headerHTML += `</div>`;
 
@@ -821,7 +819,11 @@ document.addEventListener("DOMContentLoaded", () => {
             
             card.innerHTML = headerHTML;
 
-            let detailsHTML = `<div class="word-details">`;
+            // --- الترجمة الأساسية (تظهر دائماً) ---
+            card.innerHTML += `<div class="arabic-translation">${item.translation}</div>`;
+
+            // --- التفاصيل المخفية (تظهر عند الضغط) ---
+            let detailsHTML = `<div class="expanded-details">`;
             let hasDetails = false;
 
             if (item.plural) {
@@ -829,27 +831,27 @@ document.addEventListener("DOMContentLoaded", () => {
                 hasDetails = true;
             }
             if (item.conj) {
-                detailsHTML += `<span><span class="label">التصريف (هو/هي):</span> ${item.conj}</span>`;
+                detailsHTML += `<span><span class="label">التصريف:</span> ${item.conj}</span>`;
                 hasDetails = true;
             }
             if (item.past) {
                 detailsHTML += `<span><span class="label">الماضي:</span> ${item.past}</span>`;
                 hasDetails = true;
             }
+            detailsHTML += `<div class="lesson-badge">الدرس: ${item.lesson || '-'}</div>`;
             detailsHTML += `</div>`;
             
             if (hasDetails) card.innerHTML += detailsHTML;
 
-            card.innerHTML += `
-                <div class="arabic-translation">${item.translation}</div>
-                <div class="lesson-badge">الدرس: ${item.lesson || '-'}</div>
-            `;
-
-            // 2. إضافة حدث الضغط على البطاقة لفتح النافذة
-           card.onclick = () => {
-    localStorage.setItem("currentWord", JSON.stringify(item));
-    window.open("word.html", "_blank");
-};
+            // --- حدث الضغط للتوسيع والإغلاق ---
+            card.onclick = () => {
+                // إغلاق أي بطاقة أخرى مفتوحة (اختياري)
+                document.querySelectorAll('.glossary-card.expanded').forEach(c => {
+                    if (c !== card) c.classList.remove('expanded');
+                });
+                // فتح/إغلاق البطاقة الحالية
+                card.classList.toggle('expanded');
+            };
 
             container.appendChild(card);
             count++;
@@ -861,7 +863,6 @@ document.addEventListener("DOMContentLoaded", () => {
             if(noResults) noResults.style.display = "none";
         }
     }
-
     if(searchInput) {
         searchInput.addEventListener("input", (e) => {
             currentSearch = e.target.value.trim();
