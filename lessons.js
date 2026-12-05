@@ -1230,6 +1230,70 @@ const LESSONS = [
       mc("Entschuldigung, können wir bitte ___?", ["essen", "bezahlen", "bestellen"], 1, "عندما نريد دفع الحساب في المطعم نقول können wir bitte bezahlen.")
     ]
   },
+     /* ============ Plattform: Essen & Zeit (Lektion 4-6) ============ */
+  {
+    id: "NW1-PLAT-3",
+    level: "A1.1",
+    title: "Plattform: Essen in D-A-CH & Zeit",
+    titleAr: "المنصة: الأكلات الشعبية والوقت (مراجعة 4-6)",
+    topic: "ثقافة وطعام",
+    emoji: "🍲",
+    description: "في هذا القسم نتعرف على أشهر الأكلات في ألمانيا والنمسا وسويسرا، ونراجع مفردات الوقت والأفعال المساعدة من خلال نصوص ممتعة.",
+    image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80",
+    text: `
+      <b>Ingo (33, Berlin):</b> Ich esse meistens einmal pro Woche Currywurst mit Pommes. Das schmeckt super und ist billig!<br><br>
+      <b>Marie (18, Hamburg):</b> Meine Mutter kommt aus Schwaben. Sie macht fast jedes Wochenende Spätzle. Käsespätzle mit Salat mag ich besonders gern.<br><br>
+      <b>Alexander (25, Innsbruck):</b> Ich esse sehr gern Kaiserschmarrn, besonders im Winter. Meine Oma macht den perfekt!<br><br>
+      <b>Michaela (28, Zürich):</b> Ich esse an meinem Geburtstag immer Zürcher Geschnetzeltes. Dazu gibt es Rösti. Es ist ein Gericht aus Kartoffeln.
+    `,
+    textAr: "إنجو (33، برلين): آكل غالباً مرة في الأسبوع كاريوورست مع بطاطس مقلية. طعمها رائع ورخيصة!\nماري (18، هامبورغ): أمي من منطقة شفابن. تصنع الشبيتزله تقريباً كل عطلة نهاية أسبوع. أحب besonders Käsespätzle (شبيتزله بالجبن) مع السلطة.\nألكسندر (25، إنسبروك): أحب أكل القيصر شميرن جداً، خاصة في الشتاء. جدتي تصنعه بشكل مثالي!\nميكايلا (28، زيورخ): آكل في عيد ميلادي دائماً Zürcher Geschnetzeltes (شرائح لحم زيورخ). معها Rösti (روستي). إنه طبق من البطاطس.",
+    words: ["die Currywurst", "die Spätzle", "der Kaiserschmarrn", "das Schnitzel", "das Käsefondue", "der Stau", "die Freizeit"],
+    newWords: [
+      // --- الأكلات الشعبية (Traditionelle Gerichte) ---
+      w("die Currywurst", "كاريوورست (نقانق بالكاري)", "طعام"),
+      w("die Pommes", "البطاطس المقلية", "طعام"),
+      w("die Spätzle", "شبيتزله (معكرونة ألمانية)", "طعام"),
+      w("der Kaiserschmarrn", "قيصر شميرن (حلوى نمساوية)", "طعام"),
+      w("das Zürcher Geschnetzelte", "شرائح لحم زيورخ", "طعام"),
+      w("die Rösti", "روستي (أقراص بطاطس سويسرية)", "طعام"),
+      w("das Wiener Schnitzel", "شنيتزل فيينا (لحم مقلي)", "طعام"),
+      w("das Käsefondue", "فوندو الجبن", "طعام"),
+      w("die Matjes", "سمك الرنجة المملح", "طعام"),
+      
+      // --- مراجعة الوقت (Zeit) ---
+      w("der Stau", "ازدحام مروري", "مواصلات"),
+      w("die Freizeit", "وقت الفراغ", "وقت"),
+      w("viel Zeit", "وقت طويل", "وقت"),
+      w("wenig Zeit", "وقت قليل", "وقت"),
+      w("stressig", "مرهق / مليء بالتوتر", "صفات"),
+      w("entspannt", "مسترخي", "صفات"),
+      
+      // --- أفعال مساعدة (مراجعة) ---
+      v("probieren", "يجرب / يتذوق", ["probiere","probierst","probiert","probieren","probiert","probieren"], "probierte", "hat probiert", "طعام"),
+      v("schmecken", "يكون طعمه لذيذاً", ["schmecke","schmeckst","schmeckt","schmecken","schmeckt","schmecken"], "schmeckte", "hat geschmeckt", "طعام"),
+      v("dauern", "يستمر / يدوم", ["dauere","dauerst","dauert","dauern","dauert","dauern"], "dauerte", "hat gedauert", "وقت")
+    ],
+    grammar: {
+      title: "Wiederholung (مراجعة شاملة)",
+      titleAr: "مراجعة القواعد من 4 إلى 6",
+      explanation: `
+        <h4>💡 مراجعة سريعة لما تعلمناه:</h4>
+        <ul>
+          <li><b>حالة النصب (Akkusativ):</b> Ich esse <b>einen</b> Apfel (مذكر)، Ich esse <b>eine</b> Banane (مؤنث).</li>
+          <li><b>الأفعال المساعدة:</b> Ich <b>kann</b> heute nicht kommen. Ich <b>muss</b> arbeiten.</li>
+          <li><b>الأفعال المنفصلة:</b> Ich <b>lade</b> dich <b>ein</b>. (الفعل في المركز الثاني، والبريفكس في النهاية).</li>
+          <li><b>الوقت:</b> Um wie viel Uhr? - Um 15 Uhr. Wann? - Am Montag.</li>
+        </ul>
+      `
+    },
+    exercises: [
+      mc("Was isst man in Wien?", ["Currywurst", "Wiener Schnitzel", "Spätzle"], 1, "حسب النص والصورة، في فيينا يشتهر Wiener Schnitzel."),
+      mc("Was braucht man für Zürcher Geschnetzeltes?", ["Fisch", "Fleisch", "Nur Gemüse"], 1, "حسب النص، يتكون من شرائح اللحم (Fleisch) مع الصلصة."),
+      mc("Ich ___ heute keine Zeit. Ich muss arbeiten.", ["habe", "bin", "kann"], 0, "للتعبير عن امتلاك الوقت نستخدم فعل haben -> Ich habe keine Zeit."),
+      mc("___ du den Kaiserschmarrn ___? (probieren)", ["Probierst ... -", "Probierst ... an", "Probierst ... aus"], 0, "الفعل probieren ليس منفصلاً."),
+      mc("Der Stau ___ 2 Stunden.", ["dauert", "ist", "hat"], 0, "للتعبير عن مدة استمرار شيء نستخدم الفعل dauern.")
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
