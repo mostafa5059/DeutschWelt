@@ -846,7 +846,10 @@ document.addEventListener("DOMContentLoaded", () => {
             `;
 
             // 2. إضافة حدث الضغط على البطاقة لفتح النافذة
-            card.onclick = () => showWordDetails(item);
+           card.onclick = () => {
+    localStorage.setItem("currentWord", JSON.stringify(item));
+    window.open("word.html", "_blank");
+};
 
             container.appendChild(card);
             count++;
