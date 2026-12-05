@@ -50,68 +50,139 @@ function v(verb, ar, p3, p4, p5, p6, type="regular") {
 function mc(question, options, correctIndex, explanation) {
   return { type: "choose", question: question, options: options, correct: correctIndex, explanation: explanation };
 }
-
 const LESSON_LEVELS = [
+  { id: "A1.1", label: "📚 Netzwerk A1.1", available: true },
+  { id: "A1.2", label: "📚 Netzwerk A1.2", available: true },
   { id: "A2.1", label: "📚 Menschen A2.1", available: true },
   { id: "A2.2", label: "📚 Menschen A2.2", available: true },
-  { id: "B1", label: "📚 Menschen B1", available: false }
+  { id: "B1", label: "📚 B1", available: false }
 ];
 
-let currentLessonLevel = "A2.1";
+let currentLessonLevel = "A1.1"; // ليبدأ الموقع بمستوى A1.1
+let currentLessonLevel = "A1.1";
 let currentLessonId = null;
 
 const LESSONS = [
      {
-    id: "lektion-1",
-    title: "Guten Tag!",
-    titleAr: "الدرس الأول: التحيات والتعريف بالنفس",
-    level: "A1",
+     /* ============ Netzwerk Lektion 1 - Teil A ============ */
+  {
+    id: "NW1-L1-A",
+    level: "A1.1",
+    title: "Lektion 1 (Teil A): Hallo!",
+    titleAr: "الدرس الأول (الجزء أ): التحيات والتعريف بالنفس",
     topic: "الأساسيات",
-    image: "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=600&q=80", // صورة تعبيرية
-    wordsCount: 12,
-    vocab: [
-      { de: "Hallo", ar: "مرحباً" },
-      { de: "Guten Tag", ar: "طاب يومك (تحية رسمية)" },
-      { de: "Guten Morgen", ar: "صباح الخير" },
-      { de: "Guten Abend", ar: "مساء الخير" },
-      { de: "Tschüs", ar: "مع السلامة (غير رسمي)" },
-      { de: "Auf Wiedersehen", ar: "إلى اللقاء (رسمي)" },
-      { de: "heißen", ar: "يُسمى / اسمه" },
-      { de: "kommen aus", ar: "يأتي من" },
-      { de: "wohnen in", ar: "يسكن في" },
-      { de: "sprechen", ar: "يتحدث" },
-      { de: "Wie geht's?", ar: "كيف الحال؟" },
-      { de: "der Kindergarten", ar: "روضة الأطفال" },
-      { de: "die Nudeln", ar: "المعكرونة" },
-      { de: "der Koffer", ar: "حقيبة السفر" }
+    emoji: "👋",
+    description: "في هذا الجزء نتعلم التحيات الأساسية (Hallo, Tschüs)، كيف نقدم أنفسنا (الاسم، البلد)، ونتعلم تصريف الأفعال مع الضمائر الشخصية.",
+    image: "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80",
+    text: "Nina: Hallo! Ich bin Nina. Und du?\nNiklas: Hallo Nina! Ich heiße Niklas. Wie geht's?\nNina: Danke, gut. Und dir?\nNiklas: Auch gut, danke.\n\nFrau Weber: Guten Tag! Mein Name ist Nina Weber.\nHerr Hansen: Guten Tag, Frau Weber! Ich heiße Oliver Hansen.",
+    textAr: "نينا: مرحباً! أنا نينا. وأنت؟\nنيكلاس: مرحباً نينا! اسمي نيكلاس. كيف الحال؟\nنينا: شكراً، بخير. وأنت؟\nنيكلاس: بخير أيضاً، شكراً.\n\nالسيدة فيبر: طاب يومك! اسمي نينا فيبر.\nالسيد هانسن: طاب يومك سيدة فيبر! اسمي أوليفر هانسن.",
+    words: ["Hallo", "Guten Tag", "Tschüs", "heißen", "kommen", "wohnen"],
+    newWords: [
+      w("Hallo", "مرحباً", "تحية"),
+      w("Guten Tag", "طاب يومك", "تحية رسمية"),
+      w("Guten Morgen", "صباح الخير", "تحية"),
+      w("Tschüs", "مع السلامة", "وداع"),
+      w("Auf Wiedersehen", "إلى اللقاء", "وداع رسمي"),
+      w("Gute Nacht", "تصبح على خير", "وداع"),
+      v("heißen", "يُسمى", ["heiße","heißt","heißt","heißen","heißt","heißen"], "hieß", "hat geheißen", "لغة", "unregelmäßig"),
+      v("kommen", "يأتي", ["komme","kommst","kommt","kommen","kommt","kommen"], "kam", "ist gekommen", "حركة", "unregelmäßig"),
+      v("wohnen", "يسكن", ["wohne","wohnst","wohnt","wohnen","wohnt","wohnen"], "wohnte", "hat gewohnt", "سكن"),
+      v("sein", "يكون", ["bin","bist","ist","sind","seid","sind"], "war", "ist gewesen", "أساسيات", "unregelmäßig")
     ],
-    text: `
-      <h4>Dialog 1: informell (غير رسمي)</h4>
-      <p><strong>Nina:</strong> Hallo! Ich bin Nina. Und du? <br>
-      <strong>Niklas:</strong> Hallo Nina! Ich heiße Niklas. Wie geht's? <br>
-      <strong>Nina:</strong> Danke, gut. Und dir? <br>
-      <strong>Niklas:</strong> Auch gut, danke.</p>
+    grammarTitle: "W-Fragen, Aussagesatz und Verben (الأسئلة والأفعال)",
+    grammar: `
+      <h4>💡 1. W-Frage und Aussagesatz (السؤال والجملة الخبرية):</h4>
+      <p>في كلتا الحالتين، <b>الفعل المُصرّف يأتي دائماً في المركز الثاني</b>.</p>
+      <table>
+        <tr><th>W-Wort</th><th>Verb (Pos. 2)</th><th>Subjekt</th></tr>
+        <tr><td>Wie</td><td>heißt</td><td>du?</td></tr>
+        <tr><td>Woher</td><td>kommst</td><td>du?</td></tr>
+      </table>
+      <table>
+        <tr><th>Subjekt (Pos. 1)</th><th>Verb (Pos. 2)</th><th>Rest</th></tr>
+        <tr><td>Ich</td><td>heiße</td><td>Nina.</td></tr>
+        <tr><td>Ich</td><td>komme</td><td>aus Deutschland.</td></tr>
+      </table>
 
-      <h4>Dialog 2: formell (رسمي)</h4>
-      <p><strong>Frau Weber:</strong> Guten Tag! Mein Name ist Nina Weber. <br>
-      <strong>Herr Hansen:</strong> Guten Tag, Frau Weber! Ich heiße Oliver Hansen. <br>
-      <strong>Frau Weber:</strong> Woher kommen Sie, Herr Hansen? <br>
-      <strong>Herr Hansen:</strong> Ich komme aus Deutschland. Und wo wohnen Sie? <br>
-      <strong>Frau Weber:</strong> Ich wohne in Frankfurt.</p>
+      <h4>💡 2. Verben und Personalpronomen (تصريف الأفعال):</h4>
+      <table>
+        <tr><th>Pronomen</th><th>sein (يكون)</th><th>heißen (يُسمى)</th><th>kommen (يأتي)</th><th>wohnen (يسكن)</th></tr>
+        <tr><td>ich</td><td>bin</td><td>heiße</td><td>komme</td><td>wohne</td></tr>
+        <tr><td>du</td><td>bist</td><td>heißt</td><td>kommst</td><td>wohnst</td></tr>
+        <tr><td>er/sie/es</td><td>ist</td><td>heißt</td><td>kommt</td><td>wohnt</td></tr>
+        <tr><td>wir</td><td>sind</td><td>heißen</td><td>kommen</td><td>wohnen</td></tr>
+        <tr><td>ihr</td><td>seid</td><td>heißt</td><td>kommt</td><td>wohnt</td></tr>
+        <tr><td>sie/Sie</td><td>sind</td><td>heißen</td><td>kommen</td><td>wohnen</td></tr>
+      </table>
     `,
     exercises: [
-      {
-        q: "أكمل: Hallo, ich _____ Nina.",
-        options: ["bin", "bist", "ist"],
-        answer: 0,
-        explanation: "مع الضمير 'ich' نستخدم الفعل 'bin' من تصريف فعل sein."
-      },
-      {
-        q: "Woher _______ du?",
-        options: ["kommst", "kommt", "kommen"],
-        answer: 0,
-        explanation: "مع الضمير 'du' نضيف حرف st للفعل، فتصبح kommst."
-      }
+      mc("Hallo, ich _____ Nina.", ["bin", "bist", "ist"], 0, "مع الضمير 'ich' نستخدم 'bin' من تصريف فعل sein."),
+      mc("Woher _______ du?", ["kommst", "kommt", "kommen"], 0, "مع الضمير 'du' نضيف حرف st للفعل، فتصبح kommst."),
+      mc("___ heißen Sie? (السؤال الرسمي)", ["Wie", "Wo", "Woher"], 0, "للسؤال عن الاسم نستخدم 'Wie'.")
+    ]
+  },
+
+  /* ============ Netzwerk Lektion 1 - Teil B ============ */
+  {
+    id: "NW1-L1-B",
+    level: "A1.1",
+    title: "Lektion 1 (Teil B): Woher kommen Sie?",
+    titleAr: "الدرس الأول (الجزء ب): البلدان، الأرقام، والرسمي/غير الرسمي",
+    topic: "الأساسيات",
+    emoji: "🔢",
+    description: "في هذا الجزء نتعلم الفرق بين du (غير رسمي) و Sie (رسمي)، نتحدث عن البلدان واللغات، ونتعلم الأرقام من 1 إلى 20 والحروف الأبجدية.",
+    image: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+    text: "Selina: Woher kommen Sie, Frau Lang?\nFrau Lang: Ich komme aus Deutschland. Und wo wohnen Sie?\nSelina: Ich wohne in Frankfurt.\nFrau Lang: Welche Sprachen sprechen Sie?\nSelina: Ich spreche Spanisch, Englisch und Deutsch.",
+    textAr: "سيلينا: من أين أنتِ يا سيدة لانغ؟\nالسيدة لانغ: أنا من ألمانيا. وأين تسكنين؟\nسيلينا: أنا أسكن في فرانكفورت.\nالسيدة لانغ: ما اللغات التي تتحدثينها؟\nسيلينا: أتحدث الإسبانية والإنجليزية والألمانية.",
+    words: ["Kindergarten", "Handtuch", "Flasche", "Koffer", "Nudeln", "sprechen"],
+    newWords: [
+      w("der Kindergarten", "روضة الأطفال", "حياة"),
+      w("das Handtuch", "المنشفة", "منزل"),
+      w("die Flasche", "الزجاجة", "طعام"),
+      w("der Koffer", "حقيبة السفر", "سفر"),
+      w("das Würstchen", "النقانق الصغيرة", "طعام"),
+      w("das Butterbrot", "ساندويتش الزبدة", "طعام"),
+      w("der Kranke", "المريض", "صحة"),
+      w("die Autobahn", "الطريق السريع", "سفر"),
+      w("die Nudeln", "المعكرونة", "طعام"),
+      v("sprechen", "يتحدث", ["spreche","sprichst","spricht","sprechen","sprecht","sprechen"], "sprach", "hat gesprochen", "لغة", "unregelmäßig")
+    ],
+    grammarTitle: "du und Sie + Zahlen und Alphabet",
+    grammar: `
+      <h4>💡 1. du (غير رسمي) vs. Sie (رسمي):</h4>
+      <div class="info-block">
+        <div class="info-item">
+          <strong>du (informell)</strong>
+          للأصدقاء، العائلة، والأطفال.
+          <br><br>
+          <code>Wie heißt du?</code><br>
+          <code>Woher kommst du?</code>
+        </div>
+        <div class="info-item">
+          <strong>Sie (formell)</strong>
+          للغرباء، العمل، والمواقف الرسمية.
+          <br><br>
+          <code>Wie heißen Sie?</code><br>
+          <code>Woher kommen Sie?</code>
+        </div>
+      </div>
+
+      <h4>💡 2. Länder und Sprachen (البلدان واللغات):</h4>
+      <p>نستخدم <code>aus</code> (من) مع البلدان:</p>
+      <ul>
+        <li>Ich komme aus <b>Deutschland</b>. (ألمانيا - بدون أداة)</li>
+        <li>Ich komme aus <b>der</b> Schweiz. (سويسرا - مؤنث)</li>
+        <li>Ich komme aus <b>der</b> Türkei. (تركيا - مؤنث)</li>
+      </ul>
+
+      <h4>💡 3. Zahlen 1-20 (الأرقام):</h4>
+      <p>eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf, dreizehn, vierzehn, fünfzehn, sechzehn, siebzehn, achtzehn, neunzehn, zwanzig.</p>
+    `,
+    exercises: [
+      mc("Das ist Frau Lang. ___ kommt aus Deutschland.", ["Sie", "Er", "Es"], 0, "Frau Lang مؤنث، والضمير الرسمي لها هو 'Sie'."),
+      mc("Herr Hansen, woher kommen ___?", ["Sie", "du", "ihr"], 0, "في الخطاب الرسمي مع Herr Hansen نستخدم 'Sie'."),
+      mc("Ich komme aus ___ Schweiz.", ["der", "die", "das"], 0, "كلمة Schweiz مؤنث (die)، ومع حرف الجر aus تأخذ Dativ لتصبح 'der'."),
+      mc("Wie sagt man '10' auf Deutsch?", ["zehn", "zwei", "zwölf"], 0, "الرقم 10 بالألمانية هو zehn.")
     ]
   },
   /* ============ Lektion 1 ============ */
