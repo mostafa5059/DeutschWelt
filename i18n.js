@@ -17,9 +17,8 @@ const TRANSLATIONS = {
     filter_dativ: "📌 Dativ", filter_sein: "✈️ sein",
     search_placeholder: "🔍 ابحث بالعربي أو الألماني...",
     
-    // ✅ التعديلات هنا
-    header_title: "🇩🇪 DeutschWelt | الأفعال والمفردات الألمانية A1 - A2.2",
-    header_subtitle: "منصة DeutschWelt الشاملة للمذاكرة والتحضير للامتحانات",
+        header_title: "🇩🇪 DeutschWelt | تعلم اللغة الألمانية بسهولة",
+    header_subtitle: "منصتك الشاملة للمفردات والقواعد والتحضير للامتحانات (A1 - A2.2)",
     
     check: "✔️ تحقق", next: "التالي ➡️", prev: "← السابق", skip: "⏭️ تخطي",
     show_answer: "👁️ إظهار الإجابة", listen: "🔊 استمع", restart: "🔄 إعادة من البداية",
@@ -49,9 +48,8 @@ const TRANSLATIONS = {
     filter_dativ: "📌 Dativ", filter_sein: "✈️ sein",
     search_placeholder: "🔍 Suche auf Arabisch oder Deutsch...",
     
-    // ✅ التعديلات هنا
-    header_title: "🇩🇪 DeutschWelt | Deutsche Verben und Vokabeln A1 - A2.2",
-    header_subtitle: "Umfassende DeutschWelt Plattform zum Lernen und Üben",
+       header_title: "🇩🇪 DeutschWelt | Deutsch lernen leicht gemacht",
+    header_subtitle: "Deine umfassende Plattform für Vokabeln, Grammatik und Prüfungsvorbereitung (A1 - A2.2)",
     
     check: "✔️ Prüfen", next: "Weiter ➡️", prev: "← Zurück", skip: "⏭️ Überspringen",
     show_answer: "👁️ Antwort zeigen", listen: "🔊 Anhören", restart: "🔄 Von vorne",
