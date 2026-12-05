@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قاموس المفردات - Netzwerk A1</title>
+    
+    <!-- ربط ملف التصميم -->
+    <link rel="stylesheet" href="css/glossary.css">
+    
+    <!-- ربط خط Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- زر العودة للرئيسية -->
+    <div style="padding: 20px; text-align: right;">
+        <a href="index.html" style="text-decoration: none; color: #3498db; font-weight: bold; font-size: 1.2rem;">⬅ العودة للصفحة الرئيسية</a>
+    </div>
+
+    <!-- حاوية القاموس -->
+    <div class="glossary-wrapper">
+        <div class="glossary-header">
+            <h1>📖 قاموس المفردات الشامل (A1)</h1>
+            <p>ابحث عن أي كلمة بالألمانية أو العربية، وتصفح حسب نوع الكلمة.</p>
+        </div>
+
+        <!-- أدوات البحث والفلترة -->
+        <div class="glossary-controls">
+            <input type="text" id="search-input" placeholder="🔍 ابحث عن كلمة (مثال: Apfel أو تفاحة)...">
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="Nomen">أسماء (Nomen)</button>
+                <button class="filter-btn" data-filter="Verb">أفعال (Verben)</button>
+                <button class="filter-btn" data-filter="Adjektiv">صفات (Adjektive)</button>
+                <button class="filter-btn" data-filter="Andere">أخرى</button>
+            </div>
+        </div>
+
+        <!-- حاوية عرض الكلمات -->
+        <div id="glossary-container" class="glossary-grid"></div>
+        
+        <div id="no-results" class="no-results" style="display: none;">
+            <p>❌ لم يتم العثور على أي كلمة تطابق بحثك.</p>
+        </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكريبت -->
+    <script src="glossary.js"></script>
+</body>
+</html>
