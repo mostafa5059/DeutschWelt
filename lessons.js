@@ -420,6 +420,161 @@ const LESSONS = [
       mc("Ich ___ bei einer Firma. (arbeiten)", ["arbeite", "arbeitest", "arbeitet"], 0, "مع الضمير ich نستخدم arbeite.")
     ]
   },
+     /* ============ Netzwerk Lektion 3 - Teil A ============ */
+  {
+    id: "NW1-L3-A",
+    level: "A1.1",
+    title: "Lektion 3 (Teil A): In Hamburg",
+    titleAr: "الدرس الثالث (الجزء أ): في هامبورغ (الأماكن والمواصلات)",
+    topic: "مدينة ومواصلات",
+    emoji: "🚕",
+    description: "في هذا الجزء نتعلم أسماء الأماكن في المدينة، وسائل المواصلات، وكيف نسأل عن الطريق ونعطي التوجيهات. كما نتعلم أداة النفي (kein).",
+    image: "https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=800&q=80",
+    text: "Taxifahrer: Guten Tag. Zum Hotel „Michel“ bitte.\nGast: Moin. Hotel „Michel“, okay. Kennen Sie Hamburg?\nGast: Nein.\nTaxifahrer: Na, das ist der Bahnhof. Und das hier rechts ist die Kunsthalle. Das ist ein Museum.\nGast: Interessant. Und wie heißt der See?\nTaxifahrer: See? Das ist kein See, das ist ein Fluss. Der Fluss heißt Alster.\nGast: Ach so. Und was ist das? Ist das eine Kirche?\nTaxifahrer: Nein, das ist das Rathaus.\nGast: Ah ja. Hier ist eine Kirche. Das ist die Michaeliskirche.",
+    textAr: "سائق التاكسي: طاب يومك. إلى فندق ميشيل من فضلك.\nالضيف: مرحباً. فندق ميشيل، حسناً. هل تعرف هامبورغ؟\nالضيف: لا.\nسائق التاكسي: حسناً، هذه هي محطة القطار. وهذا على اليمين هو قاعة الفنون. إنه متحف.\nالضيف: مثير للاهتمام. وما اسم البحيرة؟\nسائق التاكسي: بحيرة؟ هذه ليست بحيرة، هذا نهر. النهر اسمه ألستر.\nالضيف: آه فهمت. وما هذا؟ هل هذه كنيسة؟\nسائق التاكسي: لا، هذا مبنى البلدية (العمادة).\nالضيف: آه نعم. هنا توجد كنيسة. هذه كنيسة ميشيل.",
+    words: ["der Bahnhof", "der Hafen", "die Kirche", "das Rathaus", "der Bus", "die U-Bahn", "das Fahrrad"],
+    newWords: [
+      // --- 12 مكان (Orte) ---
+      w("der Bahnhof", "محطة القطار", "مدينة"),
+      w("der Hafen", "الميناء", "مدينة"),
+      w("die Kirche", "الكنيسة", "مدينة"),
+      w("das Rathaus", "مبنى البلدية", "مدينة"),
+      w("das Museum", "المتحف", "مدينة"),
+      w("der See", "البحيرة", "طبيعة"),
+      w("der Fluss", "النهر", "طبيعة"),
+      w("die Straße", "الشارع", "مدينة"),
+      w("die Brücke", "الجسر", "مدينة"),
+      w("das Hotel", "الفندق", "سفر"),
+      w("das Theater", "المسرح", "مدينة"),
+      w("der Park", "الحديقة", "مدينة"),
+
+      // --- 6 مواصلات وتوجيهات (Verkehr) ---
+      w("der Bus", "الباص / الحافلة", "مواصلات"),
+      w("die U-Bahn", "مترو الأنفاق", "مواصلات"),
+      w("das Fahrrad", "الدراجة", "مواصلات"),
+      w("zu Fuß", "على الأقدام", "مواصلات"),
+      w("links", "يسار", "توجيهات"),
+      w("rechts", "يمين", "توجيهات"),
+      w("geradeaus", "على طول / مستقيم", "توجيهات"),
+
+      // --- أفعال ---
+      v("suchen", "يبحث عن", ["suche","suchst","sucht","suchen","sucht","suchen"], "suchte", "hat gesucht", "حياة"),
+      v("finden", "يجد", ["finde","findest","findet","finden","findet","finden"], "fand", "hat gefunden", "حياة", "unregelmäßig"),
+      v("gehen", "يذهب (على الأقدام)", ["gehe","gehst","geht","gehen","geht","gehen"], "ging", "ist gegangen", "حركة", "unregelmäßig"),
+      v("fahren", "يذهب (بمركبة)", ["fahre","fährst","fährt","fahren","fahrt","fahren"], "fuhr", "ist gefahren", "حركة", "unregelmäßig")
+    ],
+    grammar: {
+      title: "Negationsartikel (kein/keine) & Imperativ mit Sie",
+      titleAr: "أداة النفي (ليس / لا يوجد) & صيغة الأمر الرسمية",
+      explanation: `
+        <h4>💡 1. أداة النفي (Negationsartikel: kein / keine):</h4>
+        <p>للنفي في اللغة الألمانية، إذا كان لدينا اسم <b>بدون</b> أداة تعريف (أي مع أداة نكرة ein/eine أو بدون أداة)، نستخدم <code>kein</code> أو <code>keine</code> بدلاً من <code>nicht</code>.</p>
+        <table>
+          <tr><th>الجنس</th><th>الأداة المثبتة</th><th>أداة النفي</th><th>مثال</th></tr>
+          <tr><td>مذكر (maskulin)</td><td>ein</td><td><b>kein</b></td><td>Das ist <b>kein</b> Bus. (هذا ليس باصاً).</td></tr>
+          <tr><td>محايد (neutrum)</td><td>ein</td><td><b>kein</b></td><td>Das ist <b>kein</b> Auto.</td></tr>
+          <tr><td>مؤنث (feminin)</td><td>eine</td><td><b>keine</b></td><td>Das ist <b>keine</b> U-Bahn. (هذا ليس مترو).</td></tr>
+          <tr><td>جمع (Plural)</td><td>- (بدون أداة)</td><td><b>keine</b></td><td>Das sind <b>keine</b> Fahrräder.</td></tr>
+        </table>
+        <div class="rule-hint">💡 <b>انتبه:</b> إذا كان الاسم معرفاً بـ (der/die/das)، نستخدم <code>nicht</code> للنفي (مثال: Das ist <b>nicht</b> der Bahnhof).</div>
+
+        <h4>💡 2. صيغة الأمر الرسمية (Imperativ mit Sie):</h4>
+        <p>عند إعطاء توجيهات أو أوامر لشخص بصيغة رسمية (حضرتك)، نستخدم صيغة الأمر. الفعل يأتي في المركز الأول، ثم الضمير <code>Sie</code>، ثم باقي الجملة.</p>
+        <ul>
+          <li><b>Gehen Sie</b> geradeaus! (اذهب على طول!)</li>
+          <li><b>Fahren Sie</b> rechts! (قُد إلى اليمين!)</li>
+        </ul>
+        <p>لاحظ أن الفعل <code>gehen</code> في صيغة الأمر مع Sie يصبح <code>Gehen</code> (بدون نهايات إضافية).</p>
+      `
+    },
+    exercises: [
+      mc("Ist das ein Bus? - Nein, das ist ___ Bus. Das ist eine U-Bahn.", ["nicht", "kein", "keine"], 1, "كلمة Bus مذكر (der Bus)، لذا ننفيها بـ kein."),
+      mc("Ist das eine Kirche? - Nein, das ist ___ Kirche. Das ist ein Museum.", ["nicht", "kein", "keine"], 2, "كلمة Kirche مؤنث (die Kirche)، لذا ننفيها بـ keine."),
+      mc("Sind das Fahrräder? - Nein, das sind ___ Fahrräder.", ["nicht", "kein", "keine"], 2, "الجمع يُنفى دائماً بـ keine."),
+      mc("___ Sie bitte geradeaus! (صيغة الأمر)", ["Gehen", "Geht", "Gehe"], 0, "صيغة الأمر الرسمية مع Sie تكون Gehen Sie."),
+      mc("Entschuldigung, wo ist der Bahnhof? - Das ist ganz einfach. Gehen Sie ___ und dann links.", ["geradeaus", "links", "rechts"], 0, "للدلالة على المسير المستمر نستخدم geradeaus.")
+    ]
+  },
+
+  /* ============ Netzwerk Lektion 3 - Teil B ============ */
+  {
+    id: "NW1-L3-B",
+    level: "A1.1",
+    title: "Lektion 3 (Teil B): Events und Jahreszeiten",
+    titleAr: "الدرس الثالث (الجزء ب): الفعاليات وفصول السنة",
+    topic: "طبيعة وفنون",
+    emoji: "🌳",
+    description: "في هذا الجزء نتعلم الشهور وفصول السنة، كيف نتحدث عن الفعاليات الفنية (مثل المسرح والحفلات)، ونتعلم أدوات التعريف والصفة مع فعل sein.",
+    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    text: "In Hamburg gibt es viele Events. Im Winter gehen die Leute oft ins Theater oder ins Museum. Im Sommer kann man im Park Fahrrad fahren oder schwimmen. Im Frühling und Herbst gibt es oft Musik-Festivals.\nDer Michel ist das Symbol von Hamburg. Der Turm ist 132 Meter hoch. Das ist sehr groß!",
+    textAr: "في هامبورغ توجد فعاليات كثيرة. في الشتاء يذهب الناس غالباً إلى المسرح أو المتحف. في الصيف يمكنك ركوب الدراجة في الحديقة أو السباحة. في الربيع والخريف غالباً ما توجد مهرجانات موسيقية.\nميشيل هو رمز هامبورغ. البرج يبلغ ارتفاعه 132 متراً. هذا كبير جداً!",
+    words: ["der Frühling", "der Sommer", "der Herbst", "der Winter", "das Konzert", "das Festival", "der Turm"],
+    newWords: [
+      // --- الفصول والشهور (Jahreszeiten und Monate) ---
+      w("der Frühling", "الربيع", "فصول"),
+      w("der Sommer", "الصيف", "فصول"),
+      w("der Herbst", "الخريف", "فصول"),
+      w("der Winter", "الشتاء", "فصول"),
+      w("der Monat", "الشهر", "وقت"),
+      w("der Januar", "يناير", "شهور"),
+      w("der Februar", "فبراير", "شهور"),
+      w("der März", "مارس", "شهور"),
+      w("der April", "أبريل", "شهور"),
+      w("der Mai", "مايو", "شهور"),
+      w("der Juni", "يونيو", "شهور"),
+      w("der Juli", "يوليو", "شهور"),
+      w("der August", "أغسطس", "شهور"),
+      w("der September", "سبتمبر", "شهور"),
+      w("der Oktober", "أكتوبر", "شهور"),
+      w("der November", "نوفمبر", "شهور"),
+      w("der Dezember", "ديسمبر", "شهور"),
+      
+      // --- فعاليات (Events) ---
+      w("das Konzert", "الحفل الموسيقي", "فنون"),
+      w("das Festival", "المهرجان", "فنون"),
+      w("das Orchester", "الأوركسترا", "فنون"),
+      w("der Turm", "البرج", "مدينة"),
+      w("hoch", "مرتفع / عالي", "صفات"),
+      w("groß", "كبير", "صفات"),
+      w("alt", "قديم", "صفات"),
+      w("neu", "جديد", "صفات"),
+      
+      // --- أفعال ---
+      v("besuchen", "يزور", ["besuche","besuchst","besucht","besuchen","besucht","besuchen"], "besuchte", "hat besucht", "سفر"),
+      v("stattfinden", "يُقام / يحدث", ["finde statt","findest statt","findet statt","finden statt","findet statt","finden statt"], "fand statt", "hat stattgefunden", "فنون", "trennbar"),
+      v("schwimmen", "يسبح", ["schwimme","schwimmst","schwimmt","schwimmen","schwimmt","schwimmen"], "schwamm", "ist geschwommen", "رياضة", "unregelmäßig")
+    ],
+    grammar: {
+      title: "Bestimmter vs. Unbestimmter Artikel & Adjektiv mit sein",
+      titleAr: "أدوات التعريف والنكرة + الصفة مع فعل sein",
+      explanation: `
+        <h4>💡 1. أدوات النكرة (unbestimmter Artikel) وأدوات التعريف (bestimmter Artikel):</h4>
+        <p>نستخدم أداة النكرة (ein/eine) عندما نذكر شيئاً <b>لأول مرة</b> أو غير معروف. ونستخدم أداة التعريف (der/die/das) عندما يكون الشيء <b>معروفاً</b> أو نذكره للمرة الثانية.</p>
+        <table>
+          <tr><th>الجنس</th><th>أداة النكرة (جديد)</th><th>أداة التعريف (معروف)</th></tr>
+          <tr><td>مذكر</td><td>Das ist <b>ein</b> Hafen.</td><td>Das ist <b>der</b> Hafen von Hamburg.</td></tr>
+          <tr><td>محايد</td><td>Das ist <b>ein</b> Hotel.</td><td>Das ist <b>das</b> Hotel „Michel“.</td></tr>
+          <tr><td>مؤنث</td><td>Das ist <b>eine</b> Straße.</td><td>Das ist <b>die</b> Straße „Müllerstraße“.</td></tr>
+        </table>
+
+        <h4>💡 2. الصفة مع فعل sein (Adjektiv mit sein):</h4>
+        <p>عندما نصف شيئاً باستخدام فعل الكينونة (sein)، فإن الصفة تأتي في <b>نهاية الجملة</b> ولا تأخذ أي نهايات إضافية.</p>
+        <ul>
+          <li>Der Turm <b>ist</b> 132 Meter <b>hoch</b>. (البرج يبلغ ارتفاعه 132 متراً).</li>
+          <li>Der Hafen <b>ist groß</b>. (الميناء كبير).</li>
+          <li>Das Hotel <b>ist neu</b>. (الفندق جديد).</li>
+        </ul>
+        <div class="rule-hint">💡 <b>قاعدة:</b> الصفة بعد <code>sein</code> تبقى دائماً في شكلها الأصلي (بدون إضافات) ولا تتأثر بجنس الاسم.</div>
+      `
+    },
+    exercises: [
+      mc("Das ist ___ Kirche. Die Kirche ist alt.", ["ein", "eine", "der"], 1, "كلمة Kirche مؤنث (die)، لذا نستخدم أداة النكرة eine."),
+      mc("Das ist ___ Bahnhof. Der Bahnhof heißt Hamburg-Altona.", ["ein", "eine", "das"], 0, "كلمة Bahnhof مذكر (der)، لذا نستخدم أداة النكرة ein."),
+      mc("Der Turm ___ 112 Meter hoch.", ["hat", "ist", "sind"], 1, "لوصف الارتفاع نستخدم فعل sein مع الصفة hoch."),
+      mc("Der Hafen ist sehr ___.", ["grossen", "groß", "große"], 1, "الصفة بعد فعل sein تبقى بدون نهايات (groß)."),
+      mc("Wann ist es warm? - Im ___.", ["Winter", "Sommer", "Herbst"], 1, "الجو يكون دافئاً في الصيف (Sommer).")
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
