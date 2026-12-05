@@ -17,8 +17,9 @@ const TRANSLATIONS = {
     filter_dativ: "📌 Dativ", filter_sein: "✈️ sein",
     search_placeholder: "🔍 ابحث بالعربي أو الألماني...",
     
-          header_title: '<img src="images/logo.png" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%;">',
+    header_title: '<img src="images/logo.png" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%;">',
     header_subtitle: "",
+    
     check: "✔️ تحقق", next: "التالي ➡️", prev: "← السابق", skip: "⏭️ تخطي",
     show_answer: "👁️ إظهار الإجابة", listen: "🔊 استمع", restart: "🔄 إعادة من البداية",
     back_to_list: "← العودة للقائمة",
@@ -47,8 +48,9 @@ const TRANSLATIONS = {
     filter_dativ: "📌 Dativ", filter_sein: "✈️ sein",
     search_placeholder: "🔍 Suche auf Arabisch oder Deutsch...",
     
-          header_title: '<img src="images/logo.png" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%;">',
+    header_title: '<img src="images/logo.png" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%;">',
     header_subtitle: "",
+    
     check: "✔️ Prüfen", next: "Weiter ➡️", prev: "← Zurück", skip: "⏭️ Überspringen",
     show_answer: "👁️ Antwort zeigen", listen: "🔊 Anhören", restart: "🔄 Von vorne",
     back_to_list: "← Zurück zur Liste",
@@ -120,10 +122,11 @@ function applyLanguage() {
   document.documentElement.dir = currentLanguage === 'ar' ? 'rtl' : 'ltr';
 
   // العنوان والوصف
-  123  const headerTitle = document.querySelector('header h1');
-124  const headerSubtitle = document.querySelector('header p');
-125  if (headerTitle) headerTitle.innerHTML = t('header_title');  // غيرنا textContent إلى innerHTML
-126  if (headerSubtitle) headerSubtitle.innerHTML = t('header_subtitle'); // غيرنا textContent إلى innerHTML
+  const headerTitle = document.querySelector('header h1');
+  const headerSubtitle = document.querySelector('header p');
+  if (headerTitle) headerTitle.innerHTML = t('header_title');  // غيرنا textContent إلى innerHTML
+  if (headerSubtitle) headerSubtitle.innerHTML = t('header_subtitle'); // غيرنا textContent إلى innerHTML
+
   // زر تبديل اللغة
   const langBtn = document.getElementById('langSwitchBtn');
   if (langBtn) langBtn.textContent = t('switch_lang');
