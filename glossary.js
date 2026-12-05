@@ -1,4 +1,3 @@
-console.log("✅ ملف glossary.js يعمل بنجاح!");
 // ==========================================
 // [1] بيانات الكلمات
 // ==========================================
@@ -773,7 +772,7 @@ const GLOSSARY_DATA = [
 ];
 
 // ==========================================
-// [2] محرك البحث والعرض (لا تعدل هذا الجزء)
+// [2] محرك البحث والعرض والنوافذ
 // ==========================================
 document.addEventListener("DOMContentLoaded", () => {
     const container = document.getElementById("glossary-container");
@@ -784,7 +783,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let currentFilter = "all";
     let currentSearch = "";
 
-        function renderGlossary() {
+    function renderGlossary() {
         if(!container) return;
         container.innerHTML = "";
         let count = 0;
@@ -854,9 +853,9 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
         if (count === 0) {
-            noResults.style.display = "block";
+            if(noResults) noResults.style.display = "block";
         } else {
-            noResults.style.display = "none";
+            if(noResults) noResults.style.display = "none";
         }
     }
 
@@ -876,12 +875,12 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-      // العرض الأولي
+    // العرض الأولي
     renderGlossary(); 
 }); // <--- إغلاق حدث DOMContentLoaded
 
 // ==========================================
-// الدوال العامة (توضع هنا، خارج أي قوس آخر)
+// [3] الدوال العامة للنطق والنافذة المنبثقة
 // ==========================================
 
 // دالة النطق الصوتي
@@ -941,7 +940,3 @@ window.addEventListener('click', function(event) {
         closeWordModal();
     }
 });
-
-// دالة إظهار النافذة المنبثقة
-function showWordDetails(item) {
-    // ... (باقي الكود) ...
