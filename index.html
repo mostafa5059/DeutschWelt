@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DeutschWelt</title>
+      <!-- ميزة التطبيق PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1e3a8a">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/main.css">
   <link rel="stylesheet" href="css/cards.css">
@@ -1178,5 +1181,15 @@ document.addEventListener("DOMContentLoaded", function() {
     });
   });
 </script>
+      <!-- تفعيل التطبيق -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('sw.js')
+            .then(reg => console.log('✅ التطبيق جاهز للتثبيت'))
+            .catch(err => console.log('❌ حدث خطأ', err));
+        });
+      }
+    </script>
 </body>
 </html>
