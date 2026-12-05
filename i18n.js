@@ -17,7 +17,7 @@ const TRANSLATIONS = {
     filter_dativ: "📌 Dativ", filter_sein: "✈️ sein",
     search_placeholder: "🔍 ابحث بالعربي أو الألماني...",
     
-    header_title: '<img src="images/logo.png" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%;">',
+   header_title: '<img src="https://i.postimg.cc/ydZLD0k3/Whats-App-Image-2026-12-05-at-10-45-43-PM.jpg" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%;">',
     header_subtitle: "",
     
     check: "✔️ تحقق", next: "التالي ➡️", prev: "← السابق", skip: "⏭️ تخطي",
@@ -48,7 +48,7 @@ const TRANSLATIONS = {
     filter_dativ: "📌 Dativ", filter_sein: "✈️ sein",
     search_placeholder: "🔍 Suche auf Arabisch oder Deutsch...",
     
-    header_title: '<img src="images/logo.png" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%;">',
+   header_title: '<img src="https://i.postimg.cc/ydZLD0k3/Whats-App-Image-2026-12-05-at-10-45-43-PM.jpg" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%;">',
     header_subtitle: "",
     
     check: "✔️ Prüfen", next: "Weiter ➡️", prev: "← Zurück", skip: "⏭️ Überspringen",
