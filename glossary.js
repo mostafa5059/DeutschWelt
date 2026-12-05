@@ -784,35 +784,36 @@ document.addEventListener("DOMContentLoaded", () => {
     let currentFilter = "all";
     let currentSearch = "";
 
-    function renderGlossary() {
+        function renderGlossary() {
         if(!container) return;
         container.innerHTML = "";
         let count = 0;
 
         GLOSSARY_DATA.forEach(item => {
-            // 1. فلترة حسب النوع
             if (currentFilter !== "all") {
                 if (currentFilter === "Andere" && ["Nomen", "Verb", "Adjektiv"].includes(item.type)) return;
                 if (currentFilter !== "Andere" && item.type !== currentFilter) return;
             }
 
-            // 2. فلترة حسب البحث
             const searchLower = currentSearch.toLowerCase();
             const wordMatch = item.word.toLowerCase().includes(searchLower);
             const translationMatch = item.translation.includes(searchLower);
             
             if (currentSearch && !wordMatch && !translationMatch) return;
 
-            // 3. إنشاء بطاقة الكلمة
             const card = document.createElement("div");
             card.className = "glossary-card";
 
+            // 1. إضافة زر الصوت بجانب الكلمة
             let headerHTML = `<div class="card-header"><div class="german-word">`;
-            
             if (item.type === "Nomen" && item.article) {
                 headerHTML += `<span class="article ${item.article}">${item.article}</span> `;
             }
-            headerHTML += `${item.word}</div>`;
+            headerHTML += `${item.word} `;
+            
+            // زر الصوت
+            headerHTML += `<button class="audio-btn" onclick="event.stopPropagation(); speakWord('${item.article ? item.article + ' ' : ''}${item.word}')">🔊</button>`;
+            headerHTML += `</div>`;
 
             let icon = "📝";
             if (item.type === "Verb") icon = "🏃";
@@ -845,6 +846,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="lesson-badge">الدرس: ${item.lesson || '-'}</div>
             `;
 
+            // 2. إضافة حدث الضغط على البطاقة لفتح النافذة
+            card.onclick = () => showWordDetails(item);
+
             container.appendChild(card);
             count++;
         });
@@ -875,3 +879,28 @@ document.addEventListener("DOMContentLoaded", () => {
     // العرض الأولي
     renderGlossary(); 
 });
+    // العرض الأولي (السطر 880)
+    renderGlossary(); 
+
+}); // <--- هذا هو السطر 881 (نهاية حدث DOMContentLoaded)
+
+// ==========================================
+// الدوال الجديدة (توضع هنا، بعد السطر 881)
+// ==========================================
+
+// دالة النطق الصوتي
+function speakWord(text) {
+    if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = 'de-DE';
+        u.rate = 0.9;
+        window.speechSynthesis.speak(u);
+    } else {
+        alert('متصفحك لا يدعم النطق الصوتي.');
+    }
+}
+
+// دالة إظهار النافذة المنبثقة
+function showWordDetails(item) {
+    // ... (باقي الكود) ...
