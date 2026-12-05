@@ -1294,6 +1294,72 @@ const LESSONS = [
       mc("Der Stau ___ 2 Stunden.", ["dauert", "ist", "hat"], 0, "للتعبير عن مدة استمرار شيء نستخدم الفعل dauern.")
     ]
   },
+     /* ============ Lektion 7: Arbeitsalltag (Teil A) ============ */
+  {
+    id: "A1.2-07A", level: "A1.2", title: "Lektion 7: Arbeitsalltag (Teil A)", titleAr: "الدرس السابع: روتين العمل (الجزء أ)", topic: "Arbeit", emoji: "💼",
+    description: "في هذا الجزء نتعلم مفردات بيئة العمل، وكيفية ربط الجمل باستخدام (und, oder, aber).",
+    text: "Laura macht ein Praktikum in Köln. Die Firma ist klein, aber sie hat viele Kunden. Am Vormittag hat sie oft Besprechungen. Die Kollegen sind nett und lustig. Laura telefoniert gern mit Kunden, aber sie arbeitet nicht gern am Computer.",
+    textAr: "لورا تقوم بتدريب عملي في كولونيا. الشركة صغيرة، لكن لديها عملاء كثيرون. في فترة الصباح غالباً ما يكون لديها اجتماعات. الزملاء لطفاء ومرحون. لورا تحب التحدث مع العملاء عبر الهاتف، لكنها لا تحب العمل على الكمبيوتر.",
+    words: [
+      w("der Alltag", "روتين الحياة اليومية", "Arbeit"),
+      w("die Besprechung", "الاجتماع", "Arbeit"),
+      w("der Kollege", "الزميل", "Arbeit"),
+      w("die Kollegin", "الزميلة", "Arbeit"),
+      w("der Kunde", "العميل", "Arbeit"),
+      w("die Kundin", "العميلة", "Arbeit"),
+      w("der Chef", "المدير", "Arbeit"),
+      w("die Chefin", "المديرة", "Arbeit"),
+      w("das Praktikum", "التدريب العملي", "Arbeit"),
+      v("arbeiten", "يعمل", ["ich arbeite", "du arbeitest", "er/sie/es arbeitet", "wir arbeiten", "ihr arbeitet", "sie/Sie arbeiten"], "arbeitete", "hat gearbeitet", "Arbeit", "regelmäßig"),
+      v("telefonieren", "يتحدث في الهاتف", ["ich telefoniere", "du telefonierst", "er/sie/es telefoniert", "wir telefonieren", "ihr telefoniert", "sie/Sie telefonieren"], "telefonierte", "hat telefoniert", "Arbeit", "regelmäßig"),
+      v("besuchen", "يزور", ["ich besuche", "du besuchst", "er/sie/es besucht", "wir besuchen", "ihr besucht", "sie/Sie besuchen"], "besuchte", "hat besucht", "Alltag", "regelmäßig"),
+      v("treffen", "يقابل", ["ich treffe", "du triffst", "er/sie/es trifft", "wir treffen", "ihr trefft", "sie/Sie treffen"], "traf", "hat getroffen", "Alltag", "unregelmäßig")
+    ],
+    grammar: {
+      title: "Sätze verbinden: und, oder, aber",
+      titleAr: "ربط الجمل: und (و) / oder (أو) / aber (لكن)",
+      explanation: "تُستخدم هذه الأدوات لربط جملتين. \n- **und (و):** لإضافة معلومة. (Ich bin in Köln und mache ein Praktikum).\n- **oder (أو):** لإعطاء خيار. (Ich telefoniere oder ich arbeite am Computer).\n- **aber (لكن):** للتضاد. (Die Firma ist klein, aber sie hat viele Kunden).\n💡 الفعل يبقى في المركز الثاني بعد أداة الربط."
+    },
+    exercises: [
+      mc("Ich trinke Kaffee, ___ ich esse keinen Kuchen.", ["und", "aber", "oder"], 1, "يوجد تضاد هنا (أشرب القهوة لكن لا آكل الكيك)، لذلك نستخدم 'aber'."),
+      mc("Was machst du am Wochenende? Ins Kino ___ ins Restaurant?", ["aber", "und", "oder"], 2, "هنا نعطي خيارين، لذلك نستخدم 'oder'."),
+      mc("Laura arbeitet viel ___ sie lernt auch Deutsch.", ["oder", "und", "aber"], 1, "نضيف معلومة جديدة، لذلك نستخدم 'und'.")
+    ]
+  },
+
+  /* ============ Lektion 7: Arbeitsalltag (Teil B) ============ */
+  {
+    id: "A1.2-07B", level: "A1.2", title: "Lektion 7: Arbeitsalltag (Teil B)", titleAr: "الدرس السابع: روتين العمل (الجزء ب)", topic: "Büro", emoji: "💻",
+    description: "في هذا الجزء نتعلم حروف الجر المكانية مع حالة الجر (Dativ)، ومفردات الكمبيوتر والمواعيد.",
+    text: "Tom muss heute zur Bank gehen. Er hat einen Termin um 14 Uhr. Danach geht er zur Post. Am Nachmittag muss er die Datei am Computer öffnen, speichern und drucken. Der Drucker ist kaputt, das ist ein Problem!",
+    textAr: "توم يجب أن يذهب اليوم إلى البنك. لديه موعد في الساعة 2 ظهراً. بعد ذلك يذهب إلى مكتب البريد. بعد الظهر يجب أن يفتح الملف على الكمبيوتر، يحفظه ويطبعه. الطابعة معطلة، هذه مشكلة!",
+    words: [
+      w("der Brief", "الرسالة (الخطاب)", "Kommunikation"),
+      w("die E-Mail", "البريد الإلكتروني", "Kommunikation"),
+      w("die Bank", "البنك", "Ort"),
+      w("die Post", "مكتب البريد", "Ort"),
+      w("der Drucker", "الطابعة", "Büro"),
+      w("der Computer", "الحاسوب", "Büro"),
+      w("das Passwort", "كلمة المرور", "Büro"),
+      w("die Datei", "الملف (رقمياً)", "Büro"),
+      v("schreiben", "يكتب", ["ich schreibe", "du schreibst", "er/sie/es schreibt", "wir schreiben", "ihr schreibt", "sie/Sie schreiben"], "schrieb", "hat geschrieben", "Kommunikation", "unregelmäßig"),
+      v("öffnen", "يفتح", ["ich öffne", "du öffnest", "er/sie/es öffnet", "wir öffnen", "ihr öffnet", "sie/Sie öffnen"], "öffnete", "hat geöffnet", "Büro", "regelmäßig"),
+      v("speichern", "يحفظ", ["ich speichere", "du speicherst", "er/sie/es speichert", "wir speichern", "ihr speichert", "sie/Sie speichern"], "speicherte", "hat gespeichert", "Büro", "regelmäßig"),
+      v("drucken", "يطبع", ["ich drucke", "du druckst", "er/sie/es druckt", "wir drucken", "ihr druckt", "sie/Sie drucken"], "druckte", "hat gedruckt", "Büro", "regelmäßig"),
+      v("abholen", "يجلب / يستقبل", ["ich hole ab", "du holst ab", "er/sie/es holt ab", "wir holen ab", "ihr holt ab", "sie/Sie holen ab"], "holte ab", "hat abgeholt", "Alltag", "trennbar")
+    ],
+    grammar: {
+      title: "Ortsangaben: Präpositionen mit Dativ",
+      titleAr: "تحديد المكان: حروف الجر مع حالة الجر (Dativ)",
+      explanation: "1️⃣ **إلى أين؟ (Wohin?) - حركة:** نستخدم **zu** (إلى شخص/مكان). (zum Chef / zur Bank).\n2️⃣ **أين؟ (Wo?) - سكون:** نستخدم **bei** (عند شخص) أو **in** (داخل مكان). (beim Chef / in der Bank).\n3️⃣ **من أين؟ (Woher?) - مصدر:** نستخدم **von** (من شخص) أو **aus** (من مكان). (vom Chef / aus dem Haus).\n\n💡 اختصارات: zu+dem=zum | zu+der=zur | bei+dem=beim | von+dem=vom | in+dem=im."
+    },
+    exercises: [
+      mc("Ich gehe jetzt ___ Bank.", ["zum", "zur", "beim"], 1, "حركة (إلى أين) و Bank مؤنث (die)، لذلك zu + der = zur."),
+      mc("Er ist ___ Chef im Büro.", ["zum", "zur", "beim"], 2, "سكون (أين) و Chef مذكر (der)، لذلك bei + dem = beim."),
+      mc("Kommst du ___ Arzt?", ["vom", "aus", "zum"], 0, "مصدر (من أين) و Arzt مذكر (der)، لذلك von + dem = vom."),
+      mc("Ich muss die Datei ___ und dann speichern.", ["öffnen", "öffne", "geöffnet"], 0, "مع الأفعال المساعدة (müssen)، يذهب الفعل الأساسي إلى نهاية الجملة بصيغة المصدر (Infinitiv).")
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
