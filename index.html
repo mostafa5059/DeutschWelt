@@ -53,8 +53,9 @@
 
   <div class="app-layout">
     <aside class="sidebar" id="sidebar">
-      <div class="sidebar-group">
-        <div class="sidebar-group-title">📚 تعلّم</div>
+            <div class="sidebar-group">
+        <div class="sidebar-group-title">🏠 القائمة</div>
+        <button class="sidebar-item active" data-tab="home"><span class="emoji">🏠</span> الرئيسية</button>
         <button class="sidebar-item" data-tab="lessons"><span class="emoji">🎓</span> الدروس</button>
             <a href="glossary.html" class="sidebar-item" style="text-decoration: none; display: flex; align-items: center; width: 100%; box-sizing: border-box;">
         <span class="emoji">📖</span> القاموس الشامل
@@ -94,25 +95,6 @@
     </aside>
 
     <main class="content-area">
-      <div class="tabs" id="mainTabs">
-        <button class="tab active" data-tab="verbs">🔤 الأفعال</button>
-        <button class="tab" data-tab="nouns">📦 الأسماء</button>
-        <button class="tab" data-tab="adjectives">🎨 الصفات</button>
-        <button class="tab" data-tab="favorites">❤️ المفضلة</button>
-        <button class="tab" data-tab="basics">📚 الأساسيات</button>
-        <button class="tab" data-tab="flashcards">🧠 الاختبار</button>
-        <button class="tab" data-tab="speaking">🗣️ التحدث</button>
-        <button class="tab" data-tab="exercises">📝 التمارين</button>
-        <button class="tab" data-tab="writing">✍️ تدريب الكتابة</button>
-        <button class="tab" data-tab="listening">🎧 تدريب الاستماع</button>
-        <button class="tab" data-tab="dialogues">💬 المحادثات</button>
-        <button class="tab" data-tab="progress">📊 لوحة التقدم</button>
-        <button class="tab" data-tab="review">🎯 المراجعة اليومية</button>
-        <button class="tab" data-tab="lessons">🎓 الدروس</button>
-        <button class="tab" data-tab="rules">📖 القواعد</button>
-        <button class="tab" data-tab="reading">📖 القراءة</button>
-        <button class="tab" data-tab="resources">📚 المصادر</button>
-      </div>
 
       <div class="controls" id="searchWrap">
         <input type="text" id="search" placeholder="🔍 ابحث بالعربي أو الألماني...">
@@ -131,7 +113,39 @@
       <div class="filter-btns" id="topicFilters" style="display:none;background:#f0fdf4;padding:12px;border-radius:12px;border:1px solid #bbf7d0;">
         <span style="font-size:13px;color:#065f46;font-weight:700;align-self:center;margin-left:8px;">📂 الموضوع:</span>
       </div>
+      <!-- صفحة الرئيسية (لوحة التحكم) -->
+      <div id="tab-home">
+        <div style="text-align: center; padding: 40px 20px; background: linear-gradient(135deg, #4f46e5, #1e3a8a); border-radius: 20px; color: white; margin-bottom: 30px; box-shadow: 0 10px 25px rgba(79, 70, 229, 0.3);">
+          <h2 style="font-size: 32px; margin-bottom: 10px; color: white;">مرحباً بك في DeutschWelt! 👋</h2>
+          <p style="font-size: 18px; opacity: 0.9;">منصتك الشاملة لتعلم الألمانية بسهولة واحترافية.</p>
+        </div>
 
+        <h3 style="color: var(--primary-dark); margin-bottom: 20px; font-size: 22px;">🚀 ابدأ رحلتك الآن</h3>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+          <!-- بطاقة الدروس -->
+          <div class="card" style="padding: 30px; text-align: center; cursor: pointer; border-top: 5px solid #3b82f6; transition: transform 0.3s;" onclick="switchTab('lessons')" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+            <div style="font-size: 50px; margin-bottom: 15px;">🎓</div>
+            <h3 style="font-size: 20px; color: #1e3a8a; margin-bottom: 10px;">الدروس التفاعلية</h3>
+            <p style="color: #64748b; font-size: 14px;">تعلم القواعد والمفردات خطوة بخطوة من A1 إلى A2.</p>
+          </div>
+
+          <!-- بطاقة القاموس -->
+          <div class="card" style="padding: 30px; text-align: center; cursor: pointer; border-top: 5px solid #10b981; transition: transform 0.3s;" onclick="window.location.href='glossary.html'" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+            <div style="font-size: 50px; margin-bottom: 15px;">📖</div>
+            <h3 style="font-size: 20px; color: #1e3a8a; margin-bottom: 10px;">القاموس الشامل</h3>
+            <p style="color: #64748b; font-size: 14px;">أكثر من 400 كلمة مع النطق والتصريف والجمع.</p>
+          </div>
+
+          <!-- بطاقة التمارين -->
+          <div class="card" style="padding: 30px; text-align: center; cursor: pointer; border-top: 5px solid #f59e0b; transition: transform 0.3s;" onclick="switchTab('exercises')" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+            <div style="font-size: 50px; margin-bottom: 15px;">📝</div>
+            <h3 style="font-size: 20px; color: #1e3a8a; margin-bottom: 10px;">التمارين والاختبارات</h3>
+            <p style="color: #64748b; font-size: 14px;">اختبر مستواك وتأكد من فهمك للدروس.</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية صفحة الرئيسية -->
       <div id="tab-verbs"><div class="list-grid" id="verbList"></div></div>
       <div id="tab-nouns" class="hidden"><div class="list-grid" id="nounList"></div></div>
       <div id="tab-adjectives" class="hidden"><div class="list-grid" id="adjList"></div></div>
@@ -247,7 +261,7 @@
 /* ==================== الحالة ==================== */
 let contentLanguage = localStorage.getItem('content_language') || 'de';
 let translationVisible = localStorage.getItem('translation_visible') !== 'false';
-let currentTab = "verbs", currentFilter = "all", currentSearch = "", currentTopic = "all";
+let currentTab = "home", currentFilter = "all", currentSearch = "", currentTopic = "all";
 
 const pronouns = ["ich","du","er/sie/es","wir","ihr","sie/Sie"];
 const typeLabels = {regular:{text:"منتظم",cls:"regular"},unregelmäßig:{text:"⚡ غير منتظم",cls:"unregelmäßig"},trennbar:{text:"🔹 منفصل",cls:"trennbar"},reflexiv:{text:"🔄 انعكاسي",cls:"reflexiv"}};
@@ -1010,7 +1024,7 @@ document.addEventListener('click', (e) => {
   const tBtn = document.getElementById('translationToggleBtn');
   if (tBtn) tBtn.textContent = translationVisible ? 'إخفاء الترجمة 👁️‍🗨️' : 'إظهار الترجمة 👁️';
   applyDarkMode();
-  renderVerbs();
+   switchTab('home');
   try { if (typeof applyLanguage === 'function') applyLanguage(); } catch(e) {}
    applyTranslationVisibility();
 })();
