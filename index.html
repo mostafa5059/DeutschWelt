@@ -842,6 +842,73 @@ body.dark-mode .lesson-word:hover { background: #312e81; }
   .grammar-content table {
     direction: ltr !important;
   }
+  /* ============================================================
+   ✅ إصلاحات RTL وبيدي (Bidi) للنص المختلط عربي/ألماني
+   ============================================================ */
+
+/* 1) إصلاح الكود داخل بطاقات القواعد */
+.rule-content code {
+  direction: ltr !important;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+/* 2) عزل النص الألماني عن العربي في البطاقات والصناديق */
+.card .de,
+.example-box,
+.rule-hint,
+.conj-item span:not(.pron),
+.info-item,
+.pron-sound-name,
+.pron-example-word strong,
+.pron-twister-de,
+.pron-minimal-word strong {
+  unicode-bidi: isolate;
+}
+
+/* 3) اكتشاف تلقائي لاتجاه أسئلة التمارين (ألماني أو عربي) */
+.pron-exercise-question,
+.exercise-question,
+#exerciseQuestion {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+/* 4) القائمة المنسدلة للغة: محصّنة ضد الخروج عن الشاشة */
+.lang-dropdown-menu {
+  left: auto;
+  inset-inline-end: 0;
+  max-width: calc(100vw - 24px);
+}
+
+/* 5) استخدام الخاصية المنطقية لزر اللغة */
+.lang-buttons {
+  left: auto;
+  inset-inline-start: 20px;
+}
+@media (max-width: 768px) {
+  .lang-buttons {
+    inset-inline-start: 15px;
+    inset-inline-end: 15px;
+  }
+}
+
+/* 6) تحسين إضافي: كل نص ألماني صريح داخل سياق عربي */
+[dir="rtl"] .de,
+[dir="rtl"] [lang="de"],
+[dir="rtl"] .german {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* 7) الأيقونات التي قد تنقلب: تثبيت الأسهم */
+.sidebar-item .emoji,
+.grammar-arrow,
+.lang-btn .caret {
+  unicode-bidi: isolate;
+  direction: ltr;
+  display: inline-block;
+}
 </style>
 </head>
 <body>
