@@ -823,9 +823,48 @@ document.addEventListener("DOMContentLoaded", () => {
             card.innerHTML += `<div class="arabic-translation">${item.translation}</div>`;
 
             // --- التفاصيل المخفية (تظهر عند الضغط) ---
+                       // --- التفاصيل المخفية (تظهر عند الضغط) ---
             let detailsHTML = `<div class="expanded-details">`;
             let hasDetails = false;
 
+            if (item.plural) {
+                detailsHTML += `<span><span class="label">الجمع:</span> ${item.plural}</span>`;
+                hasDetails = true;
+            }
+            
+            // 💡 هنا التعديل الخاص بجدول التصريف
+            if (item.conj) {
+                if (Array.isArray(item.conj)) {
+                    // إذا كانت البيانات مصفوفة (النظام الجديد)
+                    const pronouns = ["ich", "du", "er/sie/es", "wir", "ihr", "sie/Sie"];
+                    detailsHTML += `<div class="conj-title">تصريف الفعل في المضارع:</div>`;
+                    detailsHTML += `<div class="conj-grid">`;
+                    item.conj.forEach((form, index) => {
+                        detailsHTML += `
+                            <div class="conj-row">
+                                <span class="pron">${pronouns[index]}</span>
+                            </div>
+                            <div class="conj-row">
+                                <span class="form">${form}</span>
+                            </div>
+                        `;
+                    });
+                    detailsHTML += `</div>`;
+                } else {
+                    // إذا كانت البيانات نص عادي (مثل الكلمات القديمة)
+                    detailsHTML += `<span><span class="label">التصريف (هو/هي):</span> ${item.conj}</span>`;
+                }
+                hasDetails = true;
+            }
+
+            if (item.past) {
+                detailsHTML += `<span><span class="label">الماضي:</span> ${item.past}</span>`;
+                hasDetails = true;
+            }
+            detailsHTML += `<div class="lesson-badge">الدرس: ${item.lesson || '-'}</div>`;
+            detailsHTML += `</div>`;
+            
+            if (hasDetails) card.innerHTML += detailsHTML;
             if (item.plural) {
                 detailsHTML += `<span><span class="label">الجمع:</span> ${item.plural}</span>`;
                 hasDetails = true;
