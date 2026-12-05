@@ -262,3 +262,38 @@ window.addEventListener('click', function(event) {
     font-weight: bold;
     color: #2c3e50;
 }
+/* --- تصميم جدول التصريفات --- */
+.conj-title {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #3498db;
+    margin-bottom: 8px;
+    margin-top: 10px;
+}
+
+.conj-grid {
+    display: grid;
+    grid-template-columns: auto 1fr; /* عمود للضمير وعمود للفعل */
+    gap: 6px 12px;
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 10px;
+}
+
+.conj-row .pron {
+    font-weight: bold;
+    color: #64748b; /* لون رمادي للضمير */
+    font-size: 0.9rem;
+    display: block;
+}
+
+.conj-row .form {
+    font-weight: bold;
+    color: #0f172a; /* لون داكن للفعل */
+    font-size: 0.95rem;
+    display: block;
+    direction: ltr;
+    text-align: left;
+}
