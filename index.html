@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DeutschWelt</title>
-      <link rel="icon" type="image/png" href="images/logo.png">
-      <!-- ميزة التطبيق PWA -->
-    <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#1e3a8a">
+<link rel="icon" type="image/png" href="images/logo.png">
+<!-- ميزة التطبيق PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1e3a8a">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/main.css">
   <link rel="stylesheet" href="css/cards.css">
@@ -41,10 +41,11 @@
     <button id="darkModeBtn" class="lang-btn" onclick="toggleDarkMode()" title="الوضع الليلي">🌙</button>
     <button id="translationToggleBtn" class="lang-btn" onclick="toggleTranslation()">إخفاء الترجمة 👁️‍🗨️</button>
   </div>
-   43    <h1 style="margin-bottom: 10px;">
-44      <img src="images/logo.png" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%;">
-45    </h1>
-46    <p></p>
+  
+  <h1 style="margin-bottom: 10px;">
+    <img src="images/logo.png" alt="DeutschWelt Logo" style="max-height: 120px; width: auto; max-width: 100%;">
+  </h1>
+  <p></p>
 </header>
 
 <div class="container">
@@ -52,7 +53,6 @@
   <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
 
   <div class="app-layout">
-    <!-- ✅ هنا يوجد السطر الذي كنت تبحث عنه -->
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-group">
         <div class="sidebar-group-title">📚 تعلّم</div>
@@ -113,7 +113,6 @@
         <button class="tab" data-tab="rules">📖 القواعد</button>
         <button class="tab" data-tab="reading">📖 القراءة</button>
         <button class="tab" data-tab="resources">📚 المصادر</button>
-  
       </div>
 
       <div class="controls" id="searchWrap">
@@ -1184,15 +1183,15 @@ document.addEventListener("DOMContentLoaded", function() {
     });
   });
 </script>
-      <!-- تفعيل التطبيق -->
-    <script>
-      if ('serviceWorker' in navigator) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('sw.js')
-            .then(reg => console.log('✅ التطبيق جاهز للتثبيت'))
-            .catch(err => console.log('❌ حدث خطأ', err));
-        });
-      }
-    </script>
+<!-- تفعيل التطبيق -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js')
+        .then(reg => console.log('✅ التطبيق جاهز للتثبيت'))
+        .catch(err => console.log('❌ حدث خطأ', err));
+    });
+  }
+</script>
 </body>
 </html>
