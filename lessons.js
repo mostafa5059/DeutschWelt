@@ -1065,6 +1065,171 @@ const LESSONS = [
       mc("Es tut mir ___, ich bin zu spät.", ["gut", "leid", "schlecht"], 1, "تعبير الاعتذار هو Es tut mir leid (يؤسفني ذلك).")
     ]
   },
+     /* ============ Netzwerk Lektion 6 - Teil A ============ */
+  {
+    id: "NW1-L6-A",
+    level: "A1.1",
+    title: "Lektion 6 (Teil A): Einladungen und Feste",
+    titleAr: "الدرس السادس (الجزء أ): الدعوات والتواريخ (الأفعال المنفصلة)",
+    topic: "مناسبات وحياة",
+    emoji: "🎉",
+    description: "في هذا الجزء نتعلم كيف ندعو الأصدقاء لحفلة، نكتب دعوة، نحدد التواريخ (أعياد الميلاد)، ونتعلم الأفعال المنفصلة (Trennbare Verben).",
+    image: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80",
+    text: "Marc und Anne planen eine Überraschung für Sofia. Sofia hat nächste Woche Geburtstag. Am 16.7. ist ein Donnerstag. Sie feiern am Samstag, also am 18.7. Sie machen eine Fahrradtour und ein Picknick. Marc und Anne laden alle Freunde ein. Sie holen Sofia am Bahnhof ab. Jeder bringt Getränke und Essen mit.",
+    textAr: "مارك وآن يخططان لمفاجأة لصوفيا. صوفيا عيد ميلادها الأسبوع القادم. يوم 16.7 هو يوم خميس. يحتفلون يوم السبت، أي في 18.7. سيقومون بجولة بالدراجة ونزهة (بيك نيك). مارك وآن يدعوان كل الأصدقاء. سيأخذان صوفيا من محطة القطار. الجميع يحضر مشروبات وطعاماً معهم.",
+    words: ["die Einladung", "der Geburtstag", "feiern", "einladen", "abholen", "mitbringen", "das Picknick"],
+    newWords: [
+      // --- 12 اسم (Feste und Einladungen) ---
+      w("die Einladung", "الدعوة", "مناسبات"),
+      w("der Geburtstag", "عيد الميلاد", "مناسبات"),
+      w("das Fest", "الاحتفال / الحفلة", "مناسبات"),
+      w("die Party", "الحفلة", "مناسبات"),
+      w("das Geschenk", "الهدية", "مناسبات"),
+      w("die Überraschung", "المفاجأة", "مناسبات"),
+      w("der Ausflug", "الرحلة القصيرة", "سفر"),
+      w("das Picknick", "نزهة الطعام في الخارج", "مناسبات"),
+      w("der Freund", "الصديق", "أشخاص"),
+      w("die Freundin", "الصديقة", "أشخاص"),
+      w("die Fahrradtour", "جولة بالدراجة", "رياضة"),
+      w("der Treffpunkt", "نقطة اللقاء", "مواعيد"),
+      
+      // --- 7 أفعال (Trennbare Verben) ---
+      v("feiern", "يحتفل", ["feiere","feierst","feiert","feiern","feiert","feiern"], "feierte", "hat gefeiert", "مناسبات"),
+      v("einladen", "يدعو", ["lade ein","lädst ein","lädt ein","laden ein","ladet ein","laden ein"], "lud ein", "hat eingeladen", "تواصل", "trennbar"),
+      v("abholen", "يأخذ / يستقبل شخصاً", ["hole ab","holst ab","holt ab","holen ab","holt ab","holen ab"], "holte ab", "hat abgeholt", "حركة", "trennbar"),
+      v("mitbringen", "يجلب معه", ["bringe mit","bringst mit","bringt mit","bringen mit","bringt mit","bringen mit"], "brachte mit", "hat mitgebracht", "تواصل", "trennbar"),
+      v("anrufen", "يتصل هاتفياً", ["rufe an","rufst an","ruft an","rufen an","ruft an","rufen an"], "rief an", "hat angerufen", "تواصل", "trennbar"),
+      v("mitkommen", "يأتي مع (شخص)", ["komme mit","kommst mit","kommt mit","kommen mit","kommt mit","kommen mit"], "kam mit", "ist mitgekommen", "حركة", "trennbar"),
+      v("einsammeln", "يجمع (المال)", ["sammle ein","sammelst ein","sammelt ein","sammeln ein","sammelt ein","sammeln ein"], "sammelte ein", "hat eingesammelt", "تواصل", "trennbar")
+    ],
+    grammar: {
+      title: "Trennbare Verben & Ordinalzahlen (Datum)",
+      titleAr: "الأفعال المنفصلة & الأرقام الترتيبية (التاريخ)",
+      explanation: `
+        <h4>💡 1. الأفعال المنفصلة (Trennbare Verben):</h4>
+        <p>بعض الأفعال الألمانية تبدأ بمقطع (Prefix) مثل (ein-, ab-, mit-, an-). في الجملة الخبرية، ينفصل هذا المقطع عن الفعل الأساسي ويذهب إلى <b>نهاية الجملة</b>.</p>
+        <div class="example-box">
+          <p><b>einladen</b> (يدعو):</p>
+          <p>Ich <b>lade</b> dich <b>ein</b>. (أنا أدعوك).</p>
+          <p><b>abholen</b> (يأخذ):</p>
+          <p>Ich <b>hole</b> dich <b>ab</b>. (سآخذك).</p>
+          <p><b>mitbringen</b> (يجلب):</p>
+          <p>Bringst du Kuchen <b>mit</b>? (هل ستجلب كعكة معك؟)</p>
+        </div>
+        <div class="rule-hint">💡 <b>ملاحظة:</b> في الأسئلة (Ja/Nein-Frage)، يأتي الفعل المُصرّف في البداية، والمقطع في النهاية: <code>Lädst du mich ein?</code></div>
+
+        <h4>💡 2. التواريخ والأرقام الترتيبية (Ordinalzahlen):</h4>
+        <p>للتحدث عن تاريخ محدد، نستخدم حرف الجر <code>am</code> + اليوم الترتيبي + <code>.</code> (نقطة).</p>
+        <ul>
+          <li>من 1 إلى 19: نضيف <b>-ten</b> للرقم.
+            <br> 1 = erste ➔ am <b>ersten</b> (في الأول)
+            <br> 3 = dritte ➔ am <b>dritten</b> (في الثالث)
+            <br> 16 = sechzehnte ➔ am <b>sechzehnten</b> (في السادس عشر)
+          </li>
+          <li>من 20 فما فوق: نضيف <b>-sten</b> للرقم.
+            <br> 20 = zwanzigste ➔ am <b>zwanzigsten</b>
+          </li>
+        </ul>
+        <p>مثال: <code>Am 16.7.</code> تُقرأ (am sechzehnten siebten) أي (في السادس عشر من يوليو).</p>
+      `
+    },
+    exercises: [
+      mc("Ich ___ dich zur Party ___. (einladen)", ["lade ... ein", "einlade ... -", "lade ... aus"], 0, "الفعل einladen ينفصل: الفعل lade في المركز الثاني، و ein في النهاية."),
+      mc("___ du den Kuchen ___? (mitbringen)", ["Bringst ... mit", "Mitbringst ... -", "Bringst ... an"], 0, "في السؤال، الفعل bringst أولاً، و mit في النهاية."),
+      mc("Am ___. Mai ist mein Geburtstag. (1)", ["eins", "erste", "ersten"], 2, "التاريخ مع am يأخذ النهاية -ten للرقم 1 -> am ersten."),
+      mc("Der 20. Juli ist am ___. Juli.", ["zwanzigsten", "zwanzig", "zwanzigste"], 0, "من 20 فما فوق نضيف -sten -> am zwanzigsten."),
+      mc("Wir machen eine Überraschung. Wir laden alle Freunde ___.", ["ein", "an", "mit"], 0, "الفعل einladen ينتهي بـ ein في نهاية الجملة.")
+    ]
+  },
+
+  /* ============ Netzwerk Lektion 6 - Teil B ============ */
+  {
+    id: "NW1-L6-B",
+    level: "A1.1",
+    title: "Lektion 6 (Teil B): Im Restaurant",
+    titleAr: "الدرس السادس (الجزء ب): في المطعم (الماضي والضمائر)",
+    topic: "طعام وحياة",
+    emoji: "🍽️",
+    description: "في هذا الجزء نتعلم كيف نطلب الطعام في المطعم، ندفع الحساب، ونتحدث عن تجربة سابقة (كيف كان الطعام). كما نتعلم ضمائر المفعول به والماضي البسيط.",
+    image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80",
+    text: "Kellner: Was möchten Sie trinken?\nJan: Für mich bitte eine Apfelsaftschorle. Und für dich, Leela?\nLeela: Oh, danke! Bitte eine Cola. Und ich möchte eine Pizza mit Gemüse.\nJan: Für mich bitte einen Salat mit Käse. Können Sie auch Wasser für den Hund bringen?\nKellner: Ja, natürlich.\n(Später)\nJan: Entschuldigung, können wir bitte zahlen? Das Essen war lecker und der Kellner war nett.",
+    textAr: "النادل: ماذا تحبون أن تشربوا؟\nيان: من أجلي من فضلك عصير تفاح. وأنتِ يا ليلا؟\nليلا: أوه، شكراً! كولا من فضلك. وأريد بيتزا بالخضار.\nيان: من أجلي سلطة بالجبن. هل يمكنك إحضار ماء للكلب أيضاً؟\nالنادل: نعم، بالطبع.\n(لاحقاً)\nيان: عذراً، هل يمكننا الدفع من فضلك؟ كان الطعام لذيذاً والنادل لطيفاً.",
+    words: ["das Restaurant", "die Speisekarte", "bestellen", "bezahlen", "die Rechnung", "war", "hatte", "mich", "dich"],
+    newWords: [
+      // --- 12 اسم (Restaurant) ---
+      w("das Restaurant", "المطعم", "طعام"),
+      w("das Café", "المقهى", "طعام"),
+      w("die Speisekarte", "قائمة الطعام", "طعام"),
+      w("das Gericht", "الطبق / الوجبة", "طعام"),
+      w("das Getränk", "المشروب", "طعام"),
+      w("die Rechnung", "الفاتورة / الحساب", "طعام"),
+      w("das Trinkgeld", "البقشيش", "طعام"),
+      w("der Kellner", "النادل", "طعام"),
+      w("die Kellnerin", "النادلة", "طعام"),
+      w("die Suppe", "الشوربة", "طعام"),
+      w("die Cola", "الكولا", "طعام"),
+      w("die Apfelsaftschorle", "عصير التفاح الفوار", "طعام"),
+      
+      // --- أفعال الطلب والدفع ---
+      v("bestellen", "يطلب", ["bestelle","bestellst","bestellt","bestellen","bestellt","bestellen"], "bestellte", "hat bestellt", "طعام"),
+      v("bezahlen", "يدفع", ["bezahle","bezahlst","bezahlt","bezahlen","bezahlt","bezahlen"], "bezahlte", "hat bezahlt", "طعام"),
+      v("bringen", "يجلب / يحضر", ["bringe","bringst","bringt","bringen","bringt","bringen"], "brachte", "hat gebracht", "طعام"),
+
+      // --- 5 كلمات (Präteritum) ---
+      w("hatte", "كان لديه (ماضي haben)", "ماضي"),
+      w("war", "كان (ماضي sein)", "ماضي"),
+      w("lecker", "لذيذ", "صفات"),
+      w("nett", "لطيف", "صفات"),
+      w("teuer", "غالي", "صفات"),
+      
+      // --- ضمائر النصب ---
+      w("mich", "إياي (أنا)", "ضمائر"),
+      w("dich", "إياك (أنت)", "ضمائر"),
+      w("ihn", "إياه (هو)", "ضمائر"),
+      w("sie", "إياها (هي)", "ضمائر")
+    ],
+    grammar: {
+      title: "Personalpronomen im Akkusativ & Präteritum (sein/haben)",
+      titleAr: "ضمائر المفعول به & الماضي البسيط لأفعال الكينونة والملكية",
+      explanation: `
+        <h4>💡 1. ضمائر المفعول به (Personalpronomen im Akkusativ):</h4>
+        <p>عندما يكون الضمير مفعولاً به (أي نقع عليه فعل الفاعل، أو يأتي بعد حرف جر مثل für)، يتغير شكله:</p>
+        <table>
+          <tr><th>الضمير (الفاعل)</th><th>المفعول به (Akkusativ)</th><th>مثال</th></tr>
+          <tr><td>ich (أنا)</td><td><b>mich</b> (إياي)</td><td>Das ist für <b>mich</b>. (هذا من أجلي).</td></tr>
+          <tr><td>du (أنت)</td><td><b>dich</b> (إياك)</td><td>Ich liebe <b>dich</b>. (أنا أحبك).</td></tr>
+          <tr><td>er (هو)</td><td><b>ihn</b> (إياه)</td><td>Ich sehe <b>ihn</b>. (أنا أراه).</td></tr>
+          <tr><td>sie (هي)</td><td><b>sie</b> (إياها)</td><td>Ich besuche <b>sie</b>. (أنا أزورها).</td></tr>
+          <tr><td>es (هو/هي - محايد)</td><td><b>es</b> (إياه)</td><td>Ich habe <b>es</b>. (أنا أملكه).</td></tr>
+          <tr><td>wir (نحن)</td><td><b>uns</b> (إيانا)</td><td>Kommt ihr mit <b>uns</b>? (هل تأتون معنا؟)</td></tr>
+          <tr><td>ihr (أنتم)</td><td><b>euch</b> (إياكم)</td><td>Ich rufe <b>euch</b> an. (سأتصل بكم).</td></tr>
+        </table>
+
+        <h4>💡 2. الماضي البسيط: war و hatte (Präteritum):</h4>
+        <p>عند التحدث عن الماضي (خاصة عند وصف شيء، مثل: كان الطعام لذيذاً، أو لم يكن لدي وقت)، نستخدم الماضي البسيط للأفعال <code>sein</code> (كان) و <code>haben</code> (يملك).</p>
+        <table>
+          <tr><th>الضمير</th><th>sein (كان) ➔ war</th><th>haben (يملك) ➔ hatte</th></tr>
+          <tr><td>ich</td><td><b>war</b></td><td><b>hatte</b></td></tr>
+          <tr><td>du</td><td>warst</td><td>hattest</td></tr>
+          <tr><td>er/sie/es</td><td><b>war</b></td><td><b>hatte</b></td></tr>
+          <tr><td>wir</td><td>waren</td><td>hatten</td></tr>
+          <tr><td>ihr</td><td>wart</td><td>hattet</td></tr>
+          <tr><td>sie/Sie</td><td>waren</td><td>hatten</td></tr>
+        </table>
+        <div class="example-box">
+          <p>Das Essen <b>war</b> sehr lecker. (كان الطعام لذيذاً جداً).</p>
+          <p>Ich <b>hatte</b> keinen Hunger. (لم يكن لدي جوع).</p>
+        </div>
+      `
+    },
+    exercises: [
+      mc("Das Geschenk ist für ___. (أنت)", ["du", "dich", "dir"], 1, "بعد حرف الجر für نستخدم حالة Akkusativ. الضمير du يصبح dich."),
+      mc("Ich sehe ___. (هو)", ["er", "ihn", "ihm"], 1, "الضمير er في حالة Akkusativ يصبح ihn."),
+      mc("Wie ___ das Essen? - Es war sehr lecker.", ["ist", "war", "hatte"], 1, "نتحدث عن الماضي (كان الطعام)، لذا نستخدم war."),
+      mc("Gestern ___ ich keine Zeit.", ["war", "hatte", "bin"], 1, "للتعبير عن الملكية في الماضي (كان لدي وقت)، نستخدم hatte."),
+      mc("Entschuldigung, können wir bitte ___?", ["essen", "bezahlen", "bestellen"], 1, "عندما نريد دفع الحساب في المطعم نقول können wir bitte bezahlen.")
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
