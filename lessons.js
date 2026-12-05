@@ -1360,6 +1360,81 @@ const LESSONS = [
       mc("Ich muss die Datei ___ und dann speichern.", ["öffnen", "öffne", "geöffnet"], 0, "مع الأفعال المساعدة (müssen)، يذهب الفعل الأساسي إلى نهاية الجملة بصيغة المصدر (Infinitiv).")
     ]
   },
+     /* ============ Lektion 8: Fit und gesund (Teil A) ============ */
+  {
+    id: "A1.2-08A", level: "A1.2", title: "Lektion 8: Fit und gesund (Teil A)", titleAr: "الدرس الثامن: لائق وصحي (الجزء أ)", topic: "Gesundheit", emoji: "🏃‍♂️",
+    description: "في هذا الجزء نتعلم مفردات الرياضة، أجزاء الجسم، وكيفية إعطاء الأوامر (صيغة الأمر).",
+    text: "Annika macht ein Experiment: 8 Wochen gesund leben. Sie isst viel Obst und Salat. Sie geht joggen und macht Sport. Steh früh auf, trink viel Wasser und iss keinen Zucker! Das ist ihr Plan.",
+    textAr: "أنيكا تقوم بتجربة: العيش بصحة لمدة 8 أسابيع. تأكل الكثير من الفواكه والسلطة. تذهب للركض وتمارس الرياضة. استيقظ مبكراً، اشرب الكثير من الماء ولا تأكل السكر! هذه هي خطتها.",
+    words: [
+      w("der Körper", "الجسم", "Gesundheit"),
+      w("der Kopf", "الرأس", "Körper"),
+      w("der Arm", "الذراع", "Körper"),
+      w("das Bein", "الساق / الرجل", "Körper"),
+      w("der Bauch", "البطن", "Körper"),
+      w("der Rücken", "الظهر", "Körper"),
+      w("die Hand", "اليد", "Körper"),
+      w("der Fuß", "القدم", "Körper"),
+      w("das Knie", "الركبة", "Körper"),
+      w("der Finger", "الإصبع", "Körper"),
+      w("der Hals", "الرقبة / الحلق", "Körper"),
+      w("das Obst", "الفواكه", "Ernährung"),
+      w("der Salat", "السلطة", "Ernährung"),
+      w("die Süßigkeiten", "الحلويات", "Ernährung"),
+      v("aufstehen", "يستيقظ", ["ich stehe auf", "du stehst auf", "er/sie/es steht auf", "wir stehen auf", "ihr steht auf", "sie/Sie stehen auf"], "stand auf", "ist aufgestanden", "Alltag", "trennbar"),
+      v("mitmachen", "يشارك", ["ich mache mit", "du machst mit", "er/sie/es macht mit", "wir machen mit", "ihr macht mit", "sie/Sie machen mit"], "machte mit", "hat mitgemacht", "Sport", "trennbar"),
+      v("rausgehen", "يخرج (للخارج)", ["ich gehe raus", "du gehst raus", "er/sie/es geht raus", "wir gehen raus", "ihr geht raus", "sie/Sie gehen raus"], "ging raus", "ist rausgegangen", "Alltag", "trennbar"),
+      v("rauchen", "يدخن", ["ich rauche", "du rauchst", "er/sie/es raucht", "wir rauchen", "ihr raucht", "sie/Sie rauchen"], "rauchte", "hat geraucht", "Gesundheit", "regelmäßig")
+    ],
+    grammar: {
+      title: "Der Imperativ (du, ihr, Sie)",
+      titleAr: "صيغة الأمر (أنت، أنتم، حضرتك)",
+      explanation: "نستخدم صيغة الأمر لإعطاء تعليمات أو نصائح.\n\n1️⃣ **مع (du) - أنت:** نحذف (st) من الفعل ونحذف الضمير.\n   - Mach(en) Sport! (مارس الرياضة!)\n   - Steh früh auf! (استيقظ مبكراً!) - *مع الأفعال المنفصلة يذهب المقطع للآخر.*\n\n2️⃣ **مع (ihr) - أنتم:** نحذف (t) من الفعل ونحذف الضمير.\n   - Macht Sport! (مارسوا الرياضة!)\n   - Steht früh auf! (استيقظوا مبكراً!)\n\n3️⃣ **مع (Sie) - حضرتك/أنتم (رسمي):** نضع الفعل أولاً ثم الضمير Sie.\n   - Machen Sie Sport! (مارس الرياضة يا سيدي!)\n   - Stehen Sie früh auf!\n\n**💡 استثناءات مهمة:**\n- فعل sein: (Sei ruhig! / Seid ruhig! / Seien Sie ruhig!)\n- الأفعال التي يتغير فيها حرف العلة (a -> ä, e -> i) تحتفظ بالتغيير في حالة (du): (Iss! من essen، Nimm! من nehmen)."
+    },
+    exercises: [
+      mc("___ (aufstehen) bitte! Es ist schon 8 Uhr!", ["Steh auf", "Stehe auf", "Aufsteh"], 0, "صيغة الأمر مع (du) للفعل المنفصل aufstehen تصبح: Steh auf!"),
+      mc("___ (machen) Sie bitte die Hausaufgaben!", ["Mach", "Macht", "Machen"], 2, "مع الضمير الرسمي (Sie)، نضع الفعل في بداية الجملة ثم Sie: Machen Sie..."),
+      mc("___ (sein) bitte leise, das Kind schläft!", ["Bist", "Sei", "Seid"], 1, "فعل sein في صيغة الأمر مع (du) هو شاذ ويصبح (Sei)."),
+      mc("Der Kopf, der Arm und das Bein sind Teile von dem ___.", ["Körper", "Bauch", "Hals"], 0, "كل هذه الأعضاء هي أجزاء من الجسم (der Körper).")
+    ]
+  },
+
+  /* ============ Lektion 8: Fit und gesund (Teil B) ============ */
+  {
+    id: "A1.2-08B", level: "A1.2", title: "Lektion 8: Fit und gesund (Teil B)", titleAr: "الدرس الثامن: لائق وصحي (الجزء ب)", topic: "Arzt", emoji: "🩺",
+    description: "في هذا الجزء نتعلم مفردات المرض والطبيب، وكيفية استخدام الأفعال المساعدة (müssen, dürfen, sollen).",
+    text: "Frau Pohn hatte einen Unfall. Ihr Knie tut weh. Sie geht zum Arzt. Der Arzt sagt: 'Sie müssen im Bett bleiben. Sie dürfen nicht baden. Ich schreibe Ihnen ein Rezept für eine Salbe.' Frau Pohn soll die Salbe jeden Morgen benutzen.",
+    textAr: "السيدة بون تعرضت لحادث. ركبتها تؤلمها. تذهب إلى الطبيب. يقول الطبيب: 'يجب أن تبقي في السرير. لا يُسمح لك بالاستحمام. سأكتب لك روشتة لمرهم.' السيدة بون يجب عليها استخدام المرهم كل صباح.",
+    words: [
+      w("der Arzt", "الطبيب", "Arzt"),
+      w("die Ärztin", "الطبيبة", "Arzt"),
+      w("die Schmerzen", "الآلام", "Krankheit"),
+      w("das Fieber", "الحمى", "Krankheit"),
+      w("der Husten", "الكحة / السعال", "Krankheit"),
+      w("der Schnupfen", "الزكام", "Krankheit"),
+      w("die Tablette", "الحبة / القرص الدوائي", "Arzt"),
+      w("die Salbe", "المرهم", "Arzt"),
+      w("das Rezept", "الروشتة / الوصفة الطبية", "Arzt"),
+      w("das Krankenhaus", "المستشفى", "Arzt"),
+      w("die Apotheke", "الصيدلية", "Arzt"),
+      v("wehtun", "يؤلم", ["ich tue weh", "du tust weh", "er/sie/es tut weh", "wir tun weh", "ihr tut weh", "sie/Sie tun weh"], "tat weh", "hat wehgetan", "Krankheit", "unregelmäßig"),
+      v("sich fühlen", "يشعر", ["ich fühle mich", "du fühlst dich", "er/sie/es fühlt sich", "wir fühlen uns", "ihr fühlt euch", "sie/Sie fühlen sich"], "fühlte sich", "hat sich gefühlt", "Krankheit", "regelmäßig"),
+      v("nehmen", "يأخذ", ["ich nehme", "du nimmst", "er/sie/es nimmt", "wir nehmen", "ihr nehmt", "sie/Sie nehmen"], "nahm", "hat genommen", "Arzt", "unregelmäßig"),
+      v("bleiben", "يبقى", ["ich bleibe", "du bleibst", "er/sie/es bleibt", "wir bleiben", "ihr bleibt", "sie/Sie bleiben"], "blieb", "ist geblieben", "Alltag", "unregelmäßig"),
+      v("verschreiben", "يصف (دواء)", ["ich verschreibe", "du verschreibst", "er/sie/es verschreibt", "wir verschreiben", "ihr verschreibt", "sie/Sie verschreiben"], "verschrieb", "hat verschrieben", "Arzt", "unregelmäßig")
+    ],
+    grammar: {
+      title: "Modalverben: müssen, dürfen, sollen",
+      titleAr: "الأفعال المساعدة: müssen (يجب) / dürfen (يُسمح) / sollen (ينبغي)",
+      explanation: "هذه الأفعال تأتي في المركز الثاني، وتدفع الفعل الأساسي إلى نهاية الجملة (بصيغة المصدر Infinitiv).\n\n1️⃣ **müssen (يجب / ضرورة):**\n   - Ich **muss** im Bett **bleiben**. (يجب أن أبقى في السرير).\n\n2️⃣ **dürfen (يُسمح / رخصة):**\n   - **nicht dürfen** تعني (ممنوع / لا يُسمح): Sie **dürfen nicht baden**. (لا يُسمح لك بالاستحمام).\n   - **dürfen** بدون نفي تعني (مسموح): Du **darfst** duschen. (مسموح لك بالاستحمام).\n\n3️⃣ **sollen (ينبغي / نصيحة أو أمر من طرف آخر):**\n   - Der Arzt sagt, ich **soll** die Tabletten **nehmen**. (الطبيب يقول يجب/ينبغي أن آخذ الحبوب).\n\n**💡 تصريف الأفعال الثلاثة (أنا/أنت/هو/نحن/أنتم/هم):**\n- müssen: muss, musst, muss, müssen, müsst, müssen\n- dürfen: darf, darfst, darf, dürfen, dürft, dürfen\n- sollen: soll, sollst, soll, sollen, sollt, sollen\n*(لاحظ أن ich و er/sie/es ليس بهما حرف -t في النهاية).*"
+    },
+    exercises: [
+      mc("Ich habe Fieber. Ich ___ heute nicht zur Arbeit gehen.", ["darf", "darfst", "dürfen"], 0, "الفاعل هو (ich)، والفعل dürfen مع ich يصبح (darf)."),
+      mc("Der Arzt sagt, du ___ viel Tee trinken.", ["musst", "musst", "sollst"], 2, "الطبيب يعطي نصيحة/توجيه، لذلك نستخدم sollen. مع du تصبح (sollst)."),
+      mc("Es ist verboten! Hier ___ man nicht rauchen.", ["muss", "darf", "soll"], 1, "المنع (verboten) يرتبط دائماً بالفعل dürfen (nicht dürfen = ممنوع)."),
+      mc("Du hast Halsschmerzen. Du ___ nicht rauchen.", ["musst", "darfst", "sollst"], 1, "في حالة المرض والمنع الطبي، نستخدم dürfen nicht (لا يُسمح لك).")
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
