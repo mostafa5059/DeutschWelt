@@ -696,6 +696,193 @@ const LESSONS = [
       mc("Anke Engelke ist eine ___.", ["Schauspieler", "Schauspielerin", "Lehrer"], 1, "بما أنها أنثى، نضيف -in لتصبح Schauspielerin.")
     ]
   },
+     /* ============ Netzwerk Lektion 4 - Teil A ============ */
+  {
+    id: "NW1-L4-A",
+    level: "A1.1",
+    title: "Lektion 4 (Teil A): Einkaufen und Essen",
+    titleAr: "الدرس الرابع (الجزء أ): التسوق والطعام (حالة النصب)",
+    topic: "طعام وتسوق",
+    emoji: "🛒",
+    description: "في هذا الجزء نتعلم أسماء الأطعمة والمشروبات، أسماء المتاجر، وكيف نشتري الأشياء. كما نتعلم حالة النصب (Akkusativ) وهي أهم قاعدة عند التسوق.",
+    image: "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80",
+    text: "Mario und Elena planen eine Grillparty.\nMario: Wir machen den Salat und kaufen die Getränke. Was brauchen wir noch für den Salat?\nElena: Salat haben wir. Ähm, wir brauchen Tomaten, Eier, Öl und eine Gurke. Ah, und Käse! Wir haben keinen Käse mehr.\nMario: Gut. Ich gehe dann zum Markt und kaufe die Eier, die Tomaten und die Gurke. Und ein Brot kaufe ich auch. Kaufst du den Käse im Supermarkt?\nElena: Ja, stimmt. Ich gehe zum Supermarkt und kaufe Käse, Öl und die Getränke.",
+    textAr: "ماريو وإيلينا يخططان لحفلة شواء.\nماريو: سنعد السلطة ونشتري المشروبات. ماذا نحتاج أيضاً للسلطة؟\nإيلينا: السلطة لدينا. أمم، نحتاج طماطم، بيض، زيت وخيار. آه، والجبن! لم يعد لدينا جبن.\nماريو: جيد. سأذهب إلى السوق وأشتري البيض والطماطم والخيار. وسأشتري خبزاً أيضاً. هل ستشترين الجبن من السوبر ماركت؟\nإيلينا: نعم، صحيح. سأذهب إلى السوبر ماركت وأشتري الجبن والزيت والمشروبات.",
+    words: ["das Brot", "der Käse", "das Ei", "die Tomate", "die Gurke", "der Supermarkt", "der Markt"],
+    newWords: [
+      // --- 12 أطعمة ومشروبات (Lebensmittel) ---
+      w("das Brot", "الخبز", "طعام"),
+      w("das Brötchen", "خبز صغير (كيزر)", "طعام"),
+      w("der Käse", "الجبن", "طعام"),
+      w("das Ei", "البيضة", "طعام"),
+      w("die Tomate", "الطماطم", "طعام"),
+      w("die Gurke", "الخيار", "طعام"),
+      w("der Salat", "السلطة", "طعام"),
+      w("das Fleisch", "اللحم", "طعام"),
+      w("die Wurst", "النقانق", "طعام"),
+      w("das Öl", "الزيت", "طعام"),
+      w("das Wasser", "الماء", "طعام"),
+      w("der Saft", "العصير", "طعام"),
+      
+      // --- 6 أماكن تسوق (Geschäfte) ---
+      w("der Supermarkt", "السوبر ماركت", "تسوق"),
+      w("der Markt", "السوق", "تسوق"),
+      w("die Bäckerei", "المخبز", "تسوق"),
+      w("die Metzgerei", "محل الجزارة", "تسوق"),
+      w("die Tüte", "الكيس", "تسوق"),
+      w("die Kasse", "الكاشير / الصندوق", "تسوق"),
+
+      // --- 7 أفعال مهمة (تأخذ Akkusativ) ---
+      v("kaufen", "يشتري", ["kaufe","kaufst","kauft","kaufen","kauft","kaufen"], "kaufte", "hat gekauft", "تسوق"),
+      v("brauchen", "يحتاج", ["brauche","brauchst","braucht","brauchen","braucht","brauchen"], "brauchte", "hat gebraucht", "حياة"),
+      v("nehmen", "يأخذ", ["nehme","nimmst","nimmt","nehmen","nehmt","nehmen"], "nahm", "hat genommen", "تسوق", "unregelmäßig"),
+      v("kochen", "يطبخ", ["koche","kochst","kocht","kochen","kocht","kochen"], "kochte", "hat gekocht", "طعام"),
+      v("essen", "يأكل", ["esse","isst","isst","essen","esst","essen"], "aß", "hat gegessen", "طعام", "unregelmäßig"),
+      v("trinken", "يشرب", ["trinke","trinkst","trinkt","trinken","trinkt","trinken"], "trank", "hat getrunken", "طعام", "unregelmäßig"),
+      v("möchten", "يرغب / يود", ["möchte","möchtest","möchte","möchten","möchtet","möchten"], "wollte", "hat gewollt", "تسوق", "unregelmäßig")
+    ],
+    grammar: {
+      title: "Akkusativ (حالة النصب)",
+      titleAr: "حالة النصب (Akkusativ) مع أدوات التعريف والنكرة",
+      explanation: `
+        <h4>💡 ما هي حالة النصب (Akkusativ)؟</h4>
+        <p>نستخدم حالة النصب مع الأفعال التي تدل على حركة أو فعل مباشر على شيء (مثل: يشتري، يأكل، يشرب، يحتاج، يضع). المفعول به (الشيء الذي نأكله أو نشتريه) يكون في حالة Akkusativ.</p>
+        <div class="rule-hint">💡 <b>القاعدة الذهبية:</b> في حالة النصب، <b>المذكر فقط</b> هو الذي يتغير! المؤنث والمحايد والجمع لا يتغيرون أبداً.</div>
+        
+        <h4>💡 1. أدوات التعريف (Bestimmter Artikel):</h4>
+        <table>
+          <tr><th>الجنس</th><th>Nominativ (المرفوع)</th><th>Akkusativ (المنصوب)</th><th>مثال</th></tr>
+          <tr><td>مذكر</td><td>der</td><td><b>den</b></td><td>Ich kaufe <b>den</b> Käse.</td></tr>
+          <tr><td>محايد</td><td>das</td><td>das</td><td>Ich kaufe <b>das</b> Brot.</td></tr>
+          <tr><td>مؤنث</td><td>die</td><td>die</td><td>Ich kaufe <b>die</b> Tomate.</td></tr>
+          <tr><td>جمع</td><td>die</td><td>die</td><td>Ich kaufe <b>die</b> Eier.</td></tr>
+        </table>
+
+        <h4>💡 2. أدوات النكرة (Unbestimmter Artikel):</h4>
+        <table>
+          <tr><th>الجنس</th><th>Nominativ</th><th>Akkusativ</th><th>مثال</th></tr>
+          <tr><td>مذكر</td><td>ein</td><td><b>einen</b></td><td>Ich kaufe <b>einen</b> Apfel.</td></tr>
+          <tr><td>محايد</td><td>ein</td><td>ein</td><td>Ich kaufe <b>ein</b> Brot.</td></tr>
+          <tr><td>مؤنث</td><td>eine</td><td>eine</td><td>Ich kaufe <b>eine</b> Gurke.</td></tr>
+          <tr><td>جمع</td><td>-</td><td>-</td><td>Ich kaufe Eier (بدون أداة).</td></tr>
+        </table>
+
+        <h4>💡 3. النفي (kein / keine):</h4>
+        <p>نفس القاعدة تنطبق على النفي. المذكر فقط هو الذي يتغير إلى <b>keinen</b>.</p>
+        <ul>
+          <li>Ich habe <b>keinen</b> Käse. (ليس لدي جبن - مذكر).</li>
+          <li>Ich habe <b>keine</b> Tomaten. (ليس لدي طماطم - مؤنث/جمع).</li>
+        </ul>
+      `
+    },
+    exercises: [
+      mc("Ich kaufe ___ Apfel. (der Apfel)", ["ein", "einen", "eine"], 1, "كلمة Apfel مذكر (der)، وفي حالة Akkusativ تصبح einen."),
+      mc("Wir brauchen ___ Brot. (das Brot)", ["ein", "einen", "eine"], 0, "كلمة Brot محايد (das)، ولا تتغير في حالة Akkusativ، تبقى ein."),
+      mc("Er isst ___ Tomate. (die Tomate)", ["ein", "einen", "eine"], 2, "كلمة Tomate مؤنث (die)، ولا تتغير في حالة Akkusativ، تبقى eine."),
+      mc("Ich habe ___ Käse mehr. (der Käse)", ["kein", "keinen", "keine"], 1, "كلمة Käse مذكر، لذا تُنفى في حالة Akkusativ بـ keinen."),
+      mc("Was möchten Sie? - Ich möchte 500 Gramm ___.", ["Schinken", "Schinkens", "Schinkene"], 0, "الكميات (Gramm, Kilo) يأتي بعدها الاسم في حالة Akkusativ (وهو هنا مذكر فيبقى كما هو في بعض السياقات أو يأخذ en). الصحيح هنا Schinken.")
+    ]
+  },
+
+  /* ============ Netzwerk Lektion 4 - Teil B ============ */
+  {
+    id: "NW1-L4-B",
+    level: "A1.1",
+    title: "Lektion 4 (Teil B): Mahlzeiten und Vorlieben",
+    titleAr: "الدرس الرابع (الجزء ب): الوجبات والتفضيلات",
+    topic: "طعام وحياة",
+    emoji: "🍳",
+    description: "في هذا الجزء نتعلم وجبات الطعام (الفطور، الغداء، العشاء)، وكيف نعبر عن الأشياء التي نحبها أو لا نحبها باستخدام الأفعال essen, mögen, möchten.",
+    image: "https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=800&q=80",
+    text: "Was essen Sie?\nMaria: Von Montag bis Freitag frühstücke ich nur schnell und allein. Am Wochenende essen wir zusammen. Zum Frühstück mag ich sehr gerne Obst: Äpfel, Birnen oder Bananen.\nEmma: Zum Frühstück esse ich zwei Brötchen mit Butter, Käse und Wurst. Mittags kaufe ich einen Döner oder eine Pizza. Am Abend koche ich oft Fisch. Ich mag asiatisches Essen, lecker!",
+    textAr: "ماذا تأكلون؟\nماريا: من الاثنين إلى الجمعة أتناول الفطور بسرعة وبمفردي. في عطلة نهاية الأسبوع نأكل معاً. في الفطور أحب الفاكهة جداً: التفاح، الكمثرى أو الموز.\nإيما: في الفطور آكل كيزرتين بالزبدة والجبن والنقانق. في الغداء أشتري دونر أو بيتزا. في المساء أطبخ غالباً سمكاً. أنا أحب الطعام الآسيوي، لذيذ!",
+    words: ["das Frühstück", "das Mittagessen", "das Abendessen", "der Kaffee", "der Kuchen", "mögen", "möchten"],
+    newWords: [
+      // --- 8 وجبات وأوقات (Mahlzeiten) ---
+      w("das Frühstück", "الفطور", "طعام"),
+      w("das Mittagessen", "الغداء", "طعام"),
+      w("das Abendessen", "العشاء", "طعام"),
+      w("der Hunger", "الجوع", "طعام"),
+      w("der Durst", "العطش", "طعام"),
+      w("morgens", "في الصباح", "وقت"),
+      w("mittags", "في الظهيرة", "وقت"),
+      w("abends", "في المساء", "وقت"),
+
+      // --- 10 أطعمة ومشروبات (حلويات وفطور) ---
+      w("der Kaffee", "القهوة", "طعام"),
+      w("der Tee", "الشاي", "طعام"),
+      w("die Milch", "الحليب", "طعام"),
+      w("der Zucker", "السكر", "طعام"),
+      w("der Kuchen", "الكعكة", "طعام"),
+      w("die Schokolade", "الشوكولاتة", "طعام"),
+      w("der Keks", "البسكويت", "طعام"),
+      w("die Butter", "الزبدة", "طعام"),
+      w("die Marmelade", "المربى", "طعام"),
+      w("die Sahne", "الكريمة", "طعام"),
+      
+      // --- 7 أفعال وتعبيرات ---
+      v("mögen", "يحب / يفضل", ["mag","magst","mag","mögen","mögt","mögen"], "mochte", "hat gemocht", "طعام", "unregelmäßig"),
+      v("schmecken", "يكون طعمه لذيذاً", ["schmecke","schmeckst","schmeckt","schmecken","schmeckt","schmecken"], "schmeckte", "hat geschmeckt", "طعام"),
+      v("frühstücken", "يتناول الفطور", ["frühstücke","frühstückst","frühstückt","frühstücken","frühstückt","frühstücken"], "frühstückte", "hat gefrühstückt", "طعام"),
+      w("lecker", "لذيذ", "صفات"),
+      w("satt", "شبعان", "صفات"),
+      w("Guten Appetit", "بالهناء والشفاء", "تعبيرات"),
+      w("Ich bin satt", "أنا شبعان", "تعبيرات")
+    ],
+    grammar: {
+      title: "Verben: essen, mögen, möchten",
+      titleAr: "الأفعال الشاذة: يأكل، يحب، يرغب",
+      explanation: `
+        <h4>💡 الأفعال التي تغير حركة حروفها:</h4>
+        <p>مثل درس 2، هناك أفعال تتغير فيها حركة الحرف فقط مع الضمائر <code>du</code> و <code>er/sie/es</code>.</p>
+        
+        <h4>1. الفعل essen (يأكل):</h4>
+        <p>يتغير حرف e إلى <b>i</b> (أو ie).</p>
+        <table>
+          <tr><th>الضمير</th><th>essen</th></tr>
+          <tr><td>ich</td><td>esse</td></tr>
+          <tr><td>du</td><td><b>isst</b> (e -> i)</td></tr>
+          <tr><td>er/sie/es</td><td><b>isst</b></td></tr>
+          <tr><td>wir</td><td>essen</td></tr>
+          <tr><td>ihr</td><td>esst</td></tr>
+          <tr><td>sie/Sie</td><td>essen</td></tr>
+        </table>
+
+        <h4>2. الفعل mögen (يحب / يفضل):</h4>
+        <p>هو فعل شاذ، وتصريفه مختلف قليلاً. نستخدمه للتحدث عن الأشياء التي نحبها بشكل عام.</p>
+        <table>
+          <tr><th>الضمير</th><th>mögen</th></tr>
+          <tr><td>ich</td><td><b>mag</b></td></tr>
+          <tr><td>du</td><td><b>magst</b></td></tr>
+          <tr><td>er/sie/es</td><td><b>mag</b></td></tr>
+          <tr><td>wir</td><td>mögen</td></tr>
+          <tr><td>ihr</td><td>mögt</td></tr>
+          <tr><td>sie/Sie</td><td>mögen</td></tr>
+        </table>
+        <p>مثال: <code>Ich mag Schokolade.</code> (أنا أحب الشوكولاتة).</p>
+
+        <h4>3. الفعل möchten (يرغب / يود):</h4>
+        <p>يُستخدم للطلبات المهذبة أو الرغبات المحددة (أود أن...).</p>
+        <table>
+          <tr><th>الضمير</th><th>möchten</th></tr>
+          <tr><td>ich</td><td><b>möchte</b></td></tr>
+          <tr><td>du</td><td><b>möchtest</b></td></tr>
+          <tr><td>er/sie/es</td><td><b>möchte</b></td></tr>
+          <tr><td>wir</td><td>möchten</td></tr>
+          <tr><td>ihr</td><td>möchtet</td></tr>
+          <tr><td>sie/Sie</td><td>möchten</td></tr>
+        </table>
+        <p>مثال: <code>Ich möchte einen Kaffee.</code> (أود فنجان قهوة).</p>
+      `
+    },
+    exercises: [
+      mc("Was ___ du gern? - Ich mag Pizza.", ["möchtest", "magst", "mag"], 1, "للسؤال عن التفضيلات العامة نستخدم الفعل mögen. مع du تصبح magst."),
+      mc("___ du einen Tee? (طلب مهذب)", ["Möchtest", "Magst", "Isst"], 0, "للطلب المهذب نستخدم الفعل möchten. مع du تصبح möchtest."),
+      mc("Er ___ gern Schokolade.", ["mag", "möchte", "isst"], 0, "الفعل mögen مع er يصبح mag (هو يحب)."),
+      mc("Am Morgen ___ ich ein Brötchen mit Marmelade.", ["esse", "isst", "essen"], 0, "الفعل essen مع ich يصبح esse."),
+      mc("Guten Appetit! - Danke, ___!", ["gleichfalls", "lecker", "satt"], 0, "الرد على 'بالهناء والشفاء' يكون Danke, gleichfalls (شكراً، ولك بالمثل).")
+    ]
+  },
   /* ============ Lektion 1 ============ */
   {
     id: "M2-01", level: "A2.1", title: "Mein Opa war auch schon Bäcker", titleAr: "جدي كان خبازاً أيضاً", topic: "عائلة ومهن", emoji: "👨‍🍳",
