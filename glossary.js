@@ -783,30 +783,27 @@ document.addEventListener("DOMContentLoaded", () => {
     let currentFilter = "all";
     let currentSearch = "";
 
-    function renderGlossary() {
+      function renderGlossary() {
         if(!container) return;
         container.innerHTML = "";
         let count = 0;
 
         GLOSSARY_DATA.forEach(item => {
-            // 1. فلترة النوع
             if (currentFilter !== "all") {
                 if (currentFilter === "Andere" && ["Nomen", "Verb", "Adjektiv"].includes(item.type)) return;
                 if (currentFilter !== "Andere" && item.type !== currentFilter) return;
             }
 
-            // 2. فلترة البحث
             const searchLower = currentSearch.toLowerCase();
             const wordMatch = item.word.toLowerCase().includes(searchLower);
             const translationMatch = item.translation.includes(searchLower);
             
             if (currentSearch && !wordMatch && !translationMatch) return;
 
-            // 3. إنشاء البطاقة
             const card = document.createElement("div");
             card.className = "glossary-card";
 
-            // رأس البطاقة (الكلمة وزر الصوت)
+            // الرأس (الكلمة وزر الصوت)
             let headerHTML = `<div class="card-header"><div class="german-word">`;
             if (item.type === "Nomen" && item.article) {
                 headerHTML += `<span class="article ${item.article}">${item.article}</span> `;
@@ -825,61 +822,13 @@ document.addEventListener("DOMContentLoaded", () => {
             // الترجمة الأساسية
             card.innerHTML += `<div class="arabic-translation">${item.translation}</div>`;
 
-            // التفاصيل (تظهر عند التوسيع)
-            let detailsHTML = `<div class="expanded-details">`;
-            let hasDetails = false;
-
-            // إضافة الجمع
-            if (item.plural) {
-                detailsHTML += `<span><span class="label">الجمع:</span> ${item.plural}</span>`;
-                hasDetails = true;
-            }
-            
-            // إضافة جدول التصريفات
-            if (item.conj) {
-                if (Array.isArray(item.conj)) {
-                    const pronouns = ["ich", "du", "er/sie/es", "wir", "ihr", "sie/Sie"];
-                    detailsHTML += `<div class="conj-title">تصريف الفعل في المضارع:</div>`;
-                    detailsHTML += `<div class="conj-grid">`;
-                    item.conj.forEach((form, index) => {
-                        detailsHTML += `
-                            <div class="conj-row"><span class="pron">${pronouns[index]}</span></div>
-                            <div class="conj-row"><span class="form">${form}</span></div>
-                        `;
-                    });
-                    detailsHTML += `</div>`;
-                } else {
-                    detailsHTML += `<span><span class="label">التصريف (هو/هي):</span> ${item.conj}</span>`;
-                }
-                hasDetails = true;
-            }
-
-            // إضافة الماضي
-            if (item.past) {
-                detailsHTML += `<span><span class="label">الماضي:</span> ${item.past}</span>`;
-                hasDetails = true;
-            }
-            
-            detailsHTML += `<div class="lesson-badge">الدرس: ${item.lesson || '-'}</div>`;
-            detailsHTML += `</div>`;
-            
-            if (hasDetails) card.innerHTML += detailsHTML;
-
-            // 4. حدث الضغط على البطاقة
-            card.onclick = () => {
-                // إغلاق أي بطاقة أخرى مفتوحة
-                document.querySelectorAll('.glossary-card.expanded').forEach(c => {
-                    if (c !== card) c.classList.remove('expanded');
-                });
-                // فتح/إغلاق البطاقة الحالية
-                card.classList.toggle('expanded');
-            };
+            // حدث الضغط لفتح النافذة المنبثقة
+            card.onclick = () => openWordModal(item);
 
             container.appendChild(card);
             count++;
         });
 
-        // عرض رسالة في حال عدم وجود نتائج
         if (count === 0) {
             if(noResults) noResults.style.display = "block";
         } else {
@@ -921,3 +870,70 @@ function speakWord(text) {
         alert('متصفحك لا يدعم النطق الصوتي.');
     }
 }
+// دالة فتح النافذة المنبثقة
+function openWordModal(item) {
+    const modal = document.getElementById("word-modal");
+    const body = document.getElementById("modal-body");
+    
+    let articleColor = "#2c3e50";
+    if (item.article === "der") articleColor = "#2980b9";
+    if (item.article === "die") articleColor = "#e74c3c";
+    if (item.article === "das") articleColor = "#27ae60";
+
+    // بناء عنوان الكلمة
+    let html = `<div class="modal-word-title">
+        ${item.article ? `<span style="color:${articleColor}">${item.article}</span> ` : ''}
+        ${item.word}
+        <button class="audio-btn" style="font-size:1.5rem; vertical-align:middle; margin-right:10px;" onclick="speakWord('${item.article ? item.article + ' ' : ''}${item.word}')">🔊</button>
+    </div>`;
+    
+    // الترجمة
+    html += `<div class="modal-translation">${item.translation}</div>`;
+    
+    // التفاصيل
+    html += `<div class="modal-details">`;
+    
+    if (item.plural) {
+        html += `<span><span class="label">الجمع:</span> ${item.plural}</span>`;
+    }
+    
+    if (item.conj) {
+        if (Array.isArray(item.conj)) {
+            const pronouns = ["ich", "du", "er/sie/es", "wir", "ihr", "sie/Sie"];
+            html += `<div class="conj-title">تصريف الفعل في المضارع:</div>`;
+            html += `<div class="conj-grid">`;
+            item.conj.forEach((form, index) => {
+                html += `
+                    <div class="conj-row"><span class="pron">${pronouns[index]}</span></div>
+                    <div class="conj-row"><span class="form">${form}</span></div>
+                `;
+            });
+            html += `</div>`;
+        } else {
+            html += `<span><span class="label">التصريف (هو/هي):</span> ${item.conj}</span>`;
+        }
+    }
+
+    if (item.past) {
+        html += `<span><span class="label">الماضي:</span> ${item.past}</span>`;
+    }
+    
+    html += `<span><span class="label">الدرس:</span> ${item.lesson || '-'}</span>`;
+    html += `</div>`;
+    
+    body.innerHTML = html;
+    modal.style.display = "flex";
+}
+
+// دالة إغلاق النافذة
+function closeWordModal() {
+    document.getElementById("word-modal").style.display = "none";
+}
+
+// إغلاق النافذة عند الضغط في الخارج
+window.addEventListener('click', function(event) {
+    const modal = document.getElementById("word-modal");
+    if (event.target === modal) {
+        closeWordModal();
+    }
+});
