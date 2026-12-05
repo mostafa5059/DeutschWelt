@@ -914,7 +914,7 @@ function toggleContentLanguage() {
 
 /* ==================== الأحداث والتهيئة ==================== */
 document.getElementById("modal").addEventListener("click", e => { if (e.target.id === "modal") closeModal(); });
-document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => switchTab(t.dataset.tab)));
+document.querySelectorAll(".tab[data-tab]").forEach(t => t.addEventListener("click", () => switchTab(t.dataset.tab)));
 document.querySelectorAll(".filter-btn[data-filter]").forEach(b => b.addEventListener("click", () => {
   document.querySelectorAll(".filter-btn[data-filter]").forEach(x => x.classList.remove("active"));
   b.classList.add("active");
